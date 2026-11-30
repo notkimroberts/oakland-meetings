@@ -58,8 +58,82 @@ async function main() {
   writeFileSync(`${OUT}/.nojekyll`, "");
 }
 
-// ---------- Source 1: Legistar (City Council + committees) ----------
+// ---------- Source 1: Legistar calendar page (City Council + committees) ----------
+// The Legistar Web API omits some full-Council and joint meetings, so the primary source is the
+// public Calendar.aspx grid switched to "All Years" (newest first, 100 rows ≈ 6 months).
+const LEG = "https://oakland.legistar.com/";
+const LEG_UA = { "User-Agent": "Mozilla/5.0 (oakland-meetings-ics; +https://github.com/notkimroberts/oakland-meetings)" };
+
 async function getLegistarEvents() {
+  try {
+    const evs = await getLegistarCalendar();
+    if (evs.length) return evs;
+    throw new Error("no rows");
+  } catch (e) {
+    console.error("Legistar calendar page failed, falling back to API:", e.message);
+    return getLegistarApi();
+  }
+}
+
+async function getLegistarCalendar() {
+  const r1 = await fetch(LEG + "Calendar.aspx", { headers: LEG_UA });
+  if (!r1.ok) throw new Error(`Calendar.aspx ${r1.status}`);
+  const cookies = (r1.headers.getSetCookie?.() || []).map(c => c.split(";")[0]).join("; ");
+  const h = await r1.text();
+  const form = new URLSearchParams();
+  for (const m of h.matchAll(/<input[^>]*type="hidden"[^>]*>/g)) {
+    const n = /name="([^"]*)"/.exec(m[0])?.[1];
+    if (n) form.set(n, decode(/value="([^"]*)"/.exec(m[0])?.[1] ?? ""));
+  }
+  const val = "All Years";
+  form.set("__EVENTTARGET", "ctl00$ContentPlaceHolder1$lstYears");
+  form.set("__EVENTARGUMENT", "");
+  form.set("ctl00$ContentPlaceHolder1$lstYears", val);
+  form.set("ctl00_ContentPlaceHolder1_lstYears_ClientState", JSON.stringify({ logEntries: [], value: val, text: val, enabled: true, checkedIndices: [], checkedItemsTextOverflows: false }));
+  const r2 = await fetch(LEG + "Calendar.aspx", {
+    method: "POST", body: form.toString(),
+    headers: { ...LEG_UA, Cookie: cookies, "Content-Type": "application/x-www-form-urlencoded" },
+  });
+  if (!r2.ok) throw new Error(`Calendar.aspx POST ${r2.status}`);
+  return parseLegistarGrid(await r2.text());
+}
+
+function parseLegistarGrid(html) {
+  const since = new Date(Date.now() - DAYS_BACK * 86400000);
+  const out = [];
+  for (const [row] of html.matchAll(/<tr[^>]*class="rg(?:Alt)?Row"[\s\S]*?<\/tr>/g)) {
+    const grab = id => (new RegExp(`id="[^"]*_${id}"[^>]*>([\\s\\S]*?)<\\/(?:a|span)>`).exec(row) || [])[1];
+    const href = id => { const m = new RegExp(`id="[^"]*_${id}"[^>]*href="([^"]+)"`).exec(row); return m ? LEG + decode(m[1]) : null; };
+    const body = stripTags(grab("hypBody") || "");
+    const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(m => m[1]);
+    const dm = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(cells[1] || "");
+    if (!body || !dm) continue;
+    const date = new Date(Date.UTC(+dm[3], +dm[1] - 1, +dm[2]));
+    if (date < since) continue;
+    const detail = href("hypMeetingDetail");
+    const id = (/ID=(\d+)/.exec(detail || "") || [])[1];
+    if (!id) continue;
+    const locHtml = cells[4] || "";
+    const loc = stripTags(locHtml.split(/<br\s*\/?>/i)[0] || "");
+    const locNote = stripTags((/<em>([\s\S]*?)<\/em>/i.exec(locHtml) || [])[1] || "");
+    out.push({
+      EventId: id,
+      EventBodyName: body,
+      EventDate: `${dm[3]}-${pad(+dm[1])}-${pad(+dm[2])}T00:00:00`,
+      EventTime: stripTags(grab("lblTime") || "") || null,
+      EventLocation: loc || null,
+      EventComment: locNote || null,
+      EventAgendaFile: href("hypAgenda"),
+      EventMinutesFile: href("hypMinutes"),
+      EventVideoPath: href("hypVideo"),
+      EventInSiteURL: detail,
+    });
+  }
+  return out;
+}
+
+// Fallback: Legistar Web API (misses some full-Council meetings)
+async function getLegistarApi() {
   const since = new Date(Date.now() - DAYS_BACK * 86400000).toISOString().slice(0, 10);
   let events = [];
   for (let skip = 0; skip < 3000; skip += 1000) {
@@ -291,7 +365,7 @@ function buildICS(events, calName = "Oakland City Meetings") {
     ].filter(Boolean).join("\n");
 
     lines.push("BEGIN:VEVENT");
-    lines.push(`UID:${String(e.EventId).startsWith("web-") ? "" : "legistar-" + CLIENT + "-"}${e.EventId}@oakland-feed`);
+    lines.push(`UID:${/^\d+$/.test(String(e.EventId)) && String(e.EventId).length > 6 ? "legistar-mtg-" : String(e.EventId).startsWith("web-") ? "" : "legistar-" + CLIENT + "-"}${e.EventId}@oakland-feed`);
     lines.push(`DTSTAMP:${e.EventLastModifiedUtc ? e.EventLastModifiedUtc.replace(/[-:]/g, "").replace(/\.\d+/, "") + "Z" : STAMP}`);
     if (e.EventLastModifiedUtc) {
       lines.push(`LAST-MODIFIED:${e.EventLastModifiedUtc.replace(/[-:]/g, "").replace(/\.\d+/, "")}Z`);
