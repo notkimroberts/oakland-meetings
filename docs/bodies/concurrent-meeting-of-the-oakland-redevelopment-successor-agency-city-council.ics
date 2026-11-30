@@ -33,14 +33,20 @@ DTEND;TZID=America/Los_Angeles:20261110T173000
 SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
  gency/City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1456405&G
- UID=16E1117A-B7DC-4995-8060-55D73A168005\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995
+ -8060-55D73A168005\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1456405&GUID=16E1117A-B7DC-49
+ 95-8060-55D73A168005&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456405&GUID=16E1117
  A-B7DC-4995-8060-55D73A168005&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168
+ 005
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A16
+ 8005
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

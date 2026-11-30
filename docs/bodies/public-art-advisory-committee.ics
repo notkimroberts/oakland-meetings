@@ -32,10 +32,17 @@ DTEND;TZID=America/Los_Angeles:20261102T193000
 SUMMARY:CANCELLED: Public Art Advisory Committee
 LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Cancelled. Canceled Meeting\nJoin online: https://us06web.zoom.
+DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• 11-2-2026-PAAC-Mee
+ ting-Cancellation.pdf: https://www.oaklandca.gov/files/assets/city/v/1/pub
+ lic-meetings/public-art-advisory-committee/2026/11-2-2026-public-art-advis
+ ory-committee-meeting-cancellation.pdf\nJoin online: https://us06web.zoom.
  us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings-A
  gendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-2-2026-PAAC-Meeting-Can
+ cellation.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meet
+ ings/public-art-advisory-committee/2026/11-2-2026-public-art-advisory-comm
+ ittee-meeting-cancellation.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -46,9 +53,15 @@ DTEND;TZID=America/Los_Angeles:20261005T193000
 SUMMARY:Public Art Advisory Committee
 LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
  2
-DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• PAAC-10-5-26-Agenda-Packet.pdf: https://www.oak
+ landca.gov/files/assets/city/v/1/public-meetings/public-art-advisory-commi
+ ttee/2026/paac-10-5-26-agenda-packet.pdf\nJoin online: https://us06web.zoo
+ m.us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings
+ -Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-10-5-26-Agenda-Packet
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
+ ic-art-advisory-committee/2026/paac-10-5-26-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -32,9 +32,19 @@ DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:Special Commission on Homelessness
 LOCATION:City Hall - Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, 
  CA\, 94612
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• Draft-of-COH-Minutes-09.23.26_.pdf: https://www
+ .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/
+ draft-of-coh-minutes-09.23.26_cr_edits-1.pdf\n• Draft-of-COH-Minutes-10.
+ 28.26.pdf: https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-comm
+ issions/documents/coh/draft-of-coh-minutes-10.28.26.pdf\nDetails: https://
+ www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26_.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
+ ssions/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
+ .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
+ sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -46,9 +56,49 @@ SUMMARY:CANCELLED: Special Commission on Homelessness
 LOCATION:Mosswood Recreation Center\, 3612 Webster St\, Oakland\, CA 94609\
  , Oakland\, CA\, 94609
 DESCRIPTION:Cancelled. Cancelled Special Meeting of the Commission on Homel
- essness\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pu
- blic-Meetings
+ essness\nDocuments:\n• COH-Agenda-11.18.26.pdf: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/coh-agenda-11
+ .18.26-2.pdf\n• Draft-of-COH-Minutes-09.23.26_: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/draft-of-coh-
+ minutes-09.23.26_cr_edits-1.pdf\n• Draft-of-COH-Minutes-10.28.26.pdf: ht
+ tps://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commissions/docum
+ ents/coh/draft-of-coh-minutes-10.28.26.pdf\n• FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf: https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf\n• FY-2025-26-Measure-W_Preliminary-YE-Report_No
+ v-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
+ missions/documents/coh/fy-2025-26-measure-w_preliminary-ye-report_nov-2026
+ .pdf\n• R2H2HK-Homeless-Housing-Commission-111826F.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/r2h2h
+ k-homeless-housing-commission-111826f.pdf\n• EMAT_Calendar_Nov2_Dec25_20
+ 26.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commiss
+ ions/documents/coh/emat_calendar_nov2_dec25_2026.pdf\nDetails: https://www
+ .oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-11.18.26.pdf":h
+ ttps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docu
+ ments/coh/coh-agenda-11.18.26-2.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26_":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
+ .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
+ sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-W_Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-w_preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="R2H2HK-Homeless-Housing-Co
+ mmission-111826F.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boar
+ ds-amp-commissions/documents/coh/r2h2hk-homeless-housing-commission-111826
+ f.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="EMAT_Calendar_Nov2_Dec25_2
+ 026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
+ sions/documents/coh/emat_calendar_nov2_dec25_2026.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -59,9 +109,48 @@ DTEND;TZID=America/Los_Angeles:20261028T200000
 SUMMARY:Commission on Homelessness
 LOCATION:City Hall - Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, 
  CA\, 94612
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• COH-Agenda-10.28.26-Final.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/2/boards-amp-commissions/documents/coh/coh-a
+ genda-10.28.26-final.pdf\n• Draft-of-COH-Minutes-09.23.26: https://www.o
+ aklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/dr
+ aft-of-coh-minutes-09.23.26_cr_edits-1.pdf\n• Oakland-Commission-on-Home
+ lessness: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
+ ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
+ lic-1.pdf\n• Encampment Closures Policy Presentation COH-Oakland: https:
+ //www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents
+ /coh/encampment_closures_policy_presentation_coh-oakland.pptx.pdf\n• OHS
+ -October-2026-Operational-Update: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/boards-amp-commissions/documents/coh/ohs-october-2026-operational-
+ update-1.pdf\n• HSAP-Six-Month-Update: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/boards-amp-commissions/documents/coh/hsap-six-month-update-
+ 1.pdf\n• Final-FY-25-26-Annual-Report: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/boards-amp-commissions/documents/coh/final-fy-25-26-annual-
+ report-attachment-packet.pdf\nDetails: https://www.oaklandca.gov/Governmen
+ t/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-10.28.26-Final.
+ pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commission
+ s/documents/coh/coh-agenda-10.28.26-final.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-Commission-on-Home
+ lessness":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
+ ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
+ lic-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Encampment Closures Policy
+  Presentation COH-Oakland":https://www.oaklandca.gov/files/assets/city/v/1
+ /boards-amp-commissions/documents/coh/encampment_closures_policy_presentat
+ ion_coh-oakland.pptx.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OHS-October-2026-Operation
+ al-Update":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
+ issions/documents/coh/ohs-october-2026-operational-update-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="HSAP-Six-Month-Update":htt
+ ps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docume
+ nts/coh/hsap-six-month-update-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Final-FY-25-26-Annual-Repo
+ rt":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
+ /documents/coh/final-fy-25-26-annual-report-attachment-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

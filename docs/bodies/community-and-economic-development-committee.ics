@@ -31,12 +31,15 @@ DTSTART;TZID=America/Los_Angeles:20261208T133000
 DTEND;TZID=America/Los_Angeles:20261208T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467584&G
- UID=A336F0E2-CB86-407E-9E04-E98D35C7399E\nDetails: https://oakland.legista
- r.com/MeetingDetail.aspx?ID=1467584&GUID=A336F0E2-CB86-407E-9E04-E98D35C73
- 99E&Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1467584&GUID=A336F0E2-CB86-407E-9E04-E98D35C7399E\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1467584&GUID=A336F0E2-CB86-407
+ E-9E04-E98D35C7399E&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467584&GUID=A336F0E
  2-CB86-407E-9E04-E98D35C7399E&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1467584&GUID=A336F0E2-CB86-407E-9E04-E98D35C73
+ 99E
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -46,14 +49,20 @@ DTSTART;TZID=America/Los_Angeles:20261117T133000
 DTEND;TZID=America/Los_Angeles:20261117T153000
 SUMMARY:Special Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460147&G
- UID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1460147&GUID=85EE9EE4-DBEA-4413
+ -8D69-C149B16D7EA0\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1460147&GUID=85EE9EE4-DBEA-44
+ 13-8D69-C149B16D7EA0&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460147&GUID=85EE9EE
  4-DBEA-4413-8D69-C149B16D7EA0&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7
+ EA0
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D
+ 7EA0
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -63,14 +72,20 @@ DTSTART;TZID=America/Los_Angeles:20261027T133000
 DTEND;TZID=America/Los_Angeles:20261027T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455304&G
- UID=B526A50B-4677-4555-9FA3-1CABBFBA5262\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5262\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5262
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5262\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1455304&GUID=B526A50B-4677-4555
+ -9FA3-1CABBFBA5262\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1455304&GUID=B526A50B-4677-45
+ 55-9FA3-1CABBFBA5262&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455304&GUID=B526A50
  B-4677-4555-9FA3-1CABBFBA5262&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5
+ 262
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA
+ 5262
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -80,14 +95,20 @@ DTSTART;TZID=America/Los_Angeles:20261013T133000
 DTEND;TZID=America/Los_Angeles:20261013T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449215&G
- UID=74628439-60C3-46F4-A79F-961F300B2F22\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2F22\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2F22
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2F22\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1449215&GUID=74628439-60C3-46F4
+ -A79F-961F300B2F22\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1449215&GUID=74628439-60C3-46
+ F4-A79F-961F300B2F22&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449215&GUID=7462843
  9-60C3-46F4-A79F-961F300B2F22&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2
+ F22
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B
+ 2F22
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -97,14 +118,20 @@ DTSTART;TZID=America/Los_Angeles:20260922T133000
 DTEND;TZID=America/Los_Angeles:20260922T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437473&G
- UID=627150E1-C391-4ED1-9F8F-0AE54516CEB0\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516CEB0\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516CEB0
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516CEB0\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1437473&GUID=627150E1-C391-4ED1
+ -9F8F-0AE54516CEB0\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1437473&GUID=627150E1-C391-4E
+ D1-9F8F-0AE54516CEB0&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437473&GUID=627150E
  1-C391-4ED1-9F8F-0AE54516CEB0&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516C
+ EB0
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516
+ CEB0
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -31,9 +31,17 @@ DTSTART;TZID=America/Los_Angeles:20261113T090000
 DTEND;TZID=America/Los_Angeles:20261113T110000
 SUMMARY:Special Oakland Workforce Development Board
 LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• SPECIAL-OAKLAND-WORKFORCE-DEVELOPMENT-BOARD-MEE
+ TING-AGENDA-PACKET-11-13-2026.pdf: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/oakland-workforce-development-board/special-oakla
+ nd-workforce-development-board-meeting-agenda-packet-11-13-2026.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="SPECIAL-OAKLAND-WORKFORCE-
+ DEVELOPMENT-BOARD-MEETING-AGENDA-PACKET-11-13-2026.pdf":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/oakland-workforce-developmen
+ t-board/special-oakland-workforce-development-board-meeting-agenda-packet-
+ 11-13-2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -32,11 +32,14 @@ DTEND;TZID=America/Los_Angeles:20261116T183000
 SUMMARY:Parks and Recreation Advisory Commission
 DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
  RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
- e Park Garden Center.\nAgenda: https://www.oaklandca.gov/files/assets/city
- /v/1/public-meetings/parks-and-recreation-advisory-commission/2026/final2-
- nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https://www.oaklandca.g
- ov/Government/Meetings-Agendas/Public-Meetings
+ e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
+ ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
+ /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,12 +50,15 @@ DTEND;TZID=America/Los_Angeles:20261109T183000
 SUMMARY:CANCELLED: Parks and Recreation Advisory Commission
 DESCRIPTION:Cancelled. DUE TO A LACK OF QUORUM\, THIS MEETING WAS CANCELLED
  . THE NEXT SCHEDULED SPECIAL PARKS AND RECREATION ADVISORY COMMISSION MEET
- ING IS SCHEDULED TO BE HELD ON MONDAY\, NOVEMBER 16\, 2026 AT 4:30 P.M.\nA
- genda: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/par
- ks-and-recreation-advisory-commission/2026/final-nov-2026-prac-packet-1.pd
- f\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-M
- eetings
+ ING IS SCHEDULED TO BE HELD ON MONDAY\, NOVEMBER 16\, 2026 AT 4:30 P.M.\nD
+ ocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/pub
+ lic-meetings/parks-and-recreation-advisory-commission/2026/final-nov-2026-
+ prac-packet-1.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-
+ Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final-nov-2026-prac-packet-1.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -63,11 +69,16 @@ DTEND;TZID=America/Los_Angeles:20261014T183000
 SUMMARY:Parks and Recreation Advisory Commission
 DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
  RAC) will be held on Wednesday\, October 14\, 2026\, at 4:30 pm at the Jac
- k London Aquatic Center.\nAgenda: https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/parks-and-recreation-advisory-commission/2026/prac
- -packet-oct.-2026-final-special-meeting-revised-agenda-10.9.2026.pdf\nDeta
- ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ k London Aquatic Center.\nDocuments:\n• Agenda: https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/parks-and-recreation-advisory-comm
+ ission/2026/prac-packet-oct.-2026-final-special-meeting-revised-agenda-10.
+ 9.2026.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas
+ /Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/prac-packet-oct.-2026-final-special-meeting-revised-agen
+ da-10.9.2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -32,11 +32,21 @@ DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Public Ethics Commission
 LOCATION:City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
  \, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/11-18-2026-pec-regular-meeting-agenda.pdf\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
+DESCRIPTION:Documents:\n• 11-18-2026 - PEC Regular Meeting Agenda: https:
+ //www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meeting
+ s/2026/11-18-2026-pec-regular-meeting-agenda.pdf\n• Public Comment on It
+ em 8 received 10-27-26: https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-ethics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-
+ item-8.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas
+ /Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-18-2026 - PEC Regular M
+ eeting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethi
+ cs-commission/meetings/2026/11-18-2026-pec-regular-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public Comment on Item 8 r
+ eceived 10-27-26":https://www.oaklandca.gov/files/assets/city/v/1/public-e
+ thics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-item-8
+ .pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,11 +57,21 @@ DTEND;TZID=America/Los_Angeles:20261028T183000
 SUMMARY:Special Public Ethics Commission
 LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
  \, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
+DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
+ www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
+ 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
+ ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
+ lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
+ nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
+ ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
+ -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
+ l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
+ ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
+ s.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

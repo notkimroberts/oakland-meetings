@@ -32,12 +32,15 @@ DTEND;TZID=America/Los_Angeles:20261116T193000
 SUMMARY:Mayor's Commission on Persons with Disabilities
 LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
  a\, Oakland\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/mayors-commission-on-persons-with-disabilities/2026/mcpd-agenda-p
- ackage-november-16-2026.pdf\nJoin online: https://us06web.zoom.us/j/881721
- 40758\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
- ic-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
+ 26/mcpd-agenda-package-november-16-2026.pdf\nJoin online: https://us06web.
+ zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
+ -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -48,9 +51,14 @@ DTEND;TZID=America/Los_Angeles:20261019T193000
 SUMMARY:Mayor's Commission on Persons with Disabilities
 LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
  a\, Oakland\, CA\, 94612
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• Cancellation notice: https://www.oaklandca.gov/
+ files/assets/city/v/1/boards-amp-commissions/documents/mcpd/files/mcpd-oct
+ ober-19-2026-agenda-notice-of-cancellation.pdf\nDetails: https://www.oakla
+ ndca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cancellation notice":https
+ ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
+ s/mcpd/files/mcpd-october-19-2026-agenda-notice-of-cancellation.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -61,12 +69,15 @@ DTEND;TZID=America/Los_Angeles:20261010T140000
 SUMMARY:Special Mayor's Commission on Persons with Disabilities
 LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
  a\, Oakland\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/boards-
- amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda-package-special
- -retreat-october-10-2026.pdf\nJoin online: https://us02web.zoom.us/j/88172
- 140758\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pub
- lic-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda
+ -package-special-retreat-october-10-2026.pdf\nJoin online: https://us02web
+ .zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meet
+ ings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
+ s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -32,11 +32,14 @@ DTEND;TZID=America/Los_Angeles:20261112T210000
 SUMMARY:Housing\, Residential Rent and Relocation Board
 LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
  nd\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/housing
- -comm-dev/documents/hrrrb-agenda-packet-full-board-regular-meeting-novembe
- r-12-2026.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agen
- das/Public-Meetings
+DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
+ dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
+ et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
+ aklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
+ ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
+ ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,12 +50,16 @@ DTEND;TZID=America/Los_Angeles:20261022T210000
 SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board
 LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
  nd\, CA\, 94612
-DESCRIPTION:Cancelled. CANCELLED Meeting due to lack of quorum.\nAgenda: ht
- tps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/housing-resi
- dential-rent-and-relocation-board/2026/hrrrb-agenda-packet-full-board-regu
- lar-meeting-october-22-2026.pdf\nDetails: https://www.oaklandca.gov/Govern
- ment/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Cancelled. CANCELLED Meeting due to lack of quorum.\nDocuments:
+ \n• Agenda - October 22\, 2026: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/housing-residential-rent-and-relocation-board/2026
+ /hrrrb-agenda-packet-full-board-regular-meeting-october-22-2026.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - October 22, 2026"
+ :https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/housing-r
+ esidential-rent-and-relocation-board/2026/hrrrb-agenda-packet-full-board-r
+ egular-meeting-october-22-2026.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT

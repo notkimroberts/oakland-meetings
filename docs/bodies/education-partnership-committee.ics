@@ -31,14 +31,20 @@ DTSTART;TZID=America/Los_Angeles:20260928T153000
 DTEND;TZID=America/Los_Angeles:20260928T173000
 SUMMARY:Special Education Partnership Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1443502&G
- UID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B
- &Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8
+ -9CBF-906FA2D9CF1B\nVideo: https://oakland.legistar.com/#\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1443502&GUID=196A477D-8009-42
+ F8-9CBF-906FA2D9CF1B&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443502&GUID=196A477
  D-8009-42F8-9CBF-906FA2D9CF1B&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9C
+ F1B
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9
+ CF1B
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

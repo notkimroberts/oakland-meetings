@@ -31,11 +31,16 @@ DTSTART;TZID=America/Los_Angeles:20261119T170000
 DTEND;TZID=America/Los_Angeles:20261119T190000
 SUMMARY:Wildfire Prevention Commission
 LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin
-  online: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oakla
- ndca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
+ ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
+ ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
+ ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
+ sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
+ v_2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

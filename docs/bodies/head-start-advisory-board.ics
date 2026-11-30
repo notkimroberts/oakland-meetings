@@ -32,12 +32,15 @@ DTEND;TZID=America/Los_Angeles:20261119T164500
 SUMMARY:Head Start Advisory Board
 LOCATION:Oakland City Hall - Council Chambers - 3rd Floor\, 1 Frank H. Ogaw
  a Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/head-start-advisory-board/2026/head-start-advisory-board-meeting-
- agenda-packet-11.19.26.pdf\nJoin online: https://us02web.zoom.us/j/8254709
- 3209\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publi
- c-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/head-start-advisory-board/2026/head-start-advisor
+ y-board-meeting-agenda-packet-11.19.26.pdf\nJoin online: https://us02web.z
+ oom.us/j/82547093209\nDetails: https://www.oaklandca.gov/Government/Meetin
+ gs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
+ 26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -48,12 +51,16 @@ DTEND;TZID=America/Los_Angeles:20261015T170000
 SUMMARY:Head Start Advisory Board
 LOCATION:Oakland City Hall - Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oak
  land\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/head-start-advisory-board/2026/updated-final-head-start-advisory-
- board-meeting-agenda-packet-october-15-2026-2.pdf\nJoin online: https://us
- 02web.zoom.us/j/82547093209\nDetails: https://www.oaklandca.gov/Government
- /Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/head-start-advisory-board/2026/updated-final-head
+ -start-advisory-board-meeting-agenda-packet-october-15-2026-2.pdf\nJoin on
+ line: https://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandc
+ a.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
+ 26/updated-final-head-start-advisory-board-meeting-agenda-packet-october-1
+ 5-2026-2.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

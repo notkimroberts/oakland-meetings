@@ -30,9 +30,15 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:Privacy Advisory Commission
-DESCRIPTION:Join online: https://oaklandca-gov.zoom.us/j/82683698612\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 11.5.26_PAC-Agenda-packet.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commissio
+ n/2026/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.z
+ oom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetin
+ gs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
+ pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
+ cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -41,9 +47,16 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261001T170000
 DTEND;TZID=America/Los_Angeles:20261001T190000
 SUMMARY:Privacy Advisory Commission
-DESCRIPTION:Join online: https://oaklandca-gov.zoom.us/j/82683698612\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• October-1-2026-Privacy-Advisory-Commission-Pack
+ et.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/pr
+ ivacy-advisory-commission/2026/october-1-2026-privacy-advisory-commission-
+ packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/82683698612\nDeta
+ ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="October-1-2026-Privacy-Adv
+ isory-Commission-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/privacy-advisory-commission/2026/october-1-2026-privacy
+ -advisory-commission-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

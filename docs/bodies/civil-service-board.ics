@@ -30,9 +30,16 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T173000
 DTEND;TZID=America/Los_Angeles:20261119T193000
 SUMMARY:CANCELLED: Civil Service Board
-DESCRIPTION:Cancelled. Canceled Meeting\nDetails: https://www.oaklandca.gov
- /Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• Nov-19-csb-agenda-
+ canceled-meeting.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boar
+ ds-amp-commissions/documents/csb/csb-agendas/nov-19-csb-agenda-canceled-me
+ eting.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Nov-19-csb-agenda-canceled
+ -meeting.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-c
+ ommissions/documents/csb/csb-agendas/nov-19-csb-agenda-canceled-meeting.pd
+ f
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -41,9 +48,14 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261015T173000
 DTEND;TZID=America/Los_Angeles:20261015T193000
 SUMMARY:Civil Service Board
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• October-15-2026-CSB-Agenda.pdf: https://www.oak
+ landca.gov/files/assets/city/v/1/boards-amp-commissions/documents/csb/csb-
+ agendas/october-15-2026-csb-agenda.pdf\nDetails: https://www.oaklandca.gov
+ /Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="October-15-2026-CSB-Agenda
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/csb/csb-agendas/october-15-2026-csb-agenda.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

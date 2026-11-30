@@ -31,12 +31,15 @@ DTSTART;TZID=America/Los_Angeles:20261208T113000
 DTEND;TZID=America/Los_Angeles:20261208T133000
 SUMMARY:Public Works Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467583&G
- UID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47822\nDetails: https://oakland.legista
- r.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47
- 822&Options=info|&Search=
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47822\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F4-79A6-4F6
+ E-B6C5-E6EEF2B47822&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F
  4-79A6-4F6E-B6C5-E6EEF2B47822&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47
+ 822
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

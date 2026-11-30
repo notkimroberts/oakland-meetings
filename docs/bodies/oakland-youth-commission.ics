@@ -32,11 +32,14 @@ DTEND;TZID=America/Los_Angeles:20261116T193000
 SUMMARY:Oakland Youth Commission
 LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/oakland-youth-commission/2026/oyc-agenda11.16.26[posting].pdf\nDe
- tails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetin
- gs
+DESCRIPTION:Documents:\n• Agenda Packet: https://www.oaklandca.gov/files/
+ assets/city/v/1/public-meetings/oakland-youth-commission/2026/oyc-agenda11
+ .16.26[posting].pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda Packet":https://www
+ .oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commiss
+ ion/2026/oyc-agenda11.16.26[posting].pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,10 +50,19 @@ DTEND;TZID=America/Los_Angeles:20261102T193000
 SUMMARY:Oakland Youth Commission
 LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/boards-
- amp-commissions/documents/oyc/oyc-agenda11.2.26[posting].pdf\nDetails: htt
- ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda11.2.26[posting].p
+ df\n• Meeting Minutes: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/oakland-youth-commission/2026/oyc-minutes11.2.26[posting].p
+ df\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-age
+ nda11.2.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
+ ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
+ ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -61,10 +73,19 @@ DTEND;TZID=America/Los_Angeles:20261019T193000
 SUMMARY:Oakland Youth Commission
 LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/boards-
- amp-commissions/documents/oyc/oyc-agenda10.19.26[posting].pdf\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -75,10 +96,19 @@ DTEND;TZID=America/Los_Angeles:20261005T193000
 SUMMARY:Oakland Youth Commission
 LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 4\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/boards-
- amp-commissions/documents/oyc/oyc-agenda10.5.26[posting]-final.pdf\nDetail
- s: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• OYC Meeting Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.5.2
+ 6[posting]-final.pdf\n• 10.05.26 OYC Meeting Minutes: https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-min
+ utes10.5.26[posting].pdf\nDetails: https://www.oaklandca.gov/Government/Me
+ etings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OYC Meeting Agenda":https:
+ //www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents
+ /oyc/oyc-agenda10.5.26[posting]-final.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.05.26 OYC Meeting Minut
+ es":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
+ /documents/oyc/oyc-minutes10.5.26[posting].pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
