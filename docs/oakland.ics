@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:legistar-mtg-1469621@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261215T153000
+DTEND;TZID=America/Los_Angeles:20261215T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1468526@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261210T103000
@@ -1235,16 +1247,17 @@ DESCRIPTION:12/14/26 Discipline Committee Post-Skelly Decision Review Once
  quorum\, the committee will move directly into a Closed Session. The durat
  ion of the Closed Session is uncertain. After the session concludes\, quor
  um will be reestablished\, and the meeting will be adjourned.\nDocuments:\
- n• Discipline-Committee-Post-Skelly-Descision-Review.12.14.26.pdf: https
- ://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas/discp
- line-committee-agendas/discipline-committee-post-skelly-descision-review.1
- 2.14.26.pdf\nJoin online: https://us02web.zoom.us/j/88471044888\nDetails: 
- https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ n• Discipline-Committee-Post-Skelly-Descision-Review.12.14.26.pdf (PDF\,
+  152KB): https://www.oaklandca.gov/files/assets/city/v/1/police-commission
+ /agendas/discpline-committee-agendas/discipline-committee-post-skelly-desc
+ ision-review.12.14.26.pdf\nJoin online: https://us02web.zoom.us/j/88471044
+ 888\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public
+ -Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
- Skelly-Descision-Review.12.14.26.pdf":https://www.oaklandca.gov/files/asse
- ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
- ne-committee-post-skelly-descision-review.12.14.26.pdf
+ Skelly-Descision-Review.12.14.26.pdf (PDF, 152KB)":https://www.oaklandca.g
+ ov/files/assets/city/v/1/police-commission/agendas/discpline-committee-age
+ ndas/discipline-committee-post-skelly-descision-review.12.14.26.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1285,18 +1298,25 @@ DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
  .oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/p
  c-cmte-cancellation-notices/2026/12.9.2026-pc-cmte-cancellation-notice_.pd
  f\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeting
-  Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
- issions/documents/pc/2026-planning-commission-committee-landmarks-board-me
- eting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings
- -Agendas/Public-Meetings
+  Calendar (PDF\, 588KB): https://www.oaklandca.gov/files/assets/city/v/1/b
+ oards-amp-commissions/documents/pc/2026-planning-commission-committee-land
+ marks-board-meeting-calendar.pdf\n• 2027 Planning Commission\, Committee
+ s\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/files/
+ assets/city/v/2/public-meetings/planning-commission/meeting-calendars/2027
+ -planning-commission-committees-lpab-calendar.pdf\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
  cancellation-notices/2026/12.9.2026-pc-cmte-cancellation-notice_.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar (PDF, 588KB)":https://www
+ .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/pc/2
+ 026-planning-commission-committee-landmarks-board-meeting-calendar.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
  Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
+ v/files/assets/city/v/2/public-meetings/planning-commission/meeting-calend
+ ars/2027-planning-commission-committees-lpab-calendar.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -1336,6 +1356,46 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission,
  files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boar
  d/2026/2027-meeting-calendar-draft.pdf
 STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-2bd304f3-9acd-42c6-a18a-f24ae9b56233@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261203T183000
+DTEND;TZID=America/Los_Angeles:20261203T203000
+SUMMARY:Cannabis Regulatory Commission
+LOCATION:City Hall - Council Chambers\, 1 Frank H. Ogawa Plaza\, Oakland\, 
+ CA\, 94612
+DESCRIPTION:Documents:\n• CRC-Agenda-Dec-Regular-Meeting-PACKET.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf\nJoin online: https:
+ //us06web.zoom.us/j/83746265075\nDetails: https://www.oaklandca.gov/Govern
+ ment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Agenda-Dec-Regular-Mee
+ ting-PACKET.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-3d1b5d2b-665f-4284-a158-f2efdf7e0869@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T180000
+SUMMARY:Children's Initiative Oversight Commission
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• Children's Initiative Agenda 120326.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/cioc/childrens-initiative-agenda120326.pdf\nJoin online: https
+ ://us06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
+ da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
+ commissions/documents/cioc/childrens-initiative-agenda120326.pdf
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3ee50c1f-70b9-48a6-934e-96982803c837@oakland-feed
@@ -1407,27 +1467,30 @@ DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
  DEIR CPC Report with Attachments: https://www.oaklandca.gov/files/assets/c
  ity/v/3/public-meetings/planning-commission/2026/12.2.2026_pc__item-1_pln2
  4086-er01-7825-san-leandro-street-deir-cpc-report-with-attachments.pdf\n
- • 12.2.2026 PC Item 2_Staff Report PLN26054 5055 Telegraph Ave: https://
- www.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commissio
- n/2026/12.2.2026-pc-item-2_staff-report-pln26054-5055-telegraph-ave.pdf\n
- • 12.2.2026 PC Item 2_Attachment C Zoning Determination DET08-055: https
- ://www.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commis
- sion/2026/12.2.2026-pc-item-2-attachment-c.-zoning-determination-det08-055
- .pdf\n• 12.2.2026 Item 2_Attachment D. Zoning Determination DET12-038: h
- ttps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-co
- mmission/2026/12.2.2026-item-2-attachment-d.-zoning-determination-det12-03
- 8.pdf\n• 12.2.2026 PC Item 2_Attachment E. 5055 Telegraph Ave supplement
- al activities questionnaire: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/planning-commission/2026/12.2.2026-pc-item-2-attachment
- _e.-5055-telegraph-ave-supplemental-activities-questionnaire.pdf\n• 12.2
- .2026 PC Item 2 Attachment F. 5055 Telegraph Ave site plan: https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/planning-commission/2026
- /12.2.2026-pc-item-2-attachment-f.-5055-telegraph-ave-site-plan.pdf\n• 1
- 2.2.2026 PC Item 2 Attachment G. Applicant CUP Findings for Alcoholic Beve
- rage Sales: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
- s/planning-commission/2026/12.2.2026-pc-item-2-attachment-g.-applicant-cup
- -findings-for-alcoholic-beverage-sales.pdf\nDetails: https://www.oaklandca
- .gov/Government/Meetings-Agendas/Public-Meetings
+ • 12.2.2026-PC Item 2 Presentation_5055 Telegraph: https://www.oaklandca
+ .gov/files/assets/city/v/1/public-meetings/planning-commission/2026/12.2.2
+ 026-pc_item-2-presentation_5055-telegraph.pdf\n• 12.2.2026 PC Item 2_Sta
+ ff Report PLN26054 5055 Telegraph Ave: https://www.oaklandca.gov/files/ass
+ ets/city/v/1/public-meetings/planning-commission/2026/12.2.2026-pc-item-2_
+ staff-report-pln26054-5055-telegraph-ave.pdf\n• 12.2.2026 PC Item 2_Atta
+ chment C Zoning Determination DET08-055: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/public-meetings/planning-commission/2026/12.2.2026-pc-item-
+ 2-attachment-c.-zoning-determination-det08-055.pdf\n• 12.2.2026 Item 2_A
+ ttachment D. Zoning Determination DET12-038: https://www.oaklandca.gov/fil
+ es/assets/city/v/1/public-meetings/planning-commission/2026/12.2.2026-item
+ -2-attachment-d.-zoning-determination-det12-038.pdf\n• 12.2.2026 PC Item
+  2_Attachment E. 5055 Telegraph Ave supplemental activities questionnaire:
+  https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-
+ commission/2026/12.2.2026-pc-item-2-attachment_e.-5055-telegraph-ave-suppl
+ emental-activities-questionnaire.pdf\n• 12.2.2026 PC Item 2 Attachment F
+ . 5055 Telegraph Ave site plan: https://www.oaklandca.gov/files/assets/cit
+ y/v/1/public-meetings/planning-commission/2026/12.2.2026-pc-item-2-attachm
+ ent-f.-5055-telegraph-ave-site-plan.pdf\n• 12.2.2026 PC Item 2 Attachmen
+ t G. Applicant CUP Findings for Alcoholic Beverage Sales: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-meetings/planning-commission/2026/1
+ 2.2.2026-pc-item-2-attachment-g.-applicant-cup-findings-for-alcoholic-beve
+ rage-sales.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Age
+ ndas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/4/public-meetings/planning-commission/2026/rev
@@ -1458,6 +1521,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 PC Item 1 PLN240
  www.oaklandca.gov/files/assets/city/v/3/public-meetings/planning-commissio
  n/2026/12.2.2026_pc__item-1_pln24086-er01-7825-san-leandro-street-deir-cpc
  -report-with-attachments.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026-PC Item 2 Presen
+ tation_5055 Telegraph":https://www.oaklandca.gov/files/assets/city/v/1/pub
+ lic-meetings/planning-commission/2026/12.2.2026-pc_item-2-presentation_505
+ 5-telegraph.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 PC Item 2_Staff 
  Report PLN26054 5055 Telegraph Ave":https://www.oaklandca.gov/files/assets
  /city/v/1/public-meetings/planning-commission/2026/12.2.2026-pc-item-2_sta
@@ -1605,18 +1672,18 @@ DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The N
  .oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/p
  c-cmte-cancellation-notices/2026/november-25-pc-cmte-cancellation-notice.p
  df\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meetin
- g Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
- missions/documents/pc/2026-planning-commission-committee-landmarks-board-m
- eeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
- s-Agendas/Public-Meetings
+ g Calendar (PDF\, 588KB): https://www.oaklandca.gov/files/assets/city/v/1/
+ boards-amp-commissions/documents/pc/2026-planning-commission-committee-lan
+ dmarks-board-meeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Gove
+ rnment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
  cancellation-notices/2026/november-25-pc-cmte-cancellation-notice.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
+ Committees, and Landmarks Board Meeting Calendar (PDF, 588KB)":https://www
+ .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/pc/2
+ 026-planning-commission-committee-landmarks-board-meeting-calendar.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -1764,20 +1831,55 @@ BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T190000
-SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
- ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
- ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261119T200000
+SUMMARY:CANCELLED: Special Wildfire Prevention Commission
+LOCATION:Mosswood Recreation Center\, 3612 Webster St\, Oakland\, CA 94609\
+ , Oakland\, CA\, 94609
+DESCRIPTION:Cancelled. Cancelled Special Meeting of the Commission on Homel
+ essness\nDocuments:\n• COH-Agenda-11.18.26.pdf: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/coh-agenda-11
+ .18.26-2.pdf\n• Draft-of-COH-Minutes-09.23.26_: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/draft-of-coh-
+ minutes-09.23.26_cr_edits-1.pdf\n• Draft-of-COH-Minutes-10.28.26.pdf: ht
+ tps://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commissions/docum
+ ents/coh/draft-of-coh-minutes-10.28.26.pdf\n• FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf: https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf\n• FY-2025-26-Measure-W_Preliminary-YE-Report_No
+ v-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
+ missions/documents/coh/fy-2025-26-measure-w_preliminary-ye-report_nov-2026
+ .pdf\n• R2H2HK-Homeless-Housing-Commission-111826F.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/r2h2h
+ k-homeless-housing-commission-111826f.pdf\n• EMAT_Calendar_Nov2_Dec25_20
+ 26.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commiss
+ ions/documents/coh/emat_calendar_nov2_dec25_2026.pdf\nDetails: https://www
+ .oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
- sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
- v_2026.pdf
-STATUS:CONFIRMED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-11.18.26.pdf":h
+ ttps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docu
+ ments/coh/coh-agenda-11.18.26-2.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26_":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
+ .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
+ sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-W_Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-w_preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="R2H2HK-Homeless-Housing-Co
+ mmission-111826F.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boar
+ ds-amp-commissions/documents/coh/r2h2hk-homeless-housing-commission-111826
+ f.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="EMAT_Calendar_Nov2_Dec25_2
+ 026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
+ sions/documents/coh/emat_calendar_nov2_dec25_2026.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
@@ -2079,15 +2181,15 @@ DTEND;TZID=America/Los_Angeles:20261112T220000
 SUMMARY:Police Commission
 LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
 DESCRIPTION:Documents:\n• 11.12.26-OPC-Regular-Meeting-Agenda-11.12.26.fi
- n.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission/a
- gendas/11.12.26-opc-regular-meeting-agenda-11.12.26.fin.pdf\nJoin online: 
- https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.gov/
- Government/Meetings-Agendas/Public-Meetings
+ n.pdf (PDF\, 1MB): https://www.oaklandca.gov/files/assets/city/v/1/police-
+ commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.fin.pdf\nJ
+ oin online: https://us02web.zoom.us/j/88294451366\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.12.26-OPC-Regular-Meeti
- ng-Agenda-11.12.26.fin.pdf":https://www.oaklandca.gov/files/assets/city/v/
- 1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.f
- in.pdf
+ ng-Agenda-11.12.26.fin.pdf (PDF, 1MB)":https://www.oaklandca.gov/files/ass
+ ets/city/v/1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda
+ -11.12.26.fin.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2557,18 +2659,18 @@ DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
  w.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/
  pc-cmte-cancellation-notices/2026/october-28_pc-cmte-cancellation-notice_.
  pdf\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeti
- ng Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-co
- mmissions/documents/pc/2026-planning-commission-committee-landmarks-board-
- meeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meetin
- gs-Agendas/Public-Meetings
+ ng Calendar (PDF\, 588KB): https://www.oaklandca.gov/files/assets/city/v/1
+ /boards-amp-commissions/documents/pc/2026-planning-commission-committee-la
+ ndmarks-board-meeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Gov
+ ernment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
  cancellation-notices/2026/october-28_pc-cmte-cancellation-notice_.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
+ Committees, and Landmarks Board Meeting Calendar (PDF, 588KB)":https://www
+ .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/pc/2
+ 026-planning-commission-committee-landmarks-board-meeting-calendar.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -2684,15 +2786,15 @@ DTEND;TZID=America/Los_Angeles:20261022T220000
 SUMMARY:Police Commission
 LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
 DESCRIPTION:Documents:\n• 10.22.26-OPC-Regular-Meeting-Agenda-10.22.26-FI
- N.docx22.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commi
- ssion/agendas/10.22.26-opc-regular-meeting-agenda-10.22.26-fin.docx22.pdf\
- nJoin online: https://us02web.zoom.us/j/88294451366\nDetails: https://www.
- oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ N.docx22.pdf (PDF\, 513KB): https://www.oaklandca.gov/files/assets/city/v/
+ 1/police-commission/agendas/10.22.26-opc-regular-meeting-agenda-10.22.26-f
+ in.docx22.pdf\nJoin online: https://us02web.zoom.us/j/88294451366\nDetails
+ : https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.22.26-OPC-Regular-Meeti
- ng-Agenda-10.22.26-FIN.docx22.pdf":https://www.oaklandca.gov/files/assets/
- city/v/1/police-commission/agendas/10.22.26-opc-regular-meeting-agenda-10.
- 22.26-fin.docx22.pdf
+ ng-Agenda-10.22.26-FIN.docx22.pdf (PDF, 513KB)":https://www.oaklandca.gov/
+ files/assets/city/v/1/police-commission/agendas/10.22.26-opc-regular-meeti
+ ng-agenda-10.22.26-fin.docx22.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2984,13 +3086,13 @@ DTSTART;TZID=America/Los_Angeles:20261014T180000
 DTEND;TZID=America/Los_Angeles:20261014T200000
 SUMMARY:Budget Advisory Commission
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/budget-advisory-commission/2026/bac-2026-14-10-ag
- enda-packet-revised.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
- tings-Agendas/Public-Meetings
+ city/v/2/public-meetings/budget-advisory-commission/2026/bac-2026-10-14-ag
+ enda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Ag
+ endas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
- 026/bac-2026-14-10-agenda-packet-revised.pdf
+ dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
+ 026/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3028,37 +3130,38 @@ DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
  oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc
  -cmte-cancellation-notices/2026/10.14.2026-pc-cmte-cancellation-notice.pdf
  \n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeting 
- Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
- ssions/documents/pc/2026-planning-commission-committee-landmarks-board-mee
- ting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-
- Agendas/Public-Meetings
+ Calendar (PDF\, 588KB): https://www.oaklandca.gov/files/assets/city/v/1/bo
+ ards-amp-commissions/documents/pc/2026-planning-commission-committee-landm
+ arks-board-meeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Govern
+ ment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
  cancellation-notices/2026/10.14.2026-pc-cmte-cancellation-notice.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
+ Committees, and Landmarks Board Meeting Calendar (PDF, 588KB)":https://www
+ .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/pc/2
+ 026-planning-commission-committee-landmarks-board-meeting-calendar.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-c63f755c-36c4-47d6-9810-e9d2d8a04a78@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261012T173000
-DTEND;TZID=America/Los_Angeles:20261012T193000
-SUMMARY:Alameda County-Oakland Community Action Partnership
-LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
- ip/2026/administering-board-agenda-10.12.26-final.pdf\nDetails: https://ww
- w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261012T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Advocacy Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
+ • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
+ tee-meeting-agenda-10.8.26-cancellation.pdf\nDetails: https://www.oaklandc
+ a.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/administering-board-agenda-10.12.26-final.pdf
-STATUS:CONFIRMED
+ nity-action-partnership/2026/advocacy-committee-meeting-agenda-10.8.26-can
+ cellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
@@ -3101,15 +3204,15 @@ DTEND;TZID=America/Los_Angeles:20261008T220000
 SUMMARY:Police Commission
 LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
 DESCRIPTION:Documents:\n• 10.8.26-OPC-Regular-Meeting-Agenda-10.8.26.pdf.
- fin.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission
- /agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.pdf.fin.pdf\nJoin onli
- ne: https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+ fin.pdf (PDF\, 3MB): https://www.oaklandca.gov/files/assets/city/v/1/polic
+ e-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.pdf.fin.pd
+ f\nJoin online: https://us02web.zoom.us/j/88294451366\nDetails: https://ww
+ w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
- g-Agenda-10.8.26.pdf.fin.pdf":https://www.oaklandca.gov/files/assets/city/
- v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
- df.fin.pdf
+ g-Agenda-10.8.26.pdf.fin.pdf (PDF, 3MB)":https://www.oaklandca.gov/files/a
+ ssets/city/v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agend
+ a-10.8.26.pdf.fin.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

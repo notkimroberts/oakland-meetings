@@ -28,19 +28,54 @@ BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T190000
-SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
- ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
- ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261119T200000
+SUMMARY:CANCELLED: Special Wildfire Prevention Commission
+LOCATION:Mosswood Recreation Center\, 3612 Webster St\, Oakland\, CA 94609\
+ , Oakland\, CA\, 94609
+DESCRIPTION:Cancelled. Cancelled Special Meeting of the Commission on Homel
+ essness\nDocuments:\n• COH-Agenda-11.18.26.pdf: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/coh-agenda-11
+ .18.26-2.pdf\n• Draft-of-COH-Minutes-09.23.26_: https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/coh/draft-of-coh-
+ minutes-09.23.26_cr_edits-1.pdf\n• Draft-of-COH-Minutes-10.28.26.pdf: ht
+ tps://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commissions/docum
+ ents/coh/draft-of-coh-minutes-10.28.26.pdf\n• FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf: https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf\n• FY-2025-26-Measure-W_Preliminary-YE-Report_No
+ v-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
+ missions/documents/coh/fy-2025-26-measure-w_preliminary-ye-report_nov-2026
+ .pdf\n• R2H2HK-Homeless-Housing-Commission-111826F.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/r2h2h
+ k-homeless-housing-commission-111826f.pdf\n• EMAT_Calendar_Nov2_Dec25_20
+ 26.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commiss
+ ions/documents/coh/emat_calendar_nov2_dec25_2026.pdf\nDetails: https://www
+ .oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
- sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
- v_2026.pdf
-STATUS:CONFIRMED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-11.18.26.pdf":h
+ ttps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docu
+ ments/coh/coh-agenda-11.18.26-2.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26_":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
+ .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
+ sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-Q-Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-q-preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="FY-2025-26-Measure-W_Preli
+ minary-YE-Report_Nov-2026.pdf":https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/coh/fy-2025-26-measure-w_preliminary
+ -ye-report_nov-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="R2H2HK-Homeless-Housing-Co
+ mmission-111826F.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boar
+ ds-amp-commissions/documents/coh/r2h2hk-homeless-housing-commission-111826
+ f.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="EMAT_Calendar_Nov2_Dec25_2
+ 026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
+ sions/documents/coh/emat_calendar_nov2_dec25_2026.pdf
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

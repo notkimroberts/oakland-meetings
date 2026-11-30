@@ -25,6 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-3d1b5d2b-665f-4284-a158-f2efdf7e0869@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T180000
+SUMMARY:Children's Initiative Oversight Commission
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• Children's Initiative Agenda 120326.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/cioc/childrens-initiative-agenda120326.pdf\nJoin online: https
+ ://us06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
+ da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
+ commissions/documents/cioc/childrens-initiative-agenda120326.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-1a57532e-7b93-4048-97f0-3c208f2551f2@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261104T160000

@@ -70,13 +70,13 @@ DTSTART;TZID=America/Los_Angeles:20261014T180000
 DTEND;TZID=America/Los_Angeles:20261014T200000
 SUMMARY:Budget Advisory Commission
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/budget-advisory-commission/2026/bac-2026-14-10-ag
- enda-packet-revised.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
- tings-Agendas/Public-Meetings
+ city/v/2/public-meetings/budget-advisory-commission/2026/bac-2026-10-14-ag
+ enda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Ag
+ endas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
- 026/bac-2026-14-10-agenda-packet-revised.pdf
+ dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
+ 026/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
