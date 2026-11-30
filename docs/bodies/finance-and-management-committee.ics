@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Oakland Legistar Feed//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Oakland: Finance & Management Committee
+X-WR-CALNAME:Oakland: Finance and Management Committee
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
@@ -25,86 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-mtg-1467582@oakland-feed
+UID:legistar-mtg-1456094@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261208T093000
-DTEND;TZID=America/Los_Angeles:20261208T113000
-SUMMARY:Finance & Management Committee
+DTSTART;TZID=America/Los_Angeles:20261027T093000
+DTEND;TZID=America/Los_Angeles:20261027T113000
+SUMMARY:Finance and Management Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467582&G
- UID=0829024B-BF6A-4ACD-B775-802CF92E46A4\nDetails: https://oakland.legista
- r.com/MeetingDetail.aspx?ID=1467582&GUID=0829024B-BF6A-4ACD-B775-802CF92E4
- 6A4&Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467582&GUID=0829024
- B-BF6A-4ACD-B775-802CF92E46A4&Options=info|&Search=
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1460145@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261117T093000
-DTEND;TZID=America/Los_Angeles:20261117T113000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460145&G
- UID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0
- &Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460145&GUID=FB44F8A
- B-7479-4EE7-9411-30E0E17A74C0&Options=info|&Search=
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1455302@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261027T090000
-DTEND;TZID=America/Los_Angeles:20261027T110000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455302&G
- UID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6
- &Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455302&GUID=7AB719F
- 7-B36B-4B20-AAED-804B920E5EB6&Options=info|&Search=
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1449213@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261013T093000
-DTEND;TZID=America/Los_Angeles:20261013T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449213&G
- UID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2
- &Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449213&GUID=00A33B9
- 3-5A51-486A-9A38-A2C8103AD2E2&Options=info|&Search=
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1437471@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20260922T093000
-DTEND;TZID=America/Los_Angeles:20260922T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437471&G
- UID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\nMinutes: https://oakland.legista
- r.com/View.ashx?M=M&ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\n
- Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
- om/MeetingDetail.aspx?ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3
- &Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437471&GUID=994BDE5
- A-24FC-4681-A651-41E0F2BA31A3&Options=info|&Search=
-STATUS:CONFIRMED
+DESCRIPTION:At The Call Of The Finance And Management Committee Chair\, The
+  Tuesday\, October 27\, 2026 Finance And Management Committee Meeting At 9
+ :30 A.M.\, Is Cancelled. A Special Finance And Management Committee Meetin
+ g Is Scheduled To Be Held On Tuesday\, Octobe\nDetails: https://oakland.le
+ gistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

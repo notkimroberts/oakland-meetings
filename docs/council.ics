@@ -146,6 +146,18 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1461884@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261130T123000
+DTEND;TZID=America/Los_Angeles:20261130T143000
+SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
+  and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1464211@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261126T103000
@@ -177,6 +189,20 @@ DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460150&G
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460150&GUID=B3926A8
  6-EA27-433F-8497-6A1D54B9114C&Options=info|&Search=
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1464032@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Public Safety Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The November 12\, 2026 Rules And Legislation Com
+ mittee\, This Meeting Has Been Cancelled. A Special Public Safety Committe
+ e Meeting Is Scheduled To Be Held On Tuesday\, November 17\, 2026 At 5 P.M
+ .\, In Its Place\nDetails: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460149@oakland-feed
@@ -316,6 +342,19 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456404&GUID=2764B05
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1456469@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261103T153000
+DTEND;TZID=America/Los_Angeles:20261103T173000
+SUMMARY:Meeting of the Oakland City Council - CANCELLATION
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:The Regularly Scheduled City Council Meeting Has Been Cancelled
+  In Observance Of Election Day\nDetails: https://oakland.legistar.com/Cale
+ ndar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1455307@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261029T103000
@@ -399,6 +438,21 @@ DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455303&G
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455303&GUID=229D359
  7-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Search=
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1456094@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T093000
+DTEND;TZID=America/Los_Angeles:20261027T113000
+SUMMARY:Finance and Management Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The Finance And Management Committee Chair\, The
+  Tuesday\, October 27\, 2026 Finance And Management Committee Meeting At 9
+ :30 A.M.\, Is Cancelled. A Special Finance And Management Committee Meetin
+ g Is Scheduled To Be Held On Tuesday\, Octobe\nDetails: https://oakland.le
+ gistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455302@oakland-feed
@@ -622,6 +676,19 @@ DESCRIPTION:THIS MEETING HAS BEEN CANCELLED DUE TO A LACK OF QUORUM. THE NE
  D=1443504&GUID=111CC445-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443504&GUID=111CC44
  5-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1443685@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260929T153000
+DTEND;TZID=America/Los_Angeles:20260929T173000
+SUMMARY:CANCELLED: Special Joint Meeting of the Oakland City Council\, OPSP
+ OC\, CPAB\, and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:This Meeting Has Been Cancelled\nDetails: https://oakland.legis
+ tar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT

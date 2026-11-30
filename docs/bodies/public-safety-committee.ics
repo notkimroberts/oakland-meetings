@@ -40,6 +40,20 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467586&GUID=97D9B07
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1464032@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Public Safety Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The November 12\, 2026 Rules And Legislation Com
+ mittee\, This Meeting Has Been Cancelled. A Special Public Safety Committe
+ e Meeting Is Scheduled To Be Held On Tuesday\, November 17\, 2026 At 5 P.M
+ .\, In Its Place\nDetails: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1460149@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000

@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Joint Meeting of the Oakland City Council\, OPSPOC\, 
+ CPAB\, and Police Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-mtg-1461884@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261130T123000
+DTEND;TZID=America/Los_Angeles:20261130T143000
+SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
+  and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1443685@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260929T153000
+DTEND;TZID=America/Los_Angeles:20260929T173000
+SUMMARY:CANCELLED: Special Joint Meeting of the Oakland City Council\, OPSP
+ OC\, CPAB\, and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:This Meeting Has Been Cancelled\nDetails: https://oakland.legis
+ tar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

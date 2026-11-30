@@ -58,17 +58,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-e070dd45-d109-465f-ad59-27f9b2044e50@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261230T150000
-DTEND;TZID=America/Los_Angeles:20261230T170000
-SUMMARY:Oakland Police & Fire Retirement System Board of Administration
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/4/public-
- meetings/planning-commission/2026/agenda-for-december-16-2026-planning-com
- mission-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
- s-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261230T100000
+DTEND;TZID=America/Los_Angeles:20261230T130000
+SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
+ tration
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
+ t System (PFRS) Board of Administration is cancelled. The next meeting is 
+ scheduled for January 27\, 2027.\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-675c0b33-87cc-49ed-9c73-142fdf3be243@oakland-feed

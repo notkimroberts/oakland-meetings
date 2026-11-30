@@ -146,6 +146,18 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1461884@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261130T123000
+DTEND;TZID=America/Los_Angeles:20261130T143000
+SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
+  and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1464211@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261126T103000
@@ -177,6 +189,20 @@ DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460150&G
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460150&GUID=B3926A8
  6-EA27-433F-8497-6A1D54B9114C&Options=info|&Search=
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1464032@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Public Safety Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The November 12\, 2026 Rules And Legislation Com
+ mittee\, This Meeting Has Been Cancelled. A Special Public Safety Committe
+ e Meeting Is Scheduled To Be Held On Tuesday\, November 17\, 2026 At 5 P.M
+ .\, In Its Place\nDetails: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460149@oakland-feed
@@ -316,6 +342,19 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456404&GUID=2764B05
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1456469@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261103T153000
+DTEND;TZID=America/Los_Angeles:20261103T173000
+SUMMARY:Meeting of the Oakland City Council - CANCELLATION
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:The Regularly Scheduled City Council Meeting Has Been Cancelled
+  In Observance Of Election Day\nDetails: https://oakland.legistar.com/Cale
+ ndar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1455307@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261029T103000
@@ -399,6 +438,21 @@ DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455303&G
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455303&GUID=229D359
  7-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Search=
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1456094@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T093000
+DTEND;TZID=America/Los_Angeles:20261027T113000
+SUMMARY:Finance and Management Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The Finance And Management Committee Chair\, The
+  Tuesday\, October 27\, 2026 Finance And Management Committee Meeting At 9
+ :30 A.M.\, Is Cancelled. A Special Finance And Management Committee Meetin
+ g Is Scheduled To Be Held On Tuesday\, Octobe\nDetails: https://oakland.le
+ gistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455302@oakland-feed
@@ -625,6 +679,19 @@ URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443504&GUID=111CC44
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1443685@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260929T153000
+DTEND;TZID=America/Los_Angeles:20260929T173000
+SUMMARY:CANCELLED: Special Joint Meeting of the Oakland City Council\, OPSP
+ OC\, CPAB\, and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:This Meeting Has Been Cancelled\nDetails: https://oakland.legis
+ tar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1443502@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20260928T153000
@@ -824,32 +891,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-e070dd45-d109-465f-ad59-27f9b2044e50@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261230T150000
-DTEND;TZID=America/Los_Angeles:20261230T170000
-SUMMARY:Oakland Police & Fire Retirement System Board of Administration
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/4/public-
- meetings/planning-commission/2026/agenda-for-december-16-2026-planning-com
- mission-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
- s-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261230T100000
+DTEND;TZID=America/Los_Angeles:20261230T130000
+SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
+ tration
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
+ t System (PFRS) Board of Administration is cancelled. The next meeting is 
+ scheduled for January 27\, 2027.\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T200000
+DTSTART;TZID=America/Los_Angeles:20261217T173000
+DTEND;TZID=America/Los_Angeles:20261217T220000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time. Please join us after the meeting for the annual B
- PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
- zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 END:VEVENT
@@ -1174,15 +1236,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-440d6dfe-a2d6-4116-adea-8de189eb95c9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T173000
-DTEND;TZID=America/Los_Angeles:20261119T183000
+DTSTART;TZID=America/Los_Angeles:20261119T150000
+DTEND;TZID=America/Los_Angeles:20261119T170000
 SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
- Fund Development Committee
-DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nAgend
- a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda
- -county-oakland-community-action-partnership/2026/agenda-for-fund-developm
- ent-committee-11.19.26-cancellation.pdf\nDetails: https://www.oaklandca.go
- v/Government/Meetings-Agendas/Public-Meetings
+ City of Oakland Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The N
+ ovember 25\, 2026\, City of Oakland Planning Commission Committee meeting 
+ has been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION
+  COMMITTEE MEETING: December 9\, 2026\nAgenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/planning-commission/pc-cmte-cancellat
+ ion-notices/2026/november-25-pc-cmte-cancellation-notice.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CANCELLED
 END:VEVENT
@@ -2260,12 +2326,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-151bf759-fc91-4a52-9fb5-7d33d3c335c4@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261001T173000
-DTEND;TZID=America/Los_Angeles:20261001T193000
+DTSTART;TZID=America/Los_Angeles:20261001T180000
+DTEND;TZID=America/Los_Angeles:20261001T190000
 SUMMARY:Police Commission
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
- 2
-DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
