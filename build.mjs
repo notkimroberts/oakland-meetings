@@ -103,7 +103,7 @@ function parseLegistarGrid(html) {
   const out = [];
   for (const [row] of html.matchAll(/<tr[^>]*class="rg(?:Alt)?Row"[\s\S]*?<\/tr>/g)) {
     const grab = id => (new RegExp(`id="[^"]*_${id}"[^>]*>([\\s\\S]*?)<\\/(?:a|span)>`).exec(row) || [])[1];
-    const href = id => { const m = new RegExp(`id="[^"]*_${id}"[^>]*href="([^"]+)"`).exec(row); return m ? LEG + decode(m[1]) : null; };
+    const href = id => { const m = new RegExp(`id="[^"]*_${id}"[^>]*href="([^"]+)"`).exec(row); return m && !/^(#|javascript:)/i.test(m[1]) ? LEG + decode(m[1]) : null; };
     const body = stripTags(grab("hypBody") || "");
     const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(m => m[1]);
     const dm = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(cells[1] || "");
