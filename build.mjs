@@ -126,6 +126,9 @@ function parseLegistarGrid(html) {
       EventComment: locNote || null,
       EventAgendaFile: href("hypAgenda"),
       EventMinutesFile: href("hypMinutes"),
+      EventDocs: [
+        ["Agenda", href("hypAgenda")], ["Agenda packet", href("hypAgendaPacket")], ["Minutes", href("hypMinutes")],
+      ].filter(([, u]) => u).map(([title, url]) => ({ title, url, type: "pdf" })),
       EventVideoPath: href("hypVideo"),
       EventInSiteURL: detail || LEG + "Calendar.aspx",
     });
@@ -206,6 +209,24 @@ function formFields(html) {
   return f;
 }
 
+// Every document file linked from a meeting (agenda, packets, staff reports, minutes…)
+function parseDocs(h) {
+  const docs = [], seen = new Set();
+  const re = /<h3[^>]*>([\s\S]*?)<\/h3>|<a\b[^>]*href="([^"]*\/files\/[^"]+)"[^>]*>([\s\S]*?)<\/a>(\s*<span[^>]*>\s*\(([^)]*)\))?/gi;
+  let heading = "", m;
+  while ((m = re.exec(h))) {
+    if (m[1] !== undefined) { heading = stripTags(m[1]); continue; }
+    const url = decode(m[2]).startsWith("http") ? decode(m[2]) : SITE + decode(m[2]);
+    if (seen.has(url) || /zipall/i.test(url)) continue;
+    seen.add(url);
+    let title = stripTags(m[3]);
+    if (!title || /^(pdf|view|download|word|html|accessible)\b/i.test(title) || title.length < 4) title = heading || "Document";
+    const ext = (/\.([a-z0-9]{2,5})(?:$|\?)/i.exec(url) || [])[1];
+    docs.push({ title, url, type: ext ? ext.toLowerCase() : null });
+  }
+  return docs;
+}
+
 function parseDetailHtml(h) {
   const first = (/<div class="meeting-container">\s*<p>([\s\S]*?)<\/p>/i.exec(h) || [])[1] || "";
   const note = stripTags(first);
@@ -220,10 +241,10 @@ function parseDetailHtml(h) {
   let location = locP ? stripTags(locP).replace(/^Meeting Location:\s*/i, "").replace(/\s*,\s*/g, ", ") : null;
   if (location && location.length < 12) location = null; // just "Oakland, CA"
   const zoom = (/href="(https:\/\/[^"]*zoom\.us\/[^"]+)"/i.exec(h) || [])[1];
-  const docHref = (/class="meeting-document"[\s\S]*?href="([^"]+)"/i.exec(h) || [])[1];
-  const agenda = docHref ? (docHref.startsWith("http") ? docHref : SITE + docHref) : null;
+  const docs = parseDocs(h);
+  const agenda = (docs.find(d => /agenda/i.test(d.title)) || docs[0] || {}).url || null;
   return {
-    note, start, end, location, zoom, agenda,
+    note, start, end, location, zoom, agenda, docs,
     cancelled: /\bcancel+(ed|ation)\b/i.test(note),
   };
 }
@@ -285,6 +306,7 @@ async function getCityWebsiteEvents() {
       EventEndTime: d.end || null,
       EventLocation: d.location || null,
       EventAgendaFile: d.agenda || null,
+      EventDocs: d.docs || [],
       EventZoom: d.zoom || null,
       EventComment: d.cancelled ? ("Cancelled. " + (d.note || "")).trim() : (d.note && d.note.length >= 120 ? d.note : null),
       EventInSiteURL: LIST_URL,
@@ -357,8 +379,9 @@ function buildICS(events, calName = "Oakland City Meetings") {
     const cancelled = /cancel/i.test(text);
     const desc = [
       e.EventComment,
-      e.EventAgendaFile && `Agenda: ${e.EventAgendaFile}`,
-      e.EventMinutesFile && `Minutes: ${e.EventMinutesFile}`,
+      ...(e.EventDocs && e.EventDocs.length
+        ? ["Documents:", ...e.EventDocs.map(d => `• ${d.title}: ${d.url}`)]
+        : [e.EventAgendaFile && `Agenda: ${e.EventAgendaFile}`, e.EventMinutesFile && `Minutes: ${e.EventMinutesFile}`]),
       e.EventVideoPath && `Video: ${e.EventVideoPath}`,
       e.EventZoom && `Join online: ${e.EventZoom}`,
       e.EventInSiteURL && `Details: ${e.EventInSiteURL}`,
@@ -384,6 +407,11 @@ function buildICS(events, calName = "Oakland City Meetings") {
     if (e.EventLocation) lines.push(`LOCATION:${esc(e.EventLocation)}`);
     if (desc) lines.push(`DESCRIPTION:${esc(desc)}`);
     if (e.EventInSiteURL) lines.push(`URL:${e.EventInSiteURL}`);
+    const mime = { pdf: "application/pdf", docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", doc: "application/msword", xlsx: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation" };
+    for (const d of e.EventDocs || []) {
+      const fmt = mime[d.type] ? `;FMTTYPE=${mime[d.type]}` : "";
+      lines.push(`ATTACH${fmt};X-APPLE-FILENAME="${d.title.replace(/["\\\r\n]/g, "")}":${d.url}`);
+    }
     lines.push(`STATUS:${cancelled ? "CANCELLED" : "CONFIRMED"}`);
     lines.push("END:VEVENT");
   }
