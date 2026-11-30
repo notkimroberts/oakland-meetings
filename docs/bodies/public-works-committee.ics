@@ -25,19 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9627@oakland-feed
-DTSTAMP:20261125T203338Z
-LAST-MODIFIED:20261125T203338Z
+UID:legistar-mtg-1467583@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261208T113000
 DTEND;TZID=America/Los_Angeles:20261208T133000
 SUMMARY:Public Works Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nDetails: https://oakl
- and.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C0
- 9-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467583&G
+ UID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47822\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47
+ 822&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F
+ 4-79A6-4F6E-B6C5-E6EEF2B47822&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

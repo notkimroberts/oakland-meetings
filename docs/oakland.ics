@@ -25,670 +25,129 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9578@oakland-feed
-DTSTAMP:20261007T023124Z
-LAST-MODIFIED:20261007T023124Z
-DTSTART;TZID=America/Los_Angeles:20260915T153000
-DTEND;TZID=America/Los_Angeles:20260915T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
+UID:legistar-mtg-1468526@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261210T103000
+DTEND;TZID=America/Los_Angeles:20261210T123000
+SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 578_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_a
- nd_the_City_Council_26-09-15__Agenda.pdf\nMinutes: https://oakland.legista
- r1.com/oakland/meetings/2026/9/9578_M___Concurrent_Meeting_of_the_Oakland_
- Redevelopment_Successor_Agency_and_the_City_Council_26-09-15_Meeting_Minut
- es.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=957
- 8&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: SUPPLEMEN
- TAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9578&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1468526&G
+ UID=5B5F649B-B57A-4152-AFF8-C529A9061B45\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1468526&GUID=5B5F649B-B57A-4152-AFF8-C529A9061
+ B45&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1468526&GUID=5B5F649
+ B-B57A-4152-AFF8-C529A9061B45&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9579@oakland-feed
-DTSTAMP:20260916T190959Z
-LAST-MODIFIED:20260916T190959Z
-DTSTART;TZID=America/Los_Angeles:20260917T103000
-DTEND;TZID=America/Los_Angeles:20260917T123000
-SUMMARY:Rules and Legislation Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED\nAgen
- da: https://oakland.legistar1.com/oakland/meetings/2026/9/9579_A__Rules_an
- d_Legislation_Committee_-_CANCELLED_26-09-17__Agenda.pdf\nDetails: https:/
- /oakland.legistar.com/MeetingDetail.aspx?LEGID=9579&GID=134&G=15529D0E-EFE
- 8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9579&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9580@oakland-feed
-DTSTAMP:20261013T165948Z
-LAST-MODIFIED:20261013T165948Z
-DTSTART;TZID=America/Los_Angeles:20260922T093000
-DTEND;TZID=America/Los_Angeles:20260922T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 580_A__Finance___Management_Committee_26-09-22__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/9/9580_M__Finance___Managem
- ent_Committee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9581@oakland-feed
-DTSTAMP:20261014T002950Z
-LAST-MODIFIED:20261014T002950Z
-DTSTART;TZID=America/Los_Angeles:20260922T113000
-DTEND;TZID=America/Los_Angeles:20260922T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 581_A___Public_Works_And_Transportation_Committee_26-09-22__Agenda.pdf\nMi
- nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9581_M___Publ
- ic_Works_And_Transportation_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
- s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9582@oakland-feed
-DTSTAMP:20261013T210630Z
-LAST-MODIFIED:20261013T210630Z
-DTSTART;TZID=America/Los_Angeles:20260922T133000
-DTEND;TZID=America/Los_Angeles:20260922T153000
-SUMMARY:Community & Economic Development Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 582_A__Community___Economic_Development_Committee_26-09-22__Agenda.pdf\nMi
- nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9582_M__Commu
- nity___Economic_Development_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
- s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9583@oakland-feed
-DTSTAMP:20261028T020240Z
-LAST-MODIFIED:20261028T020240Z
-DTSTART;TZID=America/Los_Angeles:20260922T160000
-DTEND;TZID=America/Los_Angeles:20260922T180000
-SUMMARY:Life Enrichment Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 583_A__Life_Enrichment_Committee_26-09-22__Agenda.pdf\nMinutes: https://oa
- kland.legistar1.com/oakland/meetings/2026/9/9583_M__Life_Enrichment_Commit
- tee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Me
- etingDetail.aspx?LEGID=9583&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E
- \nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9583&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9584@oakland-feed
-DTSTAMP:20260923T033057Z
-LAST-MODIFIED:20260923T033057Z
-DTSTART;TZID=America/Los_Angeles:20260922T180000
-DTEND;TZID=America/Los_Angeles:20260922T200000
+UID:legistar-mtg-1467586@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Public Safety Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 584_A__Public_Safety_Committee_26-09-22__Agenda.pdf\nMinutes: https://oakl
- and.legistar1.com/oakland/meetings/2026/9/9584_M__Public_Safety_Committee_
- 26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meetin
- gDetail.aspx?LEGID=9584&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAg
- enda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9584&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467586&G
+ UID=97D9B078-106D-43C6-8A4D-22134ABFC66D\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467586&GUID=97D9B078-106D-43C6-8A4D-22134ABFC
+ 66D&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467586&GUID=97D9B07
+ 8-106D-43C6-8A4D-22134ABFC66D&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9585@oakland-feed
-DTSTAMP:20260918T155842Z
-LAST-MODIFIED:20260918T155842Z
-DTSTART;TZID=America/Los_Angeles:20260924T103000
-DTEND;TZID=America/Los_Angeles:20260924T123000
-SUMMARY:Rules and Legislation Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED. THE 
- NEXT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDU
- LED TO BE HELD ON THURSDAY\, OCTOBER 1\, 2026\, AT 10:30 A.M.\nAgenda: htt
- ps://oakland.legistar1.com/oakland/meetings/2026/9/9585_A__Rules_and_Legis
- lation_Committee_-_CANCELLED_26-09-24__Agenda.pdf\nDetails: https://oaklan
- d.legistar.com/MeetingDetail.aspx?LEGID=9585&GID=134&G=15529D0E-EFE8-4C09-
- 817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9585&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9586@oakland-feed
-DTSTAMP:20260929T002548Z
-LAST-MODIFIED:20260929T002548Z
-DTSTART;TZID=America/Los_Angeles:20260928T153000
-DTEND;TZID=America/Los_Angeles:20260928T173000
-SUMMARY:Special Education Partnership Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 586_A__Special_Education_Partnership_Committee_26-09-28__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/9/9586_M__Special_
- Education_Partnership_Committee_26-09-28_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9587@oakland-feed
-DTSTAMP:20261008T220533Z
-LAST-MODIFIED:20261008T220533Z
-DTSTART;TZID=America/Los_Angeles:20261001T103000
-DTEND;TZID=America/Los_Angeles:20261001T123000
-SUMMARY:Rules and Legislation Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:THIS MEETING HAS BEEN CANCELLED DUE TO A LACK OF QUORUM. THE NE
- XT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDULE
- D TO BE HELD ON THURSDAY\, OCTOBER 8\, 2026 AT 10:30 A.M.\nAgenda: https:/
- /oakland.legistar1.com/oakland/meetings/2026/10/9587_A__Rules_and_Legislat
- ion_Committee_-_CANCELLED_26-10-01__Agenda.pdf\nDetails: https://oakland.l
- egistar.com/MeetingDetail.aspx?LEGID=9587&GID=134&G=15529D0E-EFE8-4C09-817
- E-CE554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9587&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9589@oakland-feed
-DTSTAMP:20261009T213324Z
-LAST-MODIFIED:20261009T213324Z
-DTSTART;TZID=America/Los_Angeles:20261006T153000
-DTEND;TZID=America/Los_Angeles:20261006T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9589_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
- and_the_City_Council_26-10-06__Agenda.pdf\nMinutes: https://oakland.legist
- ar1.com/oakland/meetings/2026/10/9589_M___Concurrent_Meeting_of_the_Oaklan
- d_Redevelopment_Successor_Agency_and_the_City_Council_26-10-06_Meeting_Min
- utes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9
- 589&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9589&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9590@oakland-feed
-DTSTAMP:20261022T174536Z
-LAST-MODIFIED:20261022T174536Z
-DTSTART;TZID=America/Los_Angeles:20261008T103000
-DTEND;TZID=America/Los_Angeles:20261008T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9590_A__Rules___Legislation_Committee_26-10-08__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9590_M__Rules___Legislat
- ion_Committee_26-10-08_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9591@oakland-feed
-DTSTAMP:20261013T174434Z
-LAST-MODIFIED:20261013T174434Z
-DTSTART;TZID=America/Los_Angeles:20261013T093000
-DTEND;TZID=America/Los_Angeles:20261013T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9591_A__Finance___Management_Committee_26-10-13__Agenda.pdf\nMinutes: http
- s://oakland.legistar1.com/oakland/meetings/2026/10/9591_M__Finance___Manag
- ement_Committee_26-10-13_Meeting_Minutes.pdf\nDetails: https://oakland.leg
- istar.com/MeetingDetail.aspx?LEGID=9591&GID=134&G=15529D0E-EFE8-4C09-817E-
- CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9591&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9592@oakland-feed
-DTSTAMP:20261027T211022Z
-LAST-MODIFIED:20261027T211022Z
-DTSTART;TZID=America/Los_Angeles:20261013T113000
-DTEND;TZID=America/Los_Angeles:20261013T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9592_A___Public_Works_And_Transportation_Committee_26-10-13__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9592_M___Pu
- blic_Works_And_Transportation_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9593@oakland-feed
-DTSTAMP:20261027T203909Z
-LAST-MODIFIED:20261027T203909Z
-DTSTART;TZID=America/Los_Angeles:20261013T133000
-DTEND;TZID=America/Los_Angeles:20261013T153000
-SUMMARY:Community & Economic Development Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9593_A__Community___Economic_Development_Committee_26-10-13__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9593_M__Com
- munity___Economic_Development_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9593&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9593&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9594@oakland-feed
-DTSTAMP:20261005T161101Z
-LAST-MODIFIED:20261005T161101Z
-DTSTART;TZID=America/Los_Angeles:20261013T160000
-DTEND;TZID=America/Los_Angeles:20261013T180000
-SUMMARY:Life Enrichment Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:This Meeting Has Been Cancelled. The Next Regularly Scheduled L
- ife Enrichment Committee Meeting Is Scheduled To Be Held On Tuesday\, Octo
- ber 27\, 2026 At 4:00 P.M.\nAgenda: https://oakland.legistar1.com/oakland/
- meetings/2026/10/9594_A__Life_Enrichment_Committee_-_CANCELLED_26-10-13__A
- genda.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=
- 9594&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9594&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9595@oakland-feed
-DTSTAMP:20261014T215927Z
-LAST-MODIFIED:20261014T215927Z
-DTSTART;TZID=America/Los_Angeles:20261013T160000
-DTEND;TZID=America/Los_Angeles:20261013T180000
-SUMMARY:Special Public Safety Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9595_A__Special_Public_Safety_Committee_26-10-13__Agenda.pdf\nMinutes: htt
- ps://oakland.legistar1.com/oakland/meetings/2026/10/9595_M__Special_Public
- _Safety_Committee_26-10-13_Meeting_Minutes.pdf\nDetails: https://oakland.l
- egistar.com/MeetingDetail.aspx?LEGID=9595&GID=134&G=15529D0E-EFE8-4C09-817
- E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9595&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9599@oakland-feed
-DTSTAMP:20261008T235247Z
-LAST-MODIFIED:20261008T235247Z
-DTSTART;TZID=America/Los_Angeles:20261013T180000
-DTEND;TZID=America/Los_Angeles:20261013T200000
-SUMMARY:Public Safety Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:At The Call Of The Public Safety Committee Meeting Chair\, The 
- Public Safety Committee Meeting Scheduled For October 13\, 2026\, At 6:00 
- P.M. Has Been Canceled. A Special Public Safety Committee Meeting Has Been
-  Scheduled In Its Place For 4:00 P.M.\nAgenda: https://oakland.legistar1.c
- om/oakland/meetings/2026/10/9599_A__Public_Safety_Committee_-_CANCELLED_26
- -10-13__Agenda.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?LEGID=9599&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda statu
- s: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9599&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9596@oakland-feed
-DTSTAMP:20261015T181232Z
-LAST-MODIFIED:20261015T181232Z
-DTSTART;TZID=America/Los_Angeles:20261015T103000
-DTEND;TZID=America/Los_Angeles:20261015T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9596_A__Rules___Legislation_Committee_26-10-15__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9596_M__Rules___Legislat
- ion_Committee_26-10-15_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9597@oakland-feed
-DTSTAMP:20261022T231607Z
-LAST-MODIFIED:20261022T231607Z
-DTSTART;TZID=America/Los_Angeles:20261020T153000
-DTEND;TZID=America/Los_Angeles:20261020T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9597_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
- and_the_City_Council_26-10-20__Agenda.pdf\nMinutes: https://oakland.legist
- ar1.com/oakland/meetings/2026/10/9597_M___Concurrent_Meeting_of_the_Oaklan
- d_Redevelopment_Successor_Agency_and_the_City_Council_26-10-20_Meeting_Min
- utes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9
- 597&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: SUPPLEM
- ENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9597&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9598@oakland-feed
-DTSTAMP:20261022T174436Z
-LAST-MODIFIED:20261022T174436Z
-DTSTART;TZID=America/Los_Angeles:20261022T103000
-DTEND;TZID=America/Los_Angeles:20261022T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9598_A__Rules___Legislation_Committee_26-10-22__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9598_M__Rules___Legislat
- ion_Committee_26-10-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9600@oakland-feed
-DTSTAMP:20261027T182739Z
-LAST-MODIFIED:20261027T182739Z
-DTSTART;TZID=America/Los_Angeles:20261027T090000
-DTEND;TZID=America/Los_Angeles:20261027T110000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9600_A__Special_Finance___Management_Committee_26-10-27__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/10/9600_M__Special
- _Finance___Management_Committee_26-10-27_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9600&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9600&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9601@oakland-feed
-DTSTAMP:20261028T161217Z
-LAST-MODIFIED:20261028T161217Z
-DTSTART;TZID=America/Los_Angeles:20261027T113000
-DTEND;TZID=America/Los_Angeles:20261027T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9601_A___Public_Works_And_Transportation_Committee_26-10-27__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9601_M___Pu
- blic_Works_And_Transportation_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9602@oakland-feed
-DTSTAMP:20261027T213710Z
-LAST-MODIFIED:20261027T213710Z
-DTSTART;TZID=America/Los_Angeles:20261027T133000
-DTEND;TZID=America/Los_Angeles:20261027T153000
-SUMMARY:Community & Economic Development Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9602_A__Community___Economic_Development_Committee_26-10-27__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9602_M__Com
- munity___Economic_Development_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9602&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9602&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9603@oakland-feed
-DTSTAMP:20261028T181101Z
-LAST-MODIFIED:20261028T181101Z
-DTSTART;TZID=America/Los_Angeles:20261027T160000
-DTEND;TZID=America/Los_Angeles:20261027T180000
+UID:legistar-mtg-1467585@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T160000
+DTEND;TZID=America/Los_Angeles:20261208T180000
 SUMMARY:Life Enrichment Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9603_A__Life_Enrichment_Committee_26-10-27__Agenda.pdf\nMinutes: https://o
- akland.legistar1.com/oakland/meetings/2026/10/9603_M__Life_Enrichment_Comm
- ittee_26-10-27_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/
- MeetingDetail.aspx?LEGID=9603&GID=134&G=15529D0E-EFE8-4C09-817E-CE55430907
- 2E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9603&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467585&G
+ UID=A63B68F3-F7E9-49B3-8A2E-0F52AD668653\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467585&GUID=A63B68F3-F7E9-49B3-8A2E-0F52AD668
+ 653&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467585&GUID=A63B68F
+ 3-F7E9-49B3-8A2E-0F52AD668653&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9604@oakland-feed
-DTSTAMP:20261028T030243Z
-LAST-MODIFIED:20261028T030243Z
-DTSTART;TZID=America/Los_Angeles:20261027T180000
-DTEND;TZID=America/Los_Angeles:20261027T200000
-SUMMARY:Public Safety Committee
+UID:legistar-mtg-1467584@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T133000
+DTEND;TZID=America/Los_Angeles:20261208T153000
+SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9604_A__Public_Safety_Committee_26-10-27__Agenda.pdf\nMinutes: https://oak
- land.legistar1.com/oakland/meetings/2026/10/9604_M__Public_Safety_Committe
- e_26-10-27_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meet
- ingDetail.aspx?LEGID=9604&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\n
- Agenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9604&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467584&G
+ UID=A336F0E2-CB86-407E-9E04-E98D35C7399E\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467584&GUID=A336F0E2-CB86-407E-9E04-E98D35C73
+ 99E&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467584&GUID=A336F0E
+ 2-CB86-407E-9E04-E98D35C7399E&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9605@oakland-feed
-DTSTAMP:20261030T223510Z
-LAST-MODIFIED:20261030T223510Z
-DTSTART;TZID=America/Los_Angeles:20261029T103000
-DTEND;TZID=America/Los_Angeles:20261029T123000
+UID:legistar-mtg-1467583@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T113000
+DTEND;TZID=America/Los_Angeles:20261208T133000
+SUMMARY:Public Works Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467583&G
+ UID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47822\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47
+ 822&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467583&GUID=21CB26F
+ 4-79A6-4F6E-B6C5-E6EEF2B47822&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1467582@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T093000
+DTEND;TZID=America/Los_Angeles:20261208T113000
+SUMMARY:Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467582&G
+ UID=0829024B-BF6A-4ACD-B775-802CF92E46A4\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467582&GUID=0829024B-BF6A-4ACD-B775-802CF92E4
+ 6A4&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467582&GUID=0829024
+ B-BF6A-4ACD-B775-802CF92E46A4&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1463012@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261203T103000
+DTEND;TZID=America/Los_Angeles:20261203T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9605_A__Rules___Legislation_Committee_26-10-29__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9605_M__Rules___Legislat
- ion_Committee_26-10-29_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1463012&G
+ UID=47C1798C-1392-40F5-9A86-3039047F8AE5\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8
+ AE5&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1463012&GUID=47C1798
+ C-1392-40F5-9A86-3039047F8AE5&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9608@oakland-feed
-DTSTAMP:20261106T080929Z
-LAST-MODIFIED:20261106T080929Z
-DTSTART;TZID=America/Los_Angeles:20261105T103000
-DTEND;TZID=America/Los_Angeles:20261105T123000
-SUMMARY:Rules & Legislation Committee
+UID:legistar-mtg-1466546@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261201T153000
+DTEND;TZID=America/Los_Angeles:20261201T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9608_A__Rules___Legislation_Committee_26-11-05__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9608_M__Rules___Legislat
- ion_Committee_26-11-05_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1466546&G
+ UID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB
+ 369&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3
+ E-E1A0-45E6-AF77-6123DD1EB369&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9609@oakland-feed
-DTSTAMP:20261120T171255Z
-LAST-MODIFIED:20261120T171255Z
-DTSTART;TZID=America/Los_Angeles:20261110T153000
-DTEND;TZID=America/Los_Angeles:20261110T173000
-SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
- gency/City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9609_A_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_A
- gency_City_Council_26-11-10__Agenda.pdf\nMinutes: https://oakland.legistar
- 1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oa
- kland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes
- .pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&
- GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9610@oakland-feed
-DTSTAMP:20261112T201808Z
-LAST-MODIFIED:20261112T201808Z
-DTSTART;TZID=America/Los_Angeles:20261112T103000
-DTEND;TZID=America/Los_Angeles:20261112T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9610_A__Rules___Legislation_Committee_26-11-12__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9610_M__Rules___Legislat
- ion_Committee_26-11-12_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9612@oakland-feed
-DTSTAMP:20261117T210817Z
-LAST-MODIFIED:20261117T210817Z
-DTSTART;TZID=America/Los_Angeles:20261117T093000
-DTEND;TZID=America/Los_Angeles:20261117T113000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9612_A__Special_Finance___Management_Committee_26-11-17__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/11/9612_M__Special
- _Finance___Management_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9612&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9612&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9613@oakland-feed
-DTSTAMP:20261118T030116Z
-LAST-MODIFIED:20261118T030116Z
-DTSTART;TZID=America/Los_Angeles:20261117T113000
-DTEND;TZID=America/Los_Angeles:20261117T133000
-SUMMARY:Special Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9613_A___Special_Public_Works_And_Transportation_Committee_26-11-17__Agend
- a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
- 3_M___Special_Public_Works_And_Transportation_Committee_26-11-17_Meeting_M
- inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
- =9613&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9613&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9614@oakland-feed
-DTSTAMP:20261117T233751Z
-LAST-MODIFIED:20261117T233751Z
-DTSTART;TZID=America/Los_Angeles:20261117T133000
-DTEND;TZID=America/Los_Angeles:20261117T153000
-SUMMARY:Special Community & Economic Development Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9614_A__Special_Community___Economic_Development_Committee_26-11-17__Agend
- a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
- 4_M__Special_Community___Economic_Development_Committee_26-11-17_Meeting_M
- inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
- =9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9615@oakland-feed
-DTSTAMP:20261118T025139Z
-LAST-MODIFIED:20261118T025139Z
-DTSTART;TZID=America/Los_Angeles:20261117T160000
-DTEND;TZID=America/Los_Angeles:20261117T180000
-SUMMARY:Special Life Enrichment Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9615_A__Special_Life_Enrichment_Committee_26-11-17__Agenda.pdf\nMinutes: h
- ttps://oakland.legistar1.com/oakland/meetings/2026/11/9615_M__Special_Life
- _Enrichment_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: https://oakla
- nd.legistar.com/MeetingDetail.aspx?LEGID=9615&GID=134&G=15529D0E-EFE8-4C09
- -817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9615&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9616@oakland-feed
-DTSTAMP:20261118T172109Z
-LAST-MODIFIED:20261118T172109Z
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T190000
-SUMMARY:Special Public Safety Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9616_A__Special_Public_Safety_Committee_26-11-17__Agenda.pdf\nMinutes: htt
- ps://oakland.legistar1.com/oakland/meetings/2026/11/9616_M__Special_Public
- _Safety_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: https://oakland.l
- egistar.com/MeetingDetail.aspx?LEGID=9616&GID=134&G=15529D0E-EFE8-4C09-817
- E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9616&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9617@oakland-feed
-DTSTAMP:20261119T203841Z
-LAST-MODIFIED:20261119T203841Z
-DTSTART;TZID=America/Los_Angeles:20261119T103000
-DTEND;TZID=America/Los_Angeles:20261119T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9617_A__Rules___Legislation_Committee_26-11-19__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9617_M__Rules___Legislat
- ion_Committee_26-11-19_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9621@oakland-feed
-DTSTAMP:20261113T153731Z
-LAST-MODIFIED:20261113T153731Z
+UID:legistar-mtg-1464211@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261126T103000
 DTEND;TZID=America/Los_Angeles:20261126T123000
 SUMMARY:Rules and Legislation Committee - CANCELLED
@@ -696,140 +155,627 @@ LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:In Observance Of The Thanksgiving Holiday\, This Meeting Is Can
  celled. The Next Regularly Scheduled Rules And Legislation Committee Meeti
  ng Is Scheduled To Be Held On Thursday\, December 3\, 2026 At 10:30 A.M.\n
- Details: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9621&GID=13
- 4&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9621&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+ Details: https://oakland.legistar.com/MeetingDetail.aspx?ID=1464211&GUID=6
+ 88D83B1-17E4-49BE-9179-47ACFEDCA301&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1464211&GUID=688D83B
+ 1-17E4-49BE-9179-47ACFEDCA301&Options=info|&Search=
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9622@oakland-feed
-DTSTAMP:20261125T220243Z
-LAST-MODIFIED:20261125T220243Z
-DTSTART;TZID=America/Los_Angeles:20261201T153000
-DTEND;TZID=America/Los_Angeles:20261201T173000
+UID:legistar-mtg-1460150@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261119T103000
+DTEND;TZID=America/Los_Angeles:20261119T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460150&G
+ UID=B3926A86-EA27-433F-8497-6A1D54B9114C\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460150&GUID=B3926A86-EA27-433F-8497-6A1D54B9114C\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460150&GUID=B3926A86-EA27-433F-8497-6A1D54B9114C
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460150&GUID=B3926A8
+ 6-EA27-433F-8497-6A1D54B9114C&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460149@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T170000
+DTEND;TZID=America/Los_Angeles:20261117T190000
+SUMMARY:Special Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460149&G
+ UID=47C3B0DF-ACBF-4A41-8594-DC7D66F89E56\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460149&GUID=47C3B0DF-ACBF-4A41-8594-DC7D66F89E56\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460149&GUID=47C3B0DF-ACBF-4A41-8594-DC7D66F89E56
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460149&GUID=47C3B0D
+ F-ACBF-4A41-8594-DC7D66F89E56&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460148@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T160000
+DTEND;TZID=America/Los_Angeles:20261117T180000
+SUMMARY:Special Life Enrichment Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460148&G
+ UID=AC9F00DD-B5E9-4A92-806C-1521A16F7CD1\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F7CD1\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F7CD1
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460148&GUID=AC9F00D
+ D-B5E9-4A92-806C-1521A16F7CD1&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460147@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T133000
+DTEND;TZID=America/Los_Angeles:20261117T153000
+SUMMARY:Special Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460147&G
+ UID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D7EA0
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460147&GUID=85EE9EE
+ 4-DBEA-4413-8D69-C149B16D7EA0&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460146@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T113000
+DTEND;TZID=America/Los_Angeles:20261117T133000
+SUMMARY:Special Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460146&G
+ UID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460146&GUID=A1F5F72
+ 8-96D9-40C6-9DF5-C544F741FDD2&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460145@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T093000
+DTEND;TZID=America/Los_Angeles:20261117T113000
+SUMMARY:Special Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460145&G
+ UID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460145&GUID=FB44F8A
+ B-7479-4EE7-9411-30E0E17A74C0&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1456406@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261112T103000
+DTEND;TZID=America/Los_Angeles:20261112T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1456406&G
+ UID=C6699911-96FB-4D33-A9B2-7C5EDAFB37A3\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1456406&GUID=C6699911-96FB-4D33-A9B2-7C5EDAFB37A3\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1456406&GUID=C6699911-96FB-4D33-A9B2-7C5EDAFB37A3
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456406&GUID=C669991
+ 1-96FB-4D33-A9B2-7C5EDAFB37A3&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1456405@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261110T153000
+DTEND;TZID=America/Los_Angeles:20261110T173000
+SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
+ gency/City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1456405&G
+ UID=16E1117A-B7DC-4995-8060-55D73A168005\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456405&GUID=16E1117
+ A-B7DC-4995-8060-55D73A168005&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1456404@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261105T103000
+DTEND;TZID=America/Los_Angeles:20261105T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1456404&G
+ UID=2764B050-48FD-427C-A4A3-0CC88793A567\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1456404&GUID=2764B050-48FD-427C-A4A3-0CC88793A567\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1456404&GUID=2764B050-48FD-427C-A4A3-0CC88793A567
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456404&GUID=2764B05
+ 0-48FD-427C-A4A3-0CC88793A567&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455307@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261029T103000
+DTEND;TZID=America/Los_Angeles:20261029T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455307&G
+ UID=4FDDDA82-28CD-4E8E-8A87-68D3586EF175\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455307&GUID=4FDDDA82-28CD-4E8E-8A87-68D3586EF175\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455307&GUID=4FDDDA82-28CD-4E8E-8A87-68D3586EF175
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455307&GUID=4FDDDA8
+ 2-28CD-4E8E-8A87-68D3586EF175&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455306@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T180000
+DTEND;TZID=America/Los_Angeles:20261027T200000
+SUMMARY:Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455306&G
+ UID=8325CD9C-D120-4C16-9AAB-65DC586A06B4\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455306&GUID=8325CD9C-D120-4C16-9AAB-65DC586A06B4\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455306&GUID=8325CD9C-D120-4C16-9AAB-65DC586A06B4
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455306&GUID=8325CD9
+ C-D120-4C16-9AAB-65DC586A06B4&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455305@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T160000
+DTEND;TZID=America/Los_Angeles:20261027T180000
+SUMMARY:Life Enrichment Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455305&G
+ UID=DF24E4DF-AE29-42E1-B50A-9D8E724A0768\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A0768\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A0768
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455305&GUID=DF24E4D
+ F-AE29-42E1-B50A-9D8E724A0768&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455304@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T133000
+DTEND;TZID=America/Los_Angeles:20261027T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455304&G
+ UID=B526A50B-4677-4555-9FA3-1CABBFBA5262\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5262\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA5262
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455304&GUID=B526A50
+ B-4677-4555-9FA3-1CABBFBA5262&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455303@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T113000
+DTEND;TZID=America/Los_Angeles:20261027T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455303&G
+ UID=229D3597-B877-4D5F-824F-92FDD1D2DD0F\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455303&GUID=229D359
+ 7-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455302@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T090000
+DTEND;TZID=America/Los_Angeles:20261027T110000
+SUMMARY:Special Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455302&G
+ UID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455302&GUID=7AB719F
+ 7-B36B-4B20-AAED-804B920E5EB6&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1452836@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261022T103000
+DTEND;TZID=America/Los_Angeles:20261022T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1452836&G
+ UID=078F659C-F797-4EE7-9980-9DC4958D644F\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1452836&GUID=078F659C-F797-4EE7-9980-9DC4958D644F\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1452836&GUID=078F659C-F797-4EE7-9980-9DC4958D644F
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1452836&GUID=078F659
+ C-F797-4EE7-9980-9DC4958D644F&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1452835@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261020T153000
+DTEND;TZID=America/Los_Angeles:20261020T173000
 SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
  d the City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9622_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
- and_the_City_Council_26-12-01__Agenda.pdf\nDetails: https://oakland.legist
- ar.com/MeetingDetail.aspx?LEGID=9622&GID=134&G=15529D0E-EFE8-4C09-817E-CE5
- 54309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9622&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1452835&G
+ UID=B12AC0D6-3AC0-45C4-A84B-CF0E86705C05\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E86705C05\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E86705C05
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1452835&GUID=B12AC0D
+ 6-3AC0-45C4-A84B-CF0E86705C05&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9619@oakland-feed
-DTSTAMP:20261124T195106Z
-LAST-MODIFIED:20261124T195106Z
-DTSTART;TZID=America/Los_Angeles:20261203T103000
-DTEND;TZID=America/Los_Angeles:20261203T123000
+UID:legistar-mtg-1449218@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261015T103000
+DTEND;TZID=America/Los_Angeles:20261015T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9619_A__Rules___Legislation_Committee_26-12-03__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449218&G
+ UID=B1302667-790D-4CCA-A3F4-16977C677128\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449218&GUID=B1302667-790D-4CCA-A3F4-16977C677128\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449218&GUID=B1302667-790D-4CCA-A3F4-16977C677128
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449218&GUID=B130266
+ 7-790D-4CCA-A3F4-16977C677128&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9626@oakland-feed
-DTSTAMP:20261123T200652Z
-LAST-MODIFIED:20261123T200652Z
-DTSTART;TZID=America/Los_Angeles:20261208T093000
-DTEND;TZID=America/Los_Angeles:20261208T113000
-SUMMARY:Finance & Management Committee
+UID:legistar-mtg-1453026@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T180000
+DTEND;TZID=America/Los_Angeles:20261013T200000
+SUMMARY:Public Safety Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9626_A__Finance___Management_Committee_26-12-08__Agenda.pdf\nDetails: http
- s://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15529D0E-
- EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
+DESCRIPTION:At The Call Of The Public Safety Committee Meeting Chair\, The 
+ Public Safety Committee Meeting Scheduled For October 13\, 2026\, At 6:00 
+ P.M. Has Been Canceled. A Special Public Safety Committee Meeting Has Been
+  Scheduled In Its Place For 4:00 P.M.\nAgenda: https://oakland.legistar.co
+ m/View.ashx?M=A&ID=1453026&GUID=D542AB60-7126-47E7-8230-7DEBA6BE80F8\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?ID=1453026&GUID=D542A
+ B60-7126-47E7-8230-7DEBA6BE80F8&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1453026&GUID=D542AB6
+ 0-7126-47E7-8230-7DEBA6BE80F8&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9627@oakland-feed
-DTSTAMP:20261125T203338Z
-LAST-MODIFIED:20261125T203338Z
-DTSTART;TZID=America/Los_Angeles:20261208T113000
-DTEND;TZID=America/Los_Angeles:20261208T133000
-SUMMARY:Public Works Committee
+UID:legistar-mtg-1449216@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T160000
+DTEND;TZID=America/Los_Angeles:20261013T180000
+SUMMARY:Life Enrichment Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nDetails: https://oakl
- and.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C0
- 9-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:This Meeting Has Been Cancelled. The Next Regularly Scheduled L
+ ife Enrichment Committee Meeting Is Scheduled To Be Held On Tuesday\, Octo
+ ber 27\, 2026 At 4:00 P.M.\nAgenda: https://oakland.legistar.com/View.ashx
+ ?M=A&ID=1449216&GUID=7F16391A-4AF1-4B89-AC6B-E154A2244F06\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?ID=1449216&GUID=7F16391A-4AF1-4B
+ 89-AC6B-E154A2244F06&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449216&GUID=7F16391
+ A-4AF1-4B89-AC6B-E154A2244F06&Options=info|&Search=
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1449217@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T160000
+DTEND;TZID=America/Los_Angeles:20261013T180000
+SUMMARY:Special Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449217&G
+ UID=599F4D6E-D574-49E5-A13A-A57C6CDBA0E9\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449217&GUID=599F4D6E-D574-49E5-A13A-A57C6CDBA0E9\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449217&GUID=599F4D6E-D574-49E5-A13A-A57C6CDBA0E9
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449217&GUID=599F4D6
+ E-D574-49E5-A13A-A57C6CDBA0E9&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9628@oakland-feed
-DTSTAMP:20261125T203857Z
-LAST-MODIFIED:20261125T203857Z
-DTSTART;TZID=America/Los_Angeles:20261208T133000
-DTEND;TZID=America/Los_Angeles:20261208T153000
+UID:legistar-mtg-1449215@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T133000
+DTEND;TZID=America/Los_Angeles:20261013T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9628_A__Community___Economic_Development_Committee_26-12-08__Agenda.pdf\nD
- etails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134
- &G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449215&G
+ UID=74628439-60C3-46F4-A79F-961F300B2F22\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2F22\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B2F22
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449215&GUID=7462843
+ 9-60C3-46F4-A79F-961F300B2F22&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9629@oakland-feed
-DTSTAMP:20261125T204452Z
-LAST-MODIFIED:20261125T204452Z
-DTSTART;TZID=America/Los_Angeles:20261208T160000
-DTEND;TZID=America/Los_Angeles:20261208T180000
-SUMMARY:Life Enrichment Committee
+UID:legistar-mtg-1449214@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T113000
+DTEND;TZID=America/Los_Angeles:20261013T133000
+SUMMARY:Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf\nDetails: https://o
- akland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15529D0E-EFE8-
- 4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449214&G
+ UID=9239A309-0402-447A-B06F-9CE254A700C5\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449214&GUID=9239A30
+ 9-0402-447A-B06F-9CE254A700C5&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9630@oakland-feed
-DTSTAMP:20261125T204753Z
-LAST-MODIFIED:20261125T204753Z
-DTSTART;TZID=America/Los_Angeles:20261208T180000
-DTEND;TZID=America/Los_Angeles:20261208T200000
-SUMMARY:Public Safety Committee
+UID:legistar-mtg-1449213@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T093000
+DTEND;TZID=America/Los_Angeles:20261013T113000
+SUMMARY:Finance & Management Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9630_A__Public_Safety_Committee_26-12-08__Agenda.pdf\nDetails: https://oak
- land.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15529D0E-EFE8-4C
- 09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449213&G
+ UID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449213&GUID=00A33B9
+ 3-5A51-486A-9A38-A2C8103AD2E2&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9631@oakland-feed
-DTSTAMP:20261125T205037Z
-LAST-MODIFIED:20261125T205037Z
-DTSTART;TZID=America/Los_Angeles:20261210T103000
-DTEND;TZID=America/Los_Angeles:20261210T123000
+UID:legistar-mtg-1447212@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261008T103000
+DTEND;TZID=America/Los_Angeles:20261008T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1447212&G
+ UID=3A0AC476-D079-47AA-A301-0C90673A3033\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1447212&GUID=3A0AC476-D079-47AA-A301-0C90673A3033\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1447212&GUID=3A0AC476-D079-47AA-A301-0C90673A3033
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1447212&GUID=3A0AC47
+ 6-D079-47AA-A301-0C90673A3033&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1447149@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261006T153000
+DTEND;TZID=America/Los_Angeles:20261006T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1447149&G
+ UID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74DFD9\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74DFD9\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74DFD9
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1447149&GUID=C9C0EC3
+ E-F367-48AF-9AAA-FD8B5A74DFD9&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1443504@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261001T103000
+DTEND;TZID=America/Los_Angeles:20261001T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:THIS MEETING HAS BEEN CANCELLED DUE TO A LACK OF QUORUM. THE NE
+ XT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDULE
+ D TO BE HELD ON THURSDAY\, OCTOBER 8\, 2026 AT 10:30 A.M.\nAgenda: https:/
+ /oakland.legistar.com/View.ashx?M=A&ID=1443504&GUID=111CC445-34EE-4B84-856
+ 5-086FFBFC1961\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?I
+ D=1443504&GUID=111CC445-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443504&GUID=111CC44
+ 5-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1443502@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260928T153000
+DTEND;TZID=America/Los_Angeles:20260928T173000
+SUMMARY:Special Education Partnership Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1443502&G
+ UID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443502&GUID=196A477
+ D-8009-42F8-9CBF-906FA2D9CF1B&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437476@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260924T103000
+DTEND;TZID=America/Los_Angeles:20260924T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED. THE 
+ NEXT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDU
+ LED TO BE HELD ON THURSDAY\, OCTOBER 1\, 2026\, AT 10:30 A.M.\nAgenda: htt
+ ps://oakland.legistar.com/View.ashx?M=A&ID=1437476&GUID=5AFBF7FB-4A7C-4E65
+ -A1CB-0843D5B211C5\nDetails: https://oakland.legistar.com/MeetingDetail.as
+ px?ID=1437476&GUID=5AFBF7FB-4A7C-4E65-A1CB-0843D5B211C5&Options=info|&Sear
+ ch=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437476&GUID=5AFBF7F
+ B-4A7C-4E65-A1CB-0843D5B211C5&Options=info|&Search=
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437475@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T180000
+DTEND;TZID=America/Los_Angeles:20260922T200000
+SUMMARY:Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437475&G
+ UID=1C9673FF-0F99-4B4F-B174-BF5C22A61AAE\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437475&GUID=1C9673FF-0F99-4B4F-B174-BF5C22A61AAE\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437475&GUID=1C9673FF-0F99-4B4F-B174-BF5C22A61AAE
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437475&GUID=1C9673F
+ F-0F99-4B4F-B174-BF5C22A61AAE&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437474@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T160000
+DTEND;TZID=America/Los_Angeles:20260922T180000
+SUMMARY:Life Enrichment Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437474&G
+ UID=FEA742E2-45BE-445F-B244-2677BD5705BB\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD5705BB\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD5705BB
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437474&GUID=FEA742E
+ 2-45BE-445F-B244-2677BD5705BB&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437473@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T133000
+DTEND;TZID=America/Los_Angeles:20260922T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437473&G
+ UID=627150E1-C391-4ED1-9F8F-0AE54516CEB0\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516CEB0\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516CEB0
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437473&GUID=627150E
+ 1-C391-4ED1-9F8F-0AE54516CEB0&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437472@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T113000
+DTEND;TZID=America/Los_Angeles:20260922T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437472&G
+ UID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437472&GUID=F323C8B
+ 8-7C35-4A43-88D3-7B0F000D9DFF&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437471@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T093000
+DTEND;TZID=America/Los_Angeles:20260922T113000
+SUMMARY:Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437471&G
+ UID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437471&GUID=994BDE5
+ A-24FC-4681-A651-41E0F2BA31A3&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437470@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260917T103000
+DTEND;TZID=America/Los_Angeles:20260917T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED\nAgen
+ da: https://oakland.legistar.com/View.ashx?M=A&ID=1437470&GUID=335C5F8B-EE
+ 57-44BE-A04C-D6FDF42E5157\nDetails: https://oakland.legistar.com/MeetingDe
+ tail.aspx?ID=1437470&GUID=335C5F8B-EE57-44BE-A04C-D6FDF42E5157&Options=inf
+ o|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437470&GUID=335C5F8
+ B-EE57-44BE-A04C-D6FDF42E5157&Options=info|&Search=
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437469@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260915T153000
+DTEND;TZID=America/Los_Angeles:20260915T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437469&G
+ UID=7E49A93B-06B7-41C8-A5A6-5D200FF2D2A1\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2D2A1\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2D2A1
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437469&GUID=7E49A93
+ B-06B7-41C8-A5A6-5D200FF2D2A1&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -878,17 +824,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-e070dd45-d109-465f-ad59-27f9b2044e50@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261230T100000
-DTEND;TZID=America/Los_Angeles:20261230T130000
-SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
- tration
-LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
- t System (PFRS) Board of Administration is cancelled. The next meeting is 
- scheduled for January 27\, 2027.\nDetails: https://www.oaklandca.gov/Gover
- nment/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261230T150000
+DTEND;TZID=America/Los_Angeles:20261230T170000
+SUMMARY:Oakland Police & Fire Retirement System Board of Administration
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/4/public-
+ meetings/planning-commission/2026/agenda-for-december-16-2026-planning-com
+ mission-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
@@ -1059,15 +1005,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-675c0b33-87cc-49ed-9c73-142fdf3be243@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T203000
-SUMMARY:Oakland Police & Fire Retirement System Board of Administration
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Join online: https://oaklandca-gov.zoom.us/j/82120321086\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261202T100000
+DTEND;TZID=America/Los_Angeles:20261202T130000
+SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
+ tration
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The special meeting of the Oakland Police and Fire R
+ etirement System (PFRS) Board of Administration is cancelled. The next mee
+ ting is scheduled to take place on January 27\, 2027.\nDetails: https://ww
+ w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-08072560-ebb6-4189-a9d0-7d9010256a29@oakland-feed
@@ -1152,15 +1100,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-161691ed-ccb2-4cca-864c-2a75b379751a@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261125T173000
-DTEND;TZID=America/Los_Angeles:20261125T203000
-SUMMARY:Oakland Police & Fire Retirement System Board of Administration
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Alam
- eda\, CA\, 94612
-DESCRIPTION:Join online: https://us06web.zoom.us/j/83569172424\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261125T100000
+DTEND;TZID=America/Los_Angeles:20261125T130000
+SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
+ tration
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
+ t System (PFRS) Board of Administration scheduled to take place Wednesday\
+ , November 25\, 2026 is cancelled.\nDetails: https://www.oaklandca.gov/Gov
+ ernment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8ca09523-edde-4f1a-a413-a2a5e412ff87@oakland-feed
@@ -2310,11 +2260,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-151bf759-fc91-4a52-9fb5-7d33d3c335c4@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261001T180000
-DTEND;TZID=America/Los_Angeles:20261001T190000
+DTSTART;TZID=America/Los_Angeles:20261001T173000
+DTEND;TZID=America/Los_Angeles:20261001T193000
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED

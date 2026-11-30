@@ -25,91 +25,86 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9580@oakland-feed
-DTSTAMP:20261013T165948Z
-LAST-MODIFIED:20261013T165948Z
-DTSTART;TZID=America/Los_Angeles:20260922T093000
-DTEND;TZID=America/Los_Angeles:20260922T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 580_A__Finance___Management_Committee_26-09-22__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/9/9580_M__Finance___Managem
- ent_Committee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9591@oakland-feed
-DTSTAMP:20261013T174434Z
-LAST-MODIFIED:20261013T174434Z
-DTSTART;TZID=America/Los_Angeles:20261013T093000
-DTEND;TZID=America/Los_Angeles:20261013T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9591_A__Finance___Management_Committee_26-10-13__Agenda.pdf\nMinutes: http
- s://oakland.legistar1.com/oakland/meetings/2026/10/9591_M__Finance___Manag
- ement_Committee_26-10-13_Meeting_Minutes.pdf\nDetails: https://oakland.leg
- istar.com/MeetingDetail.aspx?LEGID=9591&GID=134&G=15529D0E-EFE8-4C09-817E-
- CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9591&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9600@oakland-feed
-DTSTAMP:20261027T182739Z
-LAST-MODIFIED:20261027T182739Z
-DTSTART;TZID=America/Los_Angeles:20261027T090000
-DTEND;TZID=America/Los_Angeles:20261027T110000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9600_A__Special_Finance___Management_Committee_26-10-27__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/10/9600_M__Special
- _Finance___Management_Committee_26-10-27_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9600&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9600&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9612@oakland-feed
-DTSTAMP:20261117T210817Z
-LAST-MODIFIED:20261117T210817Z
-DTSTART;TZID=America/Los_Angeles:20261117T093000
-DTEND;TZID=America/Los_Angeles:20261117T113000
-SUMMARY:Special Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9612_A__Special_Finance___Management_Committee_26-11-17__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/11/9612_M__Special
- _Finance___Management_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9612&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9612&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9626@oakland-feed
-DTSTAMP:20261123T200652Z
-LAST-MODIFIED:20261123T200652Z
+UID:legistar-mtg-1467582@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261208T093000
 DTEND;TZID=America/Los_Angeles:20261208T113000
 SUMMARY:Finance & Management Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9626_A__Finance___Management_Committee_26-12-08__Agenda.pdf\nDetails: http
- s://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15529D0E-
- EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1467582&G
+ UID=0829024B-BF6A-4ACD-B775-802CF92E46A4\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?ID=1467582&GUID=0829024B-BF6A-4ACD-B775-802CF92E4
+ 6A4&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467582&GUID=0829024
+ B-BF6A-4ACD-B775-802CF92E46A4&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1460145@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261117T093000
+DTEND;TZID=America/Los_Angeles:20261117T113000
+SUMMARY:Special Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460145&G
+ UID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A74C0
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460145&GUID=FB44F8A
+ B-7479-4EE7-9411-30E0E17A74C0&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455302@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T090000
+DTEND;TZID=America/Los_Angeles:20261027T110000
+SUMMARY:Special Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455302&G
+ UID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E5EB6
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455302&GUID=7AB719F
+ 7-B36B-4B20-AAED-804B920E5EB6&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1449213@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T093000
+DTEND;TZID=America/Los_Angeles:20261013T113000
+SUMMARY:Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449213&G
+ UID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103AD2E2
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449213&GUID=00A33B9
+ 3-5A51-486A-9A38-A2C8103AD2E2&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437471@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T093000
+DTEND;TZID=America/Los_Angeles:20260922T113000
+SUMMARY:Finance & Management Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437471&G
+ UID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA31A3
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437471&GUID=994BDE5
+ A-24FC-4681-A651-41E0F2BA31A3&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

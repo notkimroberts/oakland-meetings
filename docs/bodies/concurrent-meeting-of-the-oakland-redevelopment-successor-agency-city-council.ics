@@ -26,23 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9609@oakland-feed
-DTSTAMP:20261120T171255Z
-LAST-MODIFIED:20261120T171255Z
+UID:legistar-mtg-1456405@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261110T153000
 DTEND;TZID=America/Los_Angeles:20261110T173000
 SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
  gency/City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9609_A_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_A
- gency_City_Council_26-11-10__Agenda.pdf\nMinutes: https://oakland.legistar
- 1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oa
- kland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes
- .pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&
- GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1456405&G
+ UID=16E1117A-B7DC-4995-8060-55D73A168005\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A168005
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1456405&GUID=16E1117
+ A-B7DC-4995-8060-55D73A168005&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

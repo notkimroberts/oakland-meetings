@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Oakland Legistar Feed//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Oakland: Rules & Legislation Committee
+X-WR-CALNAME:Oakland: Rules and Legislation Committee
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
@@ -25,161 +25,70 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9590@oakland-feed
-DTSTAMP:20261022T174536Z
-LAST-MODIFIED:20261022T174536Z
-DTSTART;TZID=America/Los_Angeles:20261008T103000
-DTEND;TZID=America/Los_Angeles:20261008T123000
-SUMMARY:Rules & Legislation Committee
+UID:legistar-mtg-1464211@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261126T103000
+DTEND;TZID=America/Los_Angeles:20261126T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9590_A__Rules___Legislation_Committee_26-10-08__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9590_M__Rules___Legislat
- ion_Committee_26-10-08_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
+DESCRIPTION:In Observance Of The Thanksgiving Holiday\, This Meeting Is Can
+ celled. The Next Regularly Scheduled Rules And Legislation Committee Meeti
+ ng Is Scheduled To Be Held On Thursday\, December 3\, 2026 At 10:30 A.M.\n
+ Details: https://oakland.legistar.com/MeetingDetail.aspx?ID=1464211&GUID=6
+ 88D83B1-17E4-49BE-9179-47ACFEDCA301&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1464211&GUID=688D83B
+ 1-17E4-49BE-9179-47ACFEDCA301&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9596@oakland-feed
-DTSTAMP:20261015T181232Z
-LAST-MODIFIED:20261015T181232Z
-DTSTART;TZID=America/Los_Angeles:20261015T103000
-DTEND;TZID=America/Los_Angeles:20261015T123000
-SUMMARY:Rules & Legislation Committee
+UID:legistar-mtg-1443504@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261001T103000
+DTEND;TZID=America/Los_Angeles:20261001T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9596_A__Rules___Legislation_Committee_26-10-15__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9596_M__Rules___Legislat
- ion_Committee_26-10-15_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
+DESCRIPTION:THIS MEETING HAS BEEN CANCELLED DUE TO A LACK OF QUORUM. THE NE
+ XT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDULE
+ D TO BE HELD ON THURSDAY\, OCTOBER 8\, 2026 AT 10:30 A.M.\nAgenda: https:/
+ /oakland.legistar.com/View.ashx?M=A&ID=1443504&GUID=111CC445-34EE-4B84-856
+ 5-086FFBFC1961\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?I
+ D=1443504&GUID=111CC445-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443504&GUID=111CC44
+ 5-34EE-4B84-8565-086FFBFC1961&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9598@oakland-feed
-DTSTAMP:20261022T174436Z
-LAST-MODIFIED:20261022T174436Z
-DTSTART;TZID=America/Los_Angeles:20261022T103000
-DTEND;TZID=America/Los_Angeles:20261022T123000
-SUMMARY:Rules & Legislation Committee
+UID:legistar-mtg-1437476@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260924T103000
+DTEND;TZID=America/Los_Angeles:20260924T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9598_A__Rules___Legislation_Committee_26-10-22__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9598_M__Rules___Legislat
- ion_Committee_26-10-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
+DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED. THE 
+ NEXT REGULARLY SCHEDULED RULES AND LEGISLATION COMMITTEE MEETING IS SCHEDU
+ LED TO BE HELD ON THURSDAY\, OCTOBER 1\, 2026\, AT 10:30 A.M.\nAgenda: htt
+ ps://oakland.legistar.com/View.ashx?M=A&ID=1437476&GUID=5AFBF7FB-4A7C-4E65
+ -A1CB-0843D5B211C5\nDetails: https://oakland.legistar.com/MeetingDetail.as
+ px?ID=1437476&GUID=5AFBF7FB-4A7C-4E65-A1CB-0843D5B211C5&Options=info|&Sear
+ ch=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437476&GUID=5AFBF7F
+ B-4A7C-4E65-A1CB-0843D5B211C5&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-oakland-9605@oakland-feed
-DTSTAMP:20261030T223510Z
-LAST-MODIFIED:20261030T223510Z
-DTSTART;TZID=America/Los_Angeles:20261029T103000
-DTEND;TZID=America/Los_Angeles:20261029T123000
-SUMMARY:Rules & Legislation Committee
+UID:legistar-mtg-1437470@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260917T103000
+DTEND;TZID=America/Los_Angeles:20260917T123000
+SUMMARY:Rules and Legislation Committee - CANCELLED
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9605_A__Rules___Legislation_Committee_26-10-29__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/10/9605_M__Rules___Legislat
- ion_Committee_26-10-29_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9608@oakland-feed
-DTSTAMP:20261106T080929Z
-LAST-MODIFIED:20261106T080929Z
-DTSTART;TZID=America/Los_Angeles:20261105T103000
-DTEND;TZID=America/Los_Angeles:20261105T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9608_A__Rules___Legislation_Committee_26-11-05__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9608_M__Rules___Legislat
- ion_Committee_26-11-05_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9610@oakland-feed
-DTSTAMP:20261112T201808Z
-LAST-MODIFIED:20261112T201808Z
-DTSTART;TZID=America/Los_Angeles:20261112T103000
-DTEND;TZID=America/Los_Angeles:20261112T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9610_A__Rules___Legislation_Committee_26-11-12__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9610_M__Rules___Legislat
- ion_Committee_26-11-12_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9617@oakland-feed
-DTSTAMP:20261119T203841Z
-LAST-MODIFIED:20261119T203841Z
-DTSTART;TZID=America/Los_Angeles:20261119T103000
-DTEND;TZID=America/Los_Angeles:20261119T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9617_A__Rules___Legislation_Committee_26-11-19__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/11/9617_M__Rules___Legislat
- ion_Committee_26-11-19_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: SUPPLEMENTAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9619@oakland-feed
-DTSTAMP:20261124T195106Z
-LAST-MODIFIED:20261124T195106Z
-DTSTART;TZID=America/Los_Angeles:20261203T103000
-DTEND;TZID=America/Los_Angeles:20261203T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9619_A__Rules___Legislation_Committee_26-12-03__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9631@oakland-feed
-DTSTAMP:20261125T205037Z
-LAST-MODIFIED:20261125T205037Z
-DTSTART;TZID=America/Los_Angeles:20261210T103000
-DTEND;TZID=America/Los_Angeles:20261210T123000
-SUMMARY:Rules & Legislation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
+DESCRIPTION:DUE TO A LACK OF QUORUM\, THIS MEETING HAS BEEN CANCELLED\nAgen
+ da: https://oakland.legistar.com/View.ashx?M=A&ID=1437470&GUID=335C5F8B-EE
+ 57-44BE-A04C-D6FDF42E5157\nDetails: https://oakland.legistar.com/MeetingDe
+ tail.aspx?ID=1437470&GUID=335C5F8B-EE57-44BE-A04C-D6FDF42E5157&Options=inf
+ o|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437470&GUID=335C5F8
+ B-EE57-44BE-A04C-D6FDF42E5157&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

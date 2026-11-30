@@ -154,11 +154,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-151bf759-fc91-4a52-9fb5-7d33d3c335c4@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261001T180000
-DTEND;TZID=America/Los_Angeles:20261001T190000
+DTSTART;TZID=America/Los_Angeles:20261001T173000
+DTEND;TZID=America/Los_Angeles:20261001T193000
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED

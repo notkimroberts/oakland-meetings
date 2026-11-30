@@ -25,75 +25,71 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9581@oakland-feed
-DTSTAMP:20261014T002950Z
-LAST-MODIFIED:20261014T002950Z
-DTSTART;TZID=America/Los_Angeles:20260922T113000
-DTEND;TZID=America/Los_Angeles:20260922T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 581_A___Public_Works_And_Transportation_Committee_26-09-22__Agenda.pdf\nMi
- nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9581_M___Publ
- ic_Works_And_Transportation_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
- s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9592@oakland-feed
-DTSTAMP:20261027T211022Z
-LAST-MODIFIED:20261027T211022Z
-DTSTART;TZID=America/Los_Angeles:20261013T113000
-DTEND;TZID=America/Los_Angeles:20261013T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9592_A___Public_Works_And_Transportation_Committee_26-10-13__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9592_M___Pu
- blic_Works_And_Transportation_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9601@oakland-feed
-DTSTAMP:20261028T161217Z
-LAST-MODIFIED:20261028T161217Z
-DTSTART;TZID=America/Los_Angeles:20261027T113000
-DTEND;TZID=America/Los_Angeles:20261027T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
- 9601_A___Public_Works_And_Transportation_Committee_26-10-27__Agenda.pdf\nM
- inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9601_M___Pu
- blic_Works_And_Transportation_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
- ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=
- 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-oakland-9613@oakland-feed
-DTSTAMP:20261118T030116Z
-LAST-MODIFIED:20261118T030116Z
+UID:legistar-mtg-1460146@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261117T113000
 DTEND;TZID=America/Los_Angeles:20261117T133000
 SUMMARY:Special Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
- 9613_A___Special_Public_Works_And_Transportation_Committee_26-11-17__Agend
- a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
- 3_M___Special_Public_Works_And_Transportation_Committee_26-11-17_Meeting_M
- inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
- =9613&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9613&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1460146&G
+ UID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460146&GUID=A1F5F72
+ 8-96D9-40C6-9DF5-C544F741FDD2&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1455303@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261027T113000
+DTEND;TZID=America/Los_Angeles:20261027T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1455303&G
+ UID=229D3597-B877-4D5F-824F-92FDD1D2DD0F\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455303&GUID=229D359
+ 7-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1449214@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261013T113000
+DTEND;TZID=America/Los_Angeles:20261013T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1449214&G
+ UID=9239A309-0402-447A-B06F-9CE254A700C5\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449214&GUID=9239A30
+ 9-0402-447A-B06F-9CE254A700C5&Options=info|&Search=
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-mtg-1437472@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260922T113000
+DTEND;TZID=America/Los_Angeles:20260922T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1437472&G
+ UID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437472&GUID=F323C8B
+ 8-7C35-4A43-88D3-7B0F000D9DFF&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

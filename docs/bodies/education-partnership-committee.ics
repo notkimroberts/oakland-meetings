@@ -25,21 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9586@oakland-feed
-DTSTAMP:20260929T002548Z
-LAST-MODIFIED:20260929T002548Z
+UID:legistar-mtg-1443502@oakland-feed
+DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20260928T153000
 DTEND;TZID=America/Los_Angeles:20260928T173000
 SUMMARY:Special Education Partnership Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 586_A__Special_Education_Partnership_Committee_26-09-28__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/9/9586_M__Special_
- Education_Partnership_Committee_26-09-28_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
+DESCRIPTION:Agenda: https://oakland.legistar.com/View.ashx?M=A&ID=1443502&G
+ UID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\nMinutes: https://oakland.legista
+ r.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B\n
+ Video: https://oakland.legistar.com/#\nDetails: https://oakland.legistar.c
+ om/MeetingDetail.aspx?ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9CF1B
+ &Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1443502&GUID=196A477
+ D-8009-42F8-9CBF-906FA2D9CF1B&Options=info|&Search=
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
