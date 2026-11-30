@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Public Works And Transportation Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-oakland-9581@oakland-feed
+DTSTAMP:20261014T002950Z
+LAST-MODIFIED:20261014T002950Z
+DTSTART;TZID=America/Los_Angeles:20260922T113000
+DTEND;TZID=America/Los_Angeles:20260922T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 581_A___Public_Works_And_Transportation_Committee_26-09-22__Agenda.pdf\nMi
+ nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9581_M___Publ
+ ic_Works_And_Transportation_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
+ s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9592@oakland-feed
+DTSTAMP:20261027T211022Z
+LAST-MODIFIED:20261027T211022Z
+DTSTART;TZID=America/Los_Angeles:20261013T113000
+DTEND;TZID=America/Los_Angeles:20261013T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9592_A___Public_Works_And_Transportation_Committee_26-10-13__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9592_M___Pu
+ blic_Works_And_Transportation_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9601@oakland-feed
+DTSTAMP:20261028T161217Z
+LAST-MODIFIED:20261028T161217Z
+DTSTART;TZID=America/Los_Angeles:20261027T113000
+DTEND;TZID=America/Los_Angeles:20261027T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9601_A___Public_Works_And_Transportation_Committee_26-10-27__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9601_M___Pu
+ blic_Works_And_Transportation_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9613@oakland-feed
+DTSTAMP:20261118T030116Z
+LAST-MODIFIED:20261118T030116Z
+DTSTART;TZID=America/Los_Angeles:20261117T113000
+DTEND;TZID=America/Los_Angeles:20261117T133000
+SUMMARY:Special Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9613_A___Special_Public_Works_And_Transportation_Committee_26-11-17__Agend
+ a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
+ 3_M___Special_Public_Works_And_Transportation_Committee_26-11-17_Meeting_M
+ inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
+ =9613&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9613&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

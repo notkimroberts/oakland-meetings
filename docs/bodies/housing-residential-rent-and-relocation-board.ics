@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Housing\, Residential Rent and Relocation Board
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-062e55e8-01f5-44fd-8700-df410b4c8d44@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261112T180000
+DTEND;TZID=America/Los_Angeles:20261112T210000
+SUMMARY:Housing\, Residential Rent and Relocation Board
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/housing
+ -comm-dev/documents/hrrrb-agenda-packet-full-board-regular-meeting-novembe
+ r-12-2026.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agen
+ das/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-622d3365-c912-480f-b43f-9963e5c62304@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261022T180000
+DTEND;TZID=America/Los_Angeles:20261022T210000
+SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Cancelled. CANCELLED Meeting due to lack of quorum.\nAgenda: ht
+ tps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/housing-resi
+ dential-rent-and-relocation-board/2026/hrrrb-agenda-packet-full-board-regu
+ lar-meeting-october-22-2026.pdf\nDetails: https://www.oaklandca.gov/Govern
+ ment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-ddba0076-a65b-40b4-b266-1fc1817d7595@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261008T180000
+DTEND;TZID=America/Los_Angeles:20261008T210000
+SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Cancelled. CANCELLED Meeting: No agenda is available because th
+ ere are no items for the Board to review at this time.\nDetails: https://w
+ ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

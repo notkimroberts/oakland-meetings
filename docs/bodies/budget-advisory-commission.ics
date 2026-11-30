@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Budget Advisory Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-129d31c5-5b15-415e-83f3-c20dc75ff52b@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Budget Advisory Commission
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-8900e416-8d33-43cd-9779-a1ab167c2e7e@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:Special Budget Advisory Commission
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/budget-advisory-commission/2026/bac-2026-11-18-agenda-final.pdf\n
+ Details: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meet
+ ings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-e50a75b5-2ce6-4e36-aee6-5a1e8cf561eb@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261111T180000
+DTEND;TZID=America/Los_Angeles:20261111T200000
+SUMMARY:CANCELLED: Budget Advisory Commission
+DESCRIPTION:Cancelled. Wednesday\, November 11\, 2026 6:00 PM to 8:00 PM Re
+ gular Meeting - Cancelled\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261014T180000
+DTEND;TZID=America/Los_Angeles:20261014T200000
+SUMMARY:Budget Advisory Commission
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/budget-advisory-commission/2026/bac-2026-14-10-agenda-packet-revi
+ sed.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pu
+ blic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

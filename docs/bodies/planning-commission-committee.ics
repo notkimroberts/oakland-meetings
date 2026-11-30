@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Planning Commission Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-31042907-3cc1-4bdb-a436-53a312d650c4@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261209T150000
+DTEND;TZID=America/Los_Angeles:20261209T170000
+SUMMARY:CANCELLED: Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
+ ecember 9\, 2026\, City of Oakland Planning Commission Committee meeting h
+ as been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION 
+ COMMITTEE MEETING: December 23\, 2026\nAgenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/planning-commission/pc-cmte-cancellat
+ ion-notices/2026/12.9.2026-pc-cmte-cancellation-notice_.pdf\nDetails: http
+ s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-51347024-d296-4040-bfc5-06bff5e9c0ee@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261125T150000
+DTEND;TZID=America/Los_Angeles:20261125T170000
+SUMMARY:CANCELLED: Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The N
+ ovember 25\, 2026\, City of Oakland Planning Commission Committee meeting 
+ has been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION
+  COMMITTEE MEETING: December 9\, 2026\nAgenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/planning-commission/pc-cmte-cancellat
+ ion-notices/2026/november-25-pc-cmte-cancellation-notice.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-2efce907-f34b-4a47-87ef-496169964cfb@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261028T150000
+DTEND;TZID=America/Los_Angeles:20261028T170000
+SUMMARY:CANCELLED: Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 28\, 2026\, City of Oakland Planning Commission Committee meeting h
+ as been canceled due to lack of quorum. NEXT SCHEDULED PLANNING COMMISSION
+  COMMITTEE MEETING: November 25\, 2026\nAgenda: https://www.oaklandca.gov/
+ files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-cancella
+ tion-notices/2026/october-28_pc-cmte-cancellation-notice_.pdf\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-1e275e78-2792-4bc1-8fdd-2a7cd60d0c3a@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261014T150000
+DTEND;TZID=America/Los_Angeles:20261014T170000
+SUMMARY:CANCELLED: Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 14\, 2026\, City of Oakland Planning Commission Committee meeting h
+ as been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION 
+ COMMITTEE MEETING: October 28\, 2026\nAgenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/public-meetings/planning-commission/pc-cmte-cancellati
+ on-notices/2026/10.14.2026-pc-cmte-cancellation-notice.pdf\nDetails: https
+ ://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

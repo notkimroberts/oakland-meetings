@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Concurrent Meeting of the Oakland Redevelopment Succe
+ ssor Agency/City Council
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-oakland-9609@oakland-feed
+DTSTAMP:20261120T171255Z
+LAST-MODIFIED:20261120T171255Z
+DTSTART;TZID=America/Los_Angeles:20261110T153000
+DTEND;TZID=America/Los_Angeles:20261110T173000
+SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
+ gency/City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9609_A_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_A
+ gency_City_Council_26-11-10__Agenda.pdf\nMinutes: https://oakland.legistar
+ 1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oa
+ kland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes
+ .pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&
+ GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9609&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

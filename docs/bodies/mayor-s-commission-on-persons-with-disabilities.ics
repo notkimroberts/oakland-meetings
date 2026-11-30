@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Mayor's Commission on Persons with Disabilities
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-55100294-99a9-4027-9c62-a64ebbf219ec@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261116T173000
+DTEND;TZID=America/Los_Angeles:20261116T193000
+SUMMARY:Mayor's Commission on Persons with Disabilities
+LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
+ a\, Oakland\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/mayors-commission-on-persons-with-disabilities/2026/mcpd-agenda-p
+ ackage-november-16-2026.pdf\nJoin online: https://us06web.zoom.us/j/881721
+ 40758\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
+ ic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-02ae8c81-9336-4642-827c-07437dd554a0@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261019T173000
+DTEND;TZID=America/Los_Angeles:20261019T193000
+SUMMARY:Mayor's Commission on Persons with Disabilities
+LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
+ a\, Oakland\, CA\, 94612
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261010T100000
+DTEND;TZID=America/Los_Angeles:20261010T140000
+SUMMARY:Special Mayor's Commission on Persons with Disabilities
+LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
+ a\, Oakland\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/boards-
+ amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda-package-special
+ -retreat-october-10-2026.pdf\nJoin online: https://us02web.zoom.us/j/88172
+ 140758\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pub
+ lic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Public Art Advisory Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-103c0615-bf6f-428d-9d21-fe1a6e755e2f@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261102T173000
+DTEND;TZID=America/Los_Angeles:20261102T193000
+SUMMARY:CANCELLED: Public Art Advisory Committee
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Canceled Meeting\nJoin online: https://us06web.zoom.
+ us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings-A
+ gendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-c0ef2ce7-a94b-49b0-b876-3a186af89f4f@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261005T173000
+DTEND;TZID=America/Los_Angeles:20261005T193000
+SUMMARY:Public Art Advisory Committee
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

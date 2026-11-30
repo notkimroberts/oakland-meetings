@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Public Ethics Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-8c7f4011-f86e-444a-84c1-f25e7a27db00@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261118T183000
+DTEND;TZID=America/Los_Angeles:20261118T203000
+SUMMARY:Public Ethics Commission
+LOCATION:City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ ethics-commission/meetings/2026/11-18-2026-pec-regular-meeting-agenda.pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-5bcd972a-734a-4fb6-8dad-adf8296eadd6@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261028T163000
+DTEND;TZID=America/Los_Angeles:20261028T183000
+SUMMARY:Special Public Ethics Commission
+LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ ethics-commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

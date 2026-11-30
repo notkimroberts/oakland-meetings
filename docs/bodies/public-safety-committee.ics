@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Public Safety Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-oakland-9584@oakland-feed
+DTSTAMP:20260923T033057Z
+LAST-MODIFIED:20260923T033057Z
+DTSTART;TZID=America/Los_Angeles:20260922T180000
+DTEND;TZID=America/Los_Angeles:20260922T200000
+SUMMARY:Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 584_A__Public_Safety_Committee_26-09-22__Agenda.pdf\nMinutes: https://oakl
+ and.legistar1.com/oakland/meetings/2026/9/9584_M__Public_Safety_Committee_
+ 26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meetin
+ gDetail.aspx?LEGID=9584&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAg
+ enda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9584&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9595@oakland-feed
+DTSTAMP:20261014T215927Z
+LAST-MODIFIED:20261014T215927Z
+DTSTART;TZID=America/Los_Angeles:20261013T160000
+DTEND;TZID=America/Los_Angeles:20261013T180000
+SUMMARY:Special Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9595_A__Special_Public_Safety_Committee_26-10-13__Agenda.pdf\nMinutes: htt
+ ps://oakland.legistar1.com/oakland/meetings/2026/10/9595_M__Special_Public
+ _Safety_Committee_26-10-13_Meeting_Minutes.pdf\nDetails: https://oakland.l
+ egistar.com/MeetingDetail.aspx?LEGID=9595&GID=134&G=15529D0E-EFE8-4C09-817
+ E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9595&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9599@oakland-feed
+DTSTAMP:20261008T235247Z
+LAST-MODIFIED:20261008T235247Z
+DTSTART;TZID=America/Los_Angeles:20261013T180000
+DTEND;TZID=America/Los_Angeles:20261013T200000
+SUMMARY:Public Safety Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:At The Call Of The Public Safety Committee Meeting Chair\, The 
+ Public Safety Committee Meeting Scheduled For October 13\, 2026\, At 6:00 
+ P.M. Has Been Canceled. A Special Public Safety Committee Meeting Has Been
+  Scheduled In Its Place For 4:00 P.M.\nAgenda: https://oakland.legistar1.c
+ om/oakland/meetings/2026/10/9599_A__Public_Safety_Committee_-_CANCELLED_26
+ -10-13__Agenda.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.as
+ px?LEGID=9599&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda statu
+ s: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9599&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9604@oakland-feed
+DTSTAMP:20261028T030243Z
+LAST-MODIFIED:20261028T030243Z
+DTSTART;TZID=America/Los_Angeles:20261027T180000
+DTEND;TZID=America/Los_Angeles:20261027T200000
+SUMMARY:Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9604_A__Public_Safety_Committee_26-10-27__Agenda.pdf\nMinutes: https://oak
+ land.legistar1.com/oakland/meetings/2026/10/9604_M__Public_Safety_Committe
+ e_26-10-27_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meet
+ ingDetail.aspx?LEGID=9604&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\n
+ Agenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9604&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9616@oakland-feed
+DTSTAMP:20261118T172109Z
+LAST-MODIFIED:20261118T172109Z
+DTSTART;TZID=America/Los_Angeles:20261117T170000
+DTEND;TZID=America/Los_Angeles:20261117T190000
+SUMMARY:Special Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9616_A__Special_Public_Safety_Committee_26-11-17__Agenda.pdf\nMinutes: htt
+ ps://oakland.legistar1.com/oakland/meetings/2026/11/9616_M__Special_Public
+ _Safety_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: https://oakland.l
+ egistar.com/MeetingDetail.aspx?LEGID=9616&GID=134&G=15529D0E-EFE8-4C09-817
+ E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9616&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9630@oakland-feed
+DTSTAMP:20261125T204753Z
+LAST-MODIFIED:20261125T204753Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
+SUMMARY:Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9630_A__Public_Safety_Committee_26-12-08__Agenda.pdf\nDetails: https://oak
+ land.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15529D0E-EFE8-4C
+ 09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

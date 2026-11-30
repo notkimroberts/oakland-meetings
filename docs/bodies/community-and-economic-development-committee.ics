@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Community & Economic Development Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-oakland-9582@oakland-feed
+DTSTAMP:20261013T210630Z
+LAST-MODIFIED:20261013T210630Z
+DTSTART;TZID=America/Los_Angeles:20260922T133000
+DTEND;TZID=America/Los_Angeles:20260922T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 582_A__Community___Economic_Development_Committee_26-09-22__Agenda.pdf\nMi
+ nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9582_M__Commu
+ nity___Economic_Development_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
+ s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9593@oakland-feed
+DTSTAMP:20261027T203909Z
+LAST-MODIFIED:20261027T203909Z
+DTSTART;TZID=America/Los_Angeles:20261013T133000
+DTEND;TZID=America/Los_Angeles:20261013T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9593_A__Community___Economic_Development_Committee_26-10-13__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9593_M__Com
+ munity___Economic_Development_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9593&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9593&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9602@oakland-feed
+DTSTAMP:20261027T213710Z
+LAST-MODIFIED:20261027T213710Z
+DTSTART;TZID=America/Los_Angeles:20261027T133000
+DTEND;TZID=America/Los_Angeles:20261027T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9602_A__Community___Economic_Development_Committee_26-10-27__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9602_M__Com
+ munity___Economic_Development_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9602&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9602&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9614@oakland-feed
+DTSTAMP:20261117T233751Z
+LAST-MODIFIED:20261117T233751Z
+DTSTART;TZID=America/Los_Angeles:20261117T133000
+DTEND;TZID=America/Los_Angeles:20261117T153000
+SUMMARY:Special Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9614_A__Special_Community___Economic_Development_Committee_26-11-17__Agend
+ a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
+ 4_M__Special_Community___Economic_Development_Committee_26-11-17_Meeting_M
+ inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
+ =9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9628@oakland-feed
+DTSTAMP:20261125T203857Z
+LAST-MODIFIED:20261125T203857Z
+DTSTART;TZID=America/Los_Angeles:20261208T133000
+DTEND;TZID=America/Los_Angeles:20261208T153000
+SUMMARY:Community & Economic Development Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9628_A__Community___Economic_Development_Committee_26-12-08__Agenda.pdf\nD
+ etails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134
+ &G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Bicyclist and Pedestrian Advisory Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T200000
+SUMMARY:Bicyclist and Pedestrian Advisory Commission
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time. Please join us after the meeting for the annual B
+ PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
+ zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-4c7772da-55ec-4c53-85af-e60ebc94c30c@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261119T180000
+DTEND;TZID=America/Los_Angeles:20261119T200000
+SUMMARY:Bicyclist and Pedestrian Advisory Commission
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
+ 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-b282a4a9-ff7d-4541-a58f-a317ec19e03e@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261015T180000
+DTEND;TZID=America/Los_Angeles:20261015T200000
+SUMMARY:Bicyclist and Pedestrian Advisory Commission
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
+ 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-42160908-2830-4816-b6b0-e379a63887d0@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261001T180000
+DTEND;TZID=America/Los_Angeles:20261001T200000
+SUMMARY:Special Bicyclist and Pedestrian Advisory Commission
+LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Join online: https://us06web.zoom.us/j/86463050838\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

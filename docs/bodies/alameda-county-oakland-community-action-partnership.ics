@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Alameda County-Oakland Community Action Partnership
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-2ecbb84b-a6f6-4b0b-8cea-7a84a79cb9b8@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261201T173000
+DTEND;TZID=America/Los_Angeles:20261201T183000
+SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
+ ommittee
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 4340 (4th Floor)\, 150 Frank H. O
+ gawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/agenda-f
+ or-special-executive-committee-12.01.26-final.pdf\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-3f6db0b2-e071-4300-8cab-289dfe370f3e@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261126T173000
+DTEND;TZID=America/Los_Angeles:20261126T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Executive Committee
+DESCRIPTION:Cancelled. Executive Committee Meeting (Canceled)\nAgenda: http
+ s://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda-county
+ -oakland-community-action-partnership/2026/agenda-for-executive-committee-
+ 11.26.26-cancellation.pdf\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-440d6dfe-a2d6-4116-adea-8de189eb95c9@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261119T173000
+DTEND;TZID=America/Los_Angeles:20261119T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Fund Development Committee
+DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nAgend
+ a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda
+ -county-oakland-community-action-partnership/2026/agenda-for-fund-developm
+ ent-committee-11.19.26-cancellation.pdf\nDetails: https://www.oaklandca.go
+ v/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-bc6566f6-2d86-4b25-bb39-4d4e98ef39b5@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261118T173000
+DTEND;TZID=America/Los_Angeles:20261118T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Program Planning Committee
+DESCRIPTION:Cancelled. Program Planning Committee Meeting (Canceled)\nAgend
+ a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda
+ -county-oakland-community-action-partnership/2026/agenda-program-planning-
+ committee-meeting-11.18.-26-cancellation.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-09280633-0eb3-4db0-9830-bb50d3d728d9@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261112T173000
+DTEND;TZID=America/Los_Angeles:20261112T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Advocacy Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nAgenda: https
+ ://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda-county-
+ oakland-community-action-partnership/2026/advocacy-committee-meeting-agend
+ a-11.12.26-cancellation.pdf\nDetails: https://www.oaklandca.gov/Government
+ /Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-bb4ba6cb-23d8-4142-a85f-5c753ad30340@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261109T173000
+DTEND;TZID=America/Los_Angeles:20261109T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/administ
+ ering-board-meeting-agenda-11.9.26-final-revised-1.pdf\nDetails: https://w
+ ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-af09a49e-59a4-4919-8b8f-c12a6ce3c672@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261022T173000
+DTEND;TZID=America/Los_Angeles:20261022T183000
+SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
+ ommittee
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/agenda-f
+ or-executive-committee-10.22.26-final.pdf\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-12b8b04a-1110-4e5e-b438-213c24932970@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261021T173000
+DTEND;TZID=America/Los_Angeles:20261021T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Program Planning Committee
+DESCRIPTION:Cancelled. Program Planning Committee Meeting (Canceled)\nAgend
+ a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda
+ -county-oakland-community-action-partnership/2026/agenda-program-planning-
+ committee-meeting-10.21.-26-cancellation.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-e5671583-9ecc-44c2-b102-a54437e4424a@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261015T173000
+DTEND;TZID=America/Los_Angeles:20261015T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Fund Development Committee
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 4340\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nAgend
+ a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda
+ -county-oakland-community-action-partnership/2026/agenda-for-fund-developm
+ ent-committee-10.15.26-cancellation.pdf\nDetails: https://www.oaklandca.go
+ v/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-c63f755c-36c4-47d6-9810-e9d2d8a04a78@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261012T173000
+DTEND;TZID=America/Los_Angeles:20261012T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/administ
+ ering-board-agenda-10.12.26-final.pdf\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-54b0e451-63e4-4b72-9a51-d3c5f16543ca@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261008T173000
+DTEND;TZID=America/Los_Angeles:20261008T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Advocacy Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nAgenda: https
+ ://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda-county-
+ oakland-community-action-partnership/2026/advocacy-committee-meeting-agend
+ a-10.8.26-cancellation.pdf\nDetails: https://www.oaklandca.gov/Government/
+ Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

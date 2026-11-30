@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Bicyclist and Pedestrian Advisory Commission (BPAC) I
+ nfrastructure Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-fb3ad403-134c-41e8-a79a-e0e4ccba1d0c@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261112T153000
+DTEND;TZID=America/Los_Angeles:20261112T173000
+SUMMARY:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastructure 
+ Committee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:This was a special meeting of the BPAC Infrastructure Committee
+  on November 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled
+  to meet on the first Thursday of every other month (beginning in January)
+  from 3:30 PM to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-7a591864-5942-4fa1-b23a-828ee7ddde7c@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261105T153000
+DTEND;TZID=America/Los_Angeles:20261105T173000
+SUMMARY:CANCELLED: Bicyclist and Pedestrian Advisory Commission (BPAC) Infr
+ astructure Committee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
+ possible special meeting of the BPAC Infrastructure Committee on November 
+ 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on t
+ he first Thursday of every other month (beginning in January) from 3:30 PM
+  to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agend
+ as/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

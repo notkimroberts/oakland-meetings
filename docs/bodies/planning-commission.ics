@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Planning Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-4e10bc55-ee04-402b-966d-4605a4a98c90@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261216T150000
+DTEND;TZID=America/Los_Angeles:20261216T170000
+SUMMARY:Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/4/public-
+ meetings/planning-commission/2026/agenda-for-december-16-2026-planning-com
+ mission-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-3e820621-9f10-421e-adf4-5d03031420e6@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261202T150000
+DTEND;TZID=America/Los_Angeles:20261202T170000
+SUMMARY:Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/4/public-
+ meetings/planning-commission/2026/revised-agenda-for-december-2-planning-c
+ ommission-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-941a0416-f3a4-4594-9566-3c49859350ff@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261118T150000
+DTEND;TZID=America/Los_Angeles:20261118T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The N
+ ovember 18\, 2026\, City of Oakland Planning Commission meeting has been c
+ anceled due to lack of quorum. Please note all of the items will be contin
+ ued to: December 2\, 2026\nAgenda: https://www.oaklandca.gov/files/assets/
+ city/v/2/public-meetings/planning-commission/2026/11.18.2026-pc-cancellati
+ on-notice.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agen
+ das/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-1c901c95-e1a7-4056-aa3c-d6fa026654ef@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261104T150000
+DTEND;TZID=America/Los_Angeles:20261104T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The N
+ ovember 4\, 2026\, City of Oakland Planning Commission meeting has been ca
+ nceled due to lack of quorum. NEXT SCHEDULED PLANNING COMMISSION MEETING: 
+ November 18\, 2026\nAgenda: https://www.oaklandca.gov/files/assets/city/v/
+ 1/public-meetings/planning-commission/2026/11.4.2026-pc-cancellation-notic
+ e_.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pub
+ lic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-afa2235d-3968-493c-9cba-225b768f86e3@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261021T150000
+DTEND;TZID=America/Los_Angeles:20261021T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 21\, 2026\, City of Oakland Planning Commission meeting has been ca
+ nceled due to lack of quorum. NEXT SCHEDULED PLANNING COMMISSION MEETING: 
+ November 4\, 2026\nAgenda: https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/planning-commission/2026/10.21.2026-pc-cancellation-notic
+ e.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
+ ic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-13496c36-6c17-4f31-93b9-57a72dcbba4d@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261007T150000
+DTEND;TZID=America/Los_Angeles:20261007T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 7\, 2026\, City of Oakland Planning Commission meeting has been can
+ celed due to lack of items. NEXT SCHEDULED PLANNING COMMISSION MEETING: Oc
+ tober 21\, 2026\nAgenda: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/planning-commission/2026/october-7-planning-commission-canc
+ ellation-notice.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

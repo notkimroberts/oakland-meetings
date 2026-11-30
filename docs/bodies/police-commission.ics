@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Police Commission
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261214T170000
+DTEND;TZID=America/Los_Angeles:20261214T200000
+SUMMARY:Police Commission – Discipline Committee
+LOCATION:CPRA Conference Room\, 250 Frank Ogawa Plaza\, Ste 6302\, Oakland\
+ , CA\, 94612
+DESCRIPTION:12/14/26 Discipline Committee Post-Skelly Decision Review Once 
+ the meeting begins\, the Chair will call it to order. Upon establishing a 
+ quorum\, the committee will move directly into a Closed Session. The durat
+ ion of the Closed Session is uncertain. After the session concludes\, quor
+ um will be reestablished\, and the meeting will be adjourned.\nJoin online
+ : https://us02web.zoom.us/j/88471044888\nDetails: https://www.oaklandca.go
+ v/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-d6eba373-f8a6-41cb-a850-07f90d91dbeb@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261210T173000
+DTEND;TZID=America/Los_Angeles:20261210T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261112T173000
+DTEND;TZID=America/Los_Angeles:20261112T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-f1ce5f94-a6c4-4776-8958-733537637251@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261104T180000
+DTEND;TZID=America/Los_Angeles:20261104T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:11/4/26 Immigration Policy Ad Hoc NOTE: THE MOST CURRENT DRAFT 
+ POLICY WILL BE UPLOADED TO THE RESOURCE FOLDER TONIGHT. 11/2/26. IT MAY BE
+  PAST BUSINESS HOURS\, BUT WILL BEFORE 11/3/26\nJoin online: https://us02w
+ eb.zoom.us/j/85993545051\nDetails: https://www.oaklandca.gov/Government/Me
+ etings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261029T180000
+DTEND;TZID=America/Los_Angeles:20261029T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which 
+ includes agendas\, minutes\, policies\, and other documents that will be u
+ sed or discussed during the meeting\, can be accessed here or through the 
+ Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLhg
+ 76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJo
+ in online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oak
+ landca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-f11af0df-0236-468c-a7df-edc7185bbf32@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261022T173000
+DTEND;TZID=America/Los_Angeles:20261022T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261020T180000
+DTEND;TZID=America/Los_Angeles:20261020T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
+  includes agendas\, minutes\, policies\, and other documents that will be 
+ used or discussed during the meeting\, can be accessed here or through the
+  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
+ g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
+ oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-0da3844e-0fd9-4f17-a5a1-0f05da1bf495@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261008T173000
+DTEND;TZID=America/Los_Angeles:20261008T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-6273b64a-d304-4329-bed7-beb58eaddcd4@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261006T180000
+DTEND;TZID=America/Los_Angeles:20261006T190000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-151bf759-fc91-4a52-9fb5-7d33d3c335c4@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261001T180000
+DTEND;TZID=America/Los_Angeles:20261001T190000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-0b2abbf8-a581-43ab-b51e-94909fbebf6b@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20260930T173000
+DTEND;TZID=America/Los_Angeles:20260930T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Rules & Legislation Committee
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:legistar-oakland-9590@oakland-feed
+DTSTAMP:20261022T174536Z
+LAST-MODIFIED:20261022T174536Z
+DTSTART;TZID=America/Los_Angeles:20261008T103000
+DTEND;TZID=America/Los_Angeles:20261008T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9590_A__Rules___Legislation_Committee_26-10-08__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/10/9590_M__Rules___Legislat
+ ion_Committee_26-10-08_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9590&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9596@oakland-feed
+DTSTAMP:20261015T181232Z
+LAST-MODIFIED:20261015T181232Z
+DTSTART;TZID=America/Los_Angeles:20261015T103000
+DTEND;TZID=America/Los_Angeles:20261015T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9596_A__Rules___Legislation_Committee_26-10-15__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/10/9596_M__Rules___Legislat
+ ion_Committee_26-10-15_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9596&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9598@oakland-feed
+DTSTAMP:20261022T174436Z
+LAST-MODIFIED:20261022T174436Z
+DTSTART;TZID=America/Los_Angeles:20261022T103000
+DTEND;TZID=America/Los_Angeles:20261022T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9598_A__Rules___Legislation_Committee_26-10-22__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/10/9598_M__Rules___Legislat
+ ion_Committee_26-10-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9598&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9605@oakland-feed
+DTSTAMP:20261030T223510Z
+LAST-MODIFIED:20261030T223510Z
+DTSTART;TZID=America/Los_Angeles:20261029T103000
+DTEND;TZID=America/Los_Angeles:20261029T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9605_A__Rules___Legislation_Committee_26-10-29__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/10/9605_M__Rules___Legislat
+ ion_Committee_26-10-29_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9605&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9608@oakland-feed
+DTSTAMP:20261106T080929Z
+LAST-MODIFIED:20261106T080929Z
+DTSTART;TZID=America/Los_Angeles:20261105T103000
+DTEND;TZID=America/Los_Angeles:20261105T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9608_A__Rules___Legislation_Committee_26-11-05__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/11/9608_M__Rules___Legislat
+ ion_Committee_26-11-05_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9608&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9610@oakland-feed
+DTSTAMP:20261112T201808Z
+LAST-MODIFIED:20261112T201808Z
+DTSTART;TZID=America/Los_Angeles:20261112T103000
+DTEND;TZID=America/Los_Angeles:20261112T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9610_A__Rules___Legislation_Committee_26-11-12__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/11/9610_M__Rules___Legislat
+ ion_Committee_26-11-12_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9617@oakland-feed
+DTSTAMP:20261119T203841Z
+LAST-MODIFIED:20261119T203841Z
+DTSTART;TZID=America/Los_Angeles:20261119T103000
+DTEND;TZID=America/Los_Angeles:20261119T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9617_A__Rules___Legislation_Committee_26-11-19__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/11/9617_M__Rules___Legislat
+ ion_Committee_26-11-19_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: SUPPLEMENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9617&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9619@oakland-feed
+DTSTAMP:20261124T195106Z
+LAST-MODIFIED:20261124T195106Z
+DTSTART;TZID=America/Los_Angeles:20261203T103000
+DTEND;TZID=America/Los_Angeles:20261203T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9619_A__Rules___Legislation_Committee_26-12-03__Agenda.pdf\nDetails: https
+ ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15529D0E-E
+ FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9619&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9631@oakland-feed
+DTSTAMP:20261125T205037Z
+LAST-MODIFIED:20261125T205037Z
+DTSTART;TZID=America/Los_Angeles:20261210T103000
+DTEND;TZID=America/Los_Angeles:20261210T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nDetails: https
+ ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-E
+ FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Landmarks Preservation Advisory Board
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-3e2074f2-dc74-4d71-8b35-ac1a2c9bbbea@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:CANCELLED: Landmarks Preservation Advisory Board
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
+ ecember 7\, 2026\, City of Oakland Landmarks Preservation Advisory Board m
+ eeting has been canceled due to lack of items. NEXT SCHEDULED LANDMARKS PR
+ ESERVATION ADVISORY BOARD MEETING: January 4\, 2027\nAgenda: https://www.o
+ aklandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-
+ advisory-board/2026/12.7.2026-lpab-cancellation-notice_.pdf\nDetails: http
+ s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-ee1a3f59-4bec-437b-98aa-7ce4c9be79d7@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261102T180000
+DTEND;TZID=America/Los_Angeles:20261102T200000
+SUMMARY:Landmarks Preservation Advisory Board
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/landmarks-preservation-advisory-board/2026/agenda-for-november-2-
+ 2026-lpab-meeting.pdf\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-8720f924-0900-4c43-9bd9-3f5ced144568@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261005T180000
+DTEND;TZID=America/Los_Angeles:20261005T200000
+SUMMARY:CANCELLED: Landmarks Preservation Advisory Board
+LOCATION:1 Frank H. Ogawa Plaza\, Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 5\, 2026\, City of Oakland Landmarks Preservation Advisory Board me
+ eting has been canceled due to lack of items. NEXT SCHEDULED LANDMARKS PRE
+ SERVATION ADVISORY BOARD MEETING: November 2\, 2026\nAgenda: https://www.o
+ aklandca.gov/files/assets/city/v/2/public-meetings/landmarks-preservation-
+ advisory-board/2026/10.5.2026-draft-lpab-cancellation-notice-apprvd-by-ale
+ xia.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pu
+ blic-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR
