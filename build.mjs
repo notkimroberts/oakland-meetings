@@ -111,7 +111,8 @@ function parseLegistarGrid(html) {
     const date = new Date(Date.UTC(+dm[3], +dm[1] - 1, +dm[2]));
     if (date < since) continue;
     const detail = href("hypMeetingDetail");
-    const id = (/ID=(\d+)/.exec(detail || "") || [])[1];
+    const ical = href("hypiCal");
+    const id = (/ID=(\d+)/.exec(detail || ical || "") || [])[1];
     if (!id) continue;
     const locHtml = cells[4] || "";
     const loc = stripTags(locHtml.split(/<br\s*\/?>/i)[0] || "");
@@ -126,7 +127,7 @@ function parseLegistarGrid(html) {
       EventAgendaFile: href("hypAgenda"),
       EventMinutesFile: href("hypMinutes"),
       EventVideoPath: href("hypVideo"),
-      EventInSiteURL: detail,
+      EventInSiteURL: detail || LEG + "Calendar.aspx",
     });
   }
   return out;
