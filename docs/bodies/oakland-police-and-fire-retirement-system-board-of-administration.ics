@@ -249,28 +249,4 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_AUDIT_AGENDA-PA
  on/2026/2026.10.28_audit_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
 END:VEVENT
-BEGIN:VEVENT
-UID:web-f035db2b-612f-4207-8a39-52628dddac8e@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20260930T110000
-DTEND;TZID=America/Los_Angeles:20260930T120000
-SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
- tration
-LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
- t System (PFRS) Board of Administration & its standing Committees schedule
- d to occur on Wednesday\, September 30\, 2026\, have been cancelled due to
-  lack of quorum.\nDocuments:\n• 2026.09.30_CANCELLATION-NOTICE_PFRS.pdf:
-  https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-p
- olice-amp-fire-retirement-system-board-of-administration/2026/2026.09.30_c
- ancellation-notice_pfrs.pdf\nJoin online: https://us02web.zoom.us/j/828804
- 93983\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
- ic-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.09.30_CANCELLATION-NO
- TICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meet
- ings/oakland-police-amp-fire-retirement-system-board-of-administration/202
- 6/2026.09.30_cancellation-notice_pfrs.pdf
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

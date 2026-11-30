@@ -29,38 +29,11 @@ UID:web-129d31c5-5b15-415e-83f3-c20dc75ff52b@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-SUMMARY:CANCELLED: Budget Advisory Commission
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
- 2
-DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
- ecember 7\, 2026\, City of Oakland Landmarks Preservation Advisory Board m
- eeting has been canceled due to lack of items. NEXT SCHEDULED LANDMARKS PR
- ESERVATION ADVISORY BOARD MEETING: January 4\, 2027\nDocuments:\n• Agend
- a: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/landmar
- ks-preservation-advisory-board/2026/12.7.2026-lpab-cancellation-notice_.pd
- f\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeting
-  Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
- issions/documents/pc/staff-reports-and-docs/2026-planning-commission-commi
- ttees-and-landmarks-board-meeting-calendar-rev-appr-via-catherine-4.14.202
- 6.pdf\n• 2027 Planning Commission\, Committees\, & Landmarks Board Meeti
- ng Calendar: https://www.oaklandca.gov/files/assets/city/v/1/public-meetin
- gs/landmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.
- pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public
- -Meetings
+SUMMARY:Budget Advisory Commission
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-advis
- ory-board/2026/12.7.2026-lpab-cancellation-notice_.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/staff-reports-
- and-docs/2026-planning-commission-committees-and-landmarks-board-meeting-c
- alendar-rev-appr-via-catherine-4.14.2026.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
- Committees, & Landmarks Board Meeting Calendar":https://www.oaklandca.gov/
- files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boar
- d/2026/2027-meeting-calendar-draft.pdf
-STATUS:CANCELLED
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8900e416-8d33-43cd-9779-a1ab167c2e7e@oakland-feed
