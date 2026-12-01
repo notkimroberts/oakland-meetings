@@ -1,0 +1,162 @@
+{
+  "id" : "g7vb-tiyh",
+  "name" : "City of Oakland Council Districts",
+  "assetType" : "map",
+  "attribution" : "City of Oakland",
+  "averageRating" : 0,
+  "category" : "City Government",
+  "createdAt" : 1475869347,
+  "description" : "Oakland Council Districts",
+  "diciBackend" : false,
+  "displayType" : "visualization_canvas_map",
+  "downloadCount" : 264,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1475870713,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "modifyingViewUid" : "we3s-95vi",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 24399838,
+  "previewImageId" : "e21ff715-913f-4fe0-bbe7-63cab7633321",
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1475869347,
+  "publicationGroup" : 13582063,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1475869352,
+  "tableId" : 13582063,
+  "totalTimesRated" : 0,
+  "viewCount" : 5385,
+  "viewLastModified" : 1713985881,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1475869779,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 495219,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1475869779,
+    "targetAudience" : "public",
+    "workflowId" : 1504,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "t6gj-rebw",
+      "displayName" : "Oakland Support Team"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "displayFormat" : {
+    "visualizationCanvasMetadata" : {
+      "vifs" : [ {
+        "configuration" : {
+          "viewSourceDataLink" : true,
+          "mapCenterAndZoom" : {
+            "center" : {
+              "lng" : -122.23529481112374,
+              "lat" : 37.758712543341645
+            },
+            "zoom" : 9
+          },
+          "basemapOptions" : {
+            "searchBoundaryLowerRightLongitude" : -122.11477483437294,
+            "searchBoundaryUpperLeftLongitude" : -122.35581478787455,
+            "searchBoundaryUpperLeftLatitude" : 37.88536303391584,
+            "navigationControl" : true,
+            "basemapStyle" : "mapbox://styles/mapbox/basic-v9",
+            "geoCoderControl" : true,
+            "geoLocateControl" : true,
+            "searchBoundaryLowerRightLatitude" : 37.63206205276746
+          },
+          "mapPitchAndBearing" : {
+            "bearing" : 0,
+            "pitch" : 0
+          },
+          "datasetMetadata" : false,
+          "panAndZoom" : true,
+          "locateUser" : false
+        },
+        "series" : [ {
+          "visible" : true,
+          "color" : {
+            "primary" : "#eb6900"
+          },
+          "mapOptions" : {
+            "mapFlyoutTitleColumnName" : "fullname",
+            "mapType" : "boundaryMap",
+            "additionalFlyoutColumns" : [ "name", "id", "actionid", "agency", "response", "message", "councilmem", "email", "link", "shape_area", "shape_len" ]
+          },
+          "showLegend" : true,
+          "type" : "map",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "count"
+            },
+            "domain" : "data.oaklandca.gov",
+            "name" : "CouncilDistrict",
+            "source" : "CouncilDistrict",
+            "type" : "socrata.soql",
+            "datasetUid" : "we3s-95vi",
+            "dimension" : {
+              "columnName" : "the_geom"
+            }
+          },
+          "primary" : true
+        } ],
+        "origin" : {
+          "type" : "visualization_canvas",
+          "url" : "https://data.oaklandca.gov/d/g7vb-tiyh"
+        },
+        "format" : {
+          "type" : "visualization_interchange_format",
+          "version" : 3
+        },
+        "description" : "",
+        "id" : "118caa92-0a6f-4f4a-bcec-44d6f8a80418",
+        "title" : ""
+      } ],
+      "version" : 1
+    }
+  },
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "availableDisplayTypes" : [ "visualization" ]
+  },
+  "owner" : {
+    "id" : "t6gj-rebw",
+    "displayName" : "Oakland Support Team",
+    "screenName" : "Oakland Support Team",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "t6gj-rebw",
+    "displayName" : "Oakland Support Team",
+    "screenName" : "Oakland Support Team",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "oakland", "california", "council district", "map" ],
+  "flags" : [ "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
