@@ -41,6 +41,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
  y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parks and Recreation Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-75647b01-2d20-40b4-bab3-7ace81f05478@oakland-feed
@@ -80,5 +85,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  y-commission/2026/prac-packet-oct.-2026-final-special-meeting-revised-agen
  da-10.9.2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parks and Recreation Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

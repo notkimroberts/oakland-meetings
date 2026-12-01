@@ -43,6 +43,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-2-2026-CPAB-Meeting-Age
  lic-meetings/community-policing-advisory-board/2026/12-2-2026-cpab-meeting
  -agenda-and-materials.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-47842fc4-d243-4acc-9d50-43ab4a4b8cdf@oakland-feed
@@ -66,6 +71,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-4-2026-Community-Polici
  ard/2026/new-folder/new-folder/11-4-2026-community-policing-advisory-board
  -meeting-agenda-and-attachments.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0440e8f1-7844-4cf5-9ed1-078d1b78d5b3@oakland-feed
@@ -88,5 +98,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-7-2026-Community-Polici
  /new-folder/10-7-2026-community-policing-advisory-board-agenda-materials-f
  inal.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -43,5 +43,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="SPECIAL-OAKLAND-WORKFORCE-
  t-board/special-oakland-workforce-development-board-meeting-agenda-packet-
  11-13-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Oakland Workforce Development Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -202,6 +202,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_SPECIAL-BOARD_A
  /1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-admi
  nistration/2026/2026.10.28_special-board_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-a6ea4045-ddaa-4253-8fbc-923dede15925@oakland-feed
@@ -225,6 +230,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_INVESTMENT_AGEN
  public-meetings/oakland-police-amp-fire-retirement-system-board-of-adminis
  tration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+  – Investment & Financial Matters Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-68f92f31-c9ab-44cf-b381-a92b50e4fc2e@oakland-feed
@@ -248,5 +259,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_AUDIT_AGENDA-PA
  c-meetings/oakland-police-amp-fire-retirement-system-board-of-administrati
  on/2026/2026.10.28_audit_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+  – Audit & Operations Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

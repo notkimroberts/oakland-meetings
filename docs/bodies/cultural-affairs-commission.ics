@@ -36,6 +36,11 @@ DESCRIPTION:Join online: https://us06web.zoom.us/j/83569172424\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cultural Affairs Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0493ec12-89c3-4e59-af26-66c2872305b5@oakland-feed
@@ -57,5 +62,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cultural Affairs Commissio
  public-meetings/cultural-affairs-commission/2026/new-folder/new-folder/cul
  tural-affairs-commission_agenda-packet_11-30-26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cultural Affairs Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

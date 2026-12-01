@@ -42,6 +42,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
  -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-02ae8c81-9336-4642-827c-07437dd554a0@oakland-feed
@@ -60,6 +65,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cancellation notice":https
  ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
  s/mcpd/files/mcpd-october-19-2026-agenda-notice-of-cancellation.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
@@ -79,5 +89,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
  s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

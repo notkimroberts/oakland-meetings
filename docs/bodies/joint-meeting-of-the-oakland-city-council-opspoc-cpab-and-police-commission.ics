@@ -36,6 +36,12 @@ LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
 URL:https://oakland.legistar.com/Calendar.aspx
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CP
+ AB\, and Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1443685@oakland-feed

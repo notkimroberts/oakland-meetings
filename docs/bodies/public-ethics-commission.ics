@@ -37,8 +37,10 @@ DESCRIPTION:Documents:\n• 11-18-2026 - PEC Regular Meeting Agenda: https:
  s/2026/11-18-2026-pec-regular-meeting-agenda.pdf\n• Public Comment on It
  em 8 received 10-27-26: https://www.oaklandca.gov/files/assets/city/v/1/pu
  blic-ethics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-
- item-8.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas
- /Public-Meetings
+ item-8.pdf\n• 2026-11-18 Draft Regular Meeting Minutes: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-ethics-commission/meetings/2026/202
+ 6-11-18-draft-regular-meeting-minutes.pdf\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-18-2026 - PEC Regular M
  eeting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethi
@@ -47,7 +49,15 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public Comment on Item 8 r
  eceived 10-27-26":https://www.oaklandca.gov/files/assets/city/v/1/public-e
  thics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-item-8
  .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-11-18 Draft Regular M
+ eeting Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-eth
+ ics-commission/meetings/2026/2026-11-18-draft-regular-meeting-minutes.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Ethics Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-5bcd972a-734a-4fb6-8dad-adf8296eadd6@oakland-feed
@@ -73,5 +83,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
  ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
  s.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Ethics Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

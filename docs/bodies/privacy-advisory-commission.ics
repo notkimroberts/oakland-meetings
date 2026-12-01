@@ -52,5 +52,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
  pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
  cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -55,6 +55,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission,
  v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
  ard/2026/2027-meeting-calendar-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Planning Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3e820621-9f10-421e-adf4-5d03031420e6@oakland-feed
@@ -171,6 +176,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 PC Item 2 Attach
  6/12.2.2026-pc-item-2-attachment-g.-applicant-cup-findings-for-alcoholic-b
  everage-sales.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Planning Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-941a0416-f3a4-4594-9566-3c49859350ff@oakland-feed

@@ -44,5 +44,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="November 19th 2026 Selecti
  1/public-meetings/police-commission-selection-panel/2026/november-19th-202
  6-selection-panel-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission Selection Panel
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

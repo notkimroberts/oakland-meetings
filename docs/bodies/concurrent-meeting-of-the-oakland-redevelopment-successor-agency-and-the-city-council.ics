@@ -36,6 +36,12 @@ LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
 URL:https://oakland.legistar.com/Calendar.aspx
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1466546@oakland-feed
@@ -55,6 +61,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB
  369
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1452835@oakland-feed
@@ -79,6 +91,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E8670
  5C05
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1447149@oakland-feed
@@ -103,6 +121,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74
  DFD9
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437469@oakland-feed
@@ -127,5 +151,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2
  D2A1
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

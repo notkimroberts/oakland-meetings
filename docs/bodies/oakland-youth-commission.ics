@@ -41,6 +41,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda Packet":https://www
  .oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commiss
  ion/2026/oyc-agenda11.16.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-4aa809f7-0152-4720-b215-21c28c2bd91e@oakland-feed
@@ -64,6 +69,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
  ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
  ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-5164006f-8296-4f79-9914-a29f68b94d80@oakland-feed
@@ -87,6 +97,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
  ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
  26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-7388646a-b042-487f-b1d6-2b3acab68444@oakland-feed
@@ -110,5 +125,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.05.26 OYC Meeting Minut
  es":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
  /documents/oyc/oyc-minutes10.5.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

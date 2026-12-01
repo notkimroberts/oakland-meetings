@@ -48,6 +48,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
  ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
  ne-committee-post-skelly-descision-review.12.14.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission – Discipline Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-d6eba373-f8a6-41cb-a850-07f90d91dbeb@oakland-feed
@@ -60,6 +65,11 @@ DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
@@ -79,6 +89,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.12.26-OPC-Regular-Meeti
  1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.f
  in.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-f1ce5f94-a6c4-4776-8958-733537637251@oakland-feed
@@ -94,6 +109,11 @@ DESCRIPTION:11/4/26 Immigration Policy Ad Hoc NOTE: THE MOST CURRENT DRAFT
  etings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
@@ -111,6 +131,11 @@ DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which
  landca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-f11af0df-0236-468c-a7df-edc7185bbf32@oakland-feed
@@ -130,23 +155,39 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.22.26-OPC-Regular-Meeti
  city/v/1/police-commission/agendas/10.22.26-opc-regular-meeting-agenda-10.
  22.26-fin.docx22.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261020T180000
+DTSTART;TZID=America/Los_Angeles:20261020T173000
 DTEND;TZID=America/Los_Angeles:20261020T193000
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
-  includes agendas\, minutes\, policies\, and other documents that will be 
- used or discussed during the meeting\, can be accessed here or through the
-  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
- g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
- oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
- klandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0da3844e-0fd9-4f17-a5a1-0f05da1bf495@oakland-feed
@@ -166,6 +207,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
  v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
  df.fin.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-6273b64a-d304-4329-bed7-beb58eaddcd4@oakland-feed
@@ -178,5 +224,10 @@ DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

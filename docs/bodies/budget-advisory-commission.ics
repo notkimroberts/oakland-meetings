@@ -34,6 +34,11 @@ DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
  Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8900e416-8d33-43cd-9779-a1ab167c2e7e@oakland-feed
@@ -50,24 +55,23 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
  026/agenda/bac-2026-11-18-agenda-final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-e50a75b5-2ce6-4e36-aee6-5a1e8cf561eb@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261111T180000
-DTEND;TZID=America/Los_Angeles:20261111T210000
-SUMMARY:Budget Advisory Commission
-LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
- dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
- et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261111T200000
+SUMMARY:CANCELLED: Budget Advisory Commission
+DESCRIPTION:Cancelled. Wednesday\, November 11\, 2026 6:00 PM to 8:00 PM Re
+ gular Meeting - Cancelled\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
- ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
- ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
@@ -84,5 +88,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
  026/agenda/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

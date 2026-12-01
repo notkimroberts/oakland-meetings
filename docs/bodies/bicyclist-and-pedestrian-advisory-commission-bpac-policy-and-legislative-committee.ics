@@ -41,5 +41,11 @@ DESCRIPTION:This is an in-person meeting of the Bicyclist and Pedestrian Ad
  s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Policy and 
+ Legislative Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

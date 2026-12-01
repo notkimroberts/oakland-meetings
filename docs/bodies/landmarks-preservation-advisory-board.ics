@@ -109,6 +109,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027-Meeting-Calendar-DRAF
  T.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/lan
  dmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Landmarks Preservation Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8720f924-0900-4c43-9bd9-3f5ced144568@oakland-feed

@@ -63,5 +63,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-10-5-26-Agenda-Packet
  .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
  ic-art-advisory-committee/2026/paac-10-5-26-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Art Advisory Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

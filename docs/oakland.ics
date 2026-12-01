@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:legistar-mtg-1470320@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T103000
+DTEND;TZID=America/Los_Angeles:20261217T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
+URL:https://oakland.legistar.com/Calendar.aspx
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1469621@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261215T153000
@@ -35,6 +51,12 @@ LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
 URL:https://oakland.legistar.com/Calendar.aspx
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1468526@oakland-feed
@@ -53,6 +75,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1468526&GUID=5B5F649B-B57A-4152-AFF8-C529A9061
  B45
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1467586@oakland-feed
@@ -71,6 +98,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1467586&GUID=97D9B078-106D-43C6-8A4D-22134ABFC
  66D
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1467585@oakland-feed
@@ -89,6 +121,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1467585&GUID=A63B68F3-F7E9-49B3-8A2E-0F52AD668
  653
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1467584@oakland-feed
@@ -107,6 +144,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1467584&GUID=A336F0E2-CB86-407E-9E04-E98D35C73
  99E
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community & Economic Development Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1467583@oakland-feed
@@ -125,6 +167,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1467583&GUID=21CB26F4-79A6-4F6E-B6C5-E6EEF2B47
  822
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1467582@oakland-feed
@@ -143,6 +190,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1467582&GUID=0829024B-BF6A-4ACD-B775-802CF92E4
  6A4
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1463012@oakland-feed
@@ -161,6 +213,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8
  AE5
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1466546@oakland-feed
@@ -180,6 +237,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB
  369
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1461884@oakland-feed
@@ -192,6 +255,12 @@ LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
 URL:https://oakland.legistar.com/Calendar.aspx
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CP
+ AB\, and Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1464211@oakland-feed
@@ -231,6 +300,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460150&GUID=B3926A86-EA27-433F-8497-6A1D54B9
  114C
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1464032@oakland-feed
@@ -268,6 +342,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460149&GUID=47C3B0DF-ACBF-4A41-8594-DC7D66F8
  9E56
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460148@oakland-feed
@@ -291,6 +370,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F
  7CD1
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460147@oakland-feed
@@ -314,6 +398,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460147&GUID=85EE9EE4-DBEA-4413-8D69-C149B16D
  7EA0
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Community & Economic Development Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460146@oakland-feed
@@ -337,6 +426,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741
  FDD2
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1460145@oakland-feed
@@ -360,6 +454,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1460145&GUID=FB44F8AB-7479-4EE7-9411-30E0E17A
  74C0
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1456406@oakland-feed
@@ -383,6 +482,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1456406&GUID=C6699911-96FB-4D33-A9B2-7C5EDAFB
  37A3
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1456405@oakland-feed
@@ -407,6 +511,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1456405&GUID=16E1117A-B7DC-4995-8060-55D73A16
  8005
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Concurrent Meeting of the Oakland Redevelopment Success
+ or Agency/City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1456404@oakland-feed
@@ -430,6 +540,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1456404&GUID=2764B050-48FD-427C-A4A3-0CC88793
  A567
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1456469@oakland-feed
@@ -466,6 +581,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455307&GUID=4FDDDA82-28CD-4E8E-8A87-68D3586E
  F175
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455306@oakland-feed
@@ -489,6 +609,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455306&GUID=8325CD9C-D120-4C16-9AAB-65DC586A
  06B4
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455305@oakland-feed
@@ -512,6 +637,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A
  0768
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455304@oakland-feed
@@ -535,6 +665,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455304&GUID=B526A50B-4677-4555-9FA3-1CABBFBA
  5262
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community & Economic Development Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1455303@oakland-feed
@@ -558,6 +693,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2
  DD0F
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1456094@oakland-feed
@@ -596,6 +736,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1455302&GUID=7AB719F7-B36B-4B20-AAED-804B920E
  5EB6
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1452836@oakland-feed
@@ -619,6 +764,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1452836&GUID=078F659C-F797-4EE7-9980-9DC4958D
  644F
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1452835@oakland-feed
@@ -643,6 +793,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E8670
  5C05
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1449218@oakland-feed
@@ -666,6 +822,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1449218&GUID=B1302667-790D-4CCA-A3F4-16977C67
  7128
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1453026@oakland-feed
@@ -730,6 +891,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1449217&GUID=599F4D6E-D574-49E5-A13A-A57C6CDB
  A0E9
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1449215@oakland-feed
@@ -753,6 +919,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1449215&GUID=74628439-60C3-46F4-A79F-961F300B
  2F22
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community & Economic Development Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1449214@oakland-feed
@@ -776,6 +947,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A7
  00C5
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1449213@oakland-feed
@@ -799,6 +975,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1449213&GUID=00A33B93-5A51-486A-9A38-A2C8103A
  D2E2
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1447212@oakland-feed
@@ -822,6 +1003,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1447212&GUID=3A0AC476-D079-47AA-A301-0C90673A
  3033
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1447149@oakland-feed
@@ -846,6 +1032,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74
  DFD9
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1443504@oakland-feed
@@ -903,6 +1095,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1443502&GUID=196A477D-8009-42F8-9CBF-906FA2D9
  CF1B
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Education Partnership Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437476@oakland-feed
@@ -947,6 +1144,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437475&GUID=1C9673FF-0F99-4B4F-B174-BF5C22A6
  1AAE
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437474@oakland-feed
@@ -970,6 +1172,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD57
  05BB
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437473@oakland-feed
@@ -993,6 +1200,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437473&GUID=627150E1-C391-4ED1-9F8F-0AE54516
  CEB0
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community & Economic Development Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437472@oakland-feed
@@ -1016,6 +1228,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D
  9DFF
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437471@oakland-feed
@@ -1039,6 +1256,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437471&GUID=994BDE5A-24FC-4681-A651-41E0F2BA
  31A3
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1437470@oakland-feed
@@ -1082,6 +1304,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
  egistar.com/View.ashx?M=M&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2
  D2A1
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-eb4fd431-b9e6-4a33-b966-0e08de63061b@oakland-feed
@@ -1095,6 +1323,11 @@ DESCRIPTION:Join online: https://us06web.zoom.us/j/83569172424\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cultural Affairs Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-a45ea237-fa98-43ab-bf99-ffcae99759d6@oakland-feed
@@ -1178,6 +1411,11 @@ DESCRIPTION:People may be able to observe this meeting remotely\, however\,
  ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-aaa19f79-2b69-4fbe-8740-a8a180fc5107@oakland-feed
@@ -1201,6 +1439,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
  .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
  sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Commission on Homelessness
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-4e10bc55-ee04-402b-966d-4605a4a98c90@oakland-feed
@@ -1233,6 +1476,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission,
  v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
  ard/2026/2027-meeting-calendar-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Planning Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
@@ -1258,6 +1506,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
  ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
  ne-committee-post-skelly-descision-review.12.14.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission – Discipline Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-d6eba373-f8a6-41cb-a850-07f90d91dbeb@oakland-feed
@@ -1270,6 +1523,11 @@ DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-129d31c5-5b15-415e-83f3-c20dc75ff52b@oakland-feed
@@ -1281,6 +1539,11 @@ DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
  Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-31042907-3cc1-4bdb-a436-53a312d650c4@oakland-feed
@@ -1374,6 +1637,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Agenda-Dec-Regular-Mee
  ting-PACKET.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-eae7de00-535e-45a9-84c9-b17e56919e77@oakland-feed
@@ -1407,6 +1675,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
  da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
  commissions/documents/cioc/childrens-initiative-agenda120326.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Initiative Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3ee50c1f-70b9-48a6-934e-96982803c837@oakland-feed
@@ -1427,6 +1700,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02-26 - Regular POC Mee
  -amp-commissions/documents/poc/agendas/12-02-26-regular-poc-meeting-agenda
  -packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-00d5ba78-2f98-44d8-a6ef-e04a504ca6bd@oakland-feed
@@ -1447,6 +1726,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-2-2026-CPAB-Meeting-Age
  lic-meetings/community-policing-advisory-board/2026/12-2-2026-cpab-meeting
  -agenda-and-materials.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3e820621-9f10-421e-adf4-5d03031420e6@oakland-feed
@@ -1563,6 +1847,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 PC Item 2 Attach
  6/12.2.2026-pc-item-2-attachment-g.-applicant-cup-findings-for-alcoholic-b
  everage-sales.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Planning Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-675c0b33-87cc-49ed-9c73-142fdf3be243@oakland-feed
@@ -1600,13 +1889,18 @@ DESCRIPTION:The Mayor’s Commission on Aging will convene to review ongoin
   City departments\, and hear public comment related to issues impacting ol
  der adults in Oakland.\nDocuments:\n• 12-02 MCOA Meeting Agenda: https:/
  /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
- mcoa/mcoa_december_2_2026_agenda.pdf\nDetails: https://www.oaklandca.gov/G
- overnment/Meetings-Agendas/Public-Meetings
+ mcoa/mcoa_december_2_2026_agenda_____2.pdf\nDetails: https://www.oaklandca
+ .gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02 MCOA Meeting Agenda"
  :https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/do
- cuments/mcoa/mcoa_december_2_2026_agenda.pdf
+ cuments/mcoa/mcoa_december_2_2026_agenda_____2.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Aging
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2ecbb84b-a6f6-4b0b-8cea-7a84a79cb9b8@oakland-feed
@@ -1627,6 +1921,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  nity-action-partnership/2026/agenda-for-special-executive-committee-12.01.
  26-final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
+ ve Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0493ec12-89c3-4e59-af26-66c2872305b5@oakland-feed
@@ -1648,6 +1948,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cultural Affairs Commissio
  public-meetings/cultural-affairs-commission/2026/new-folder/new-folder/cul
  tural-affairs-commission_agenda-packet_11-30-26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cultural Affairs Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3f6db0b2-e071-4300-8cab-289dfe370f3e@oakland-feed
@@ -1779,6 +2084,11 @@ DESCRIPTION:People may be able to observe this meeting remotely\, however\,
  Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-bd87b96b-8950-4954-8bb1-0efb9239d331@oakland-feed
@@ -1800,6 +2110,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="November 19th 2026 Selecti
  1/public-meetings/police-commission-selection-panel/2026/november-19th-202
  6-selection-panel-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission Selection Panel
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-440d6dfe-a2d6-4116-adea-8de189eb95c9@oakland-feed
@@ -1856,6 +2171,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
  26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wildfire Prevention Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
@@ -1875,6 +2195,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
  26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Head Start Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8c7f4011-f86e-444a-84c1-f25e7a27db00@oakland-feed
@@ -1889,8 +2214,10 @@ DESCRIPTION:Documents:\n• 11-18-2026 - PEC Regular Meeting Agenda: https:
  s/2026/11-18-2026-pec-regular-meeting-agenda.pdf\n• Public Comment on It
  em 8 received 10-27-26: https://www.oaklandca.gov/files/assets/city/v/1/pu
  blic-ethics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-
- item-8.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas
- /Public-Meetings
+ item-8.pdf\n• 2026-11-18 Draft Regular Meeting Minutes: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-ethics-commission/meetings/2026/202
+ 6-11-18-draft-regular-meeting-minutes.pdf\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-18-2026 - PEC Regular M
  eeting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethi
@@ -1899,7 +2226,15 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public Comment on Item 8 r
  eceived 10-27-26":https://www.oaklandca.gov/files/assets/city/v/1/public-e
  thics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-item-8
  .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-11-18 Draft Regular M
+ eeting Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-eth
+ ics-commission/meetings/2026/2026-11-18-draft-regular-meeting-minutes.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Ethics Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8900e416-8d33-43cd-9779-a1ab167c2e7e@oakland-feed
@@ -1916,6 +2251,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
  026/agenda/bac-2026-11-18-agenda-final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-bc6566f6-2d86-4b25-bb39-4d4e98ef39b5@oakland-feed
@@ -2055,6 +2395,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
  tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
  ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Oakland Public Safety Planning and Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-c6049a8d-0426-41dc-b674-8f73fad5c4cc@oakland-feed
@@ -2073,6 +2418,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda Packet":https://www
  .oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commiss
  ion/2026/oyc-agenda11.16.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-55100294-99a9-4027-9c62-a64ebbf219ec@oakland-feed
@@ -2092,6 +2442,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
  -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-b76b08af-dfa8-418c-84c3-89ad9925af48@oakland-feed
@@ -2110,6 +2465,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
  y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parks and Recreation Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-beccad72-6c21-4996-96ff-6e259dbb3981@oakland-feed
@@ -2130,6 +2490,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="SPECIAL-OAKLAND-WORKFORCE-
  t-board/special-oakland-workforce-development-board-meeting-agenda-packet-
  11-13-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Oakland Workforce Development Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-062e55e8-01f5-44fd-8700-df410b4c8d44@oakland-feed
@@ -2148,6 +2513,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
  ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
  ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Housing\, Residential Rent and Relocation Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
@@ -2167,6 +2537,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.12.26-OPC-Regular-Meeti
  1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.f
  in.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-09280633-0eb3-4db0-9830-bb50d3d728d9@oakland-feed
@@ -2203,24 +2578,24 @@ DESCRIPTION:This was a special meeting of the BPAC Infrastructure Committee
  eetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastruct
+ ure Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-e50a75b5-2ce6-4e36-aee6-5a1e8cf561eb@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261111T180000
-DTEND;TZID=America/Los_Angeles:20261111T210000
-SUMMARY:Budget Advisory Commission
-LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
- dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
- et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261111T200000
+SUMMARY:CANCELLED: Budget Advisory Commission
+DESCRIPTION:Cancelled. Wednesday\, November 11\, 2026 6:00 PM to 8:00 PM Re
+ gular Meeting - Cancelled\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
- ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
- ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-bb4ba6cb-23d8-4142-a85f-5c753ad30340@oakland-feed
@@ -2241,6 +2616,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  nity-action-partnership/2026/administering-board-meeting-agenda-11.9.26-fi
  nal-revised-1.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-75647b01-2d20-40b4-bab3-7ace81f05478@oakland-feed
@@ -2278,6 +2658,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
  enda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-19df9ca3-f6cb-44b6-8bcd-99cdd7adccaa@oakland-feed
@@ -2296,6 +2681,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
  enda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed
@@ -2313,6 +2703,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
  pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
  cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-7a591864-5942-4fa1-b23a-828ee7ddde7c@oakland-feed
@@ -2346,6 +2741,11 @@ DESCRIPTION:11/4/26 Immigration Policy Ad Hoc NOTE: THE MOST CURRENT DRAFT
  etings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-d723eefd-6b57-489e-916e-58207bbfb3f0@oakland-feed
@@ -2365,6 +2765,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-04-2026 Agenda Packet":
  https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
  uments/poc/agendas/11-4-2026-poc-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-47842fc4-d243-4acc-9d50-43ab4a4b8cdf@oakland-feed
@@ -2388,6 +2794,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-4-2026-Community-Polici
  ard/2026/new-folder/new-folder/11-4-2026-community-policing-advisory-board
  -meeting-agenda-and-attachments.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1a57532e-7b93-4048-97f0-3c208f2551f2@oakland-feed
@@ -2411,6 +2822,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC November 2026 Special
  p-commissions/documents/cioc/cioc-special-meeting-agenda-packet-11042026.p
  df
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Initiative Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1c901c95-e1a7-4056-aa3c-d6fa026654ef@oakland-feed
@@ -2487,6 +2903,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027-Meeting-Calendar-DRAF
  T.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/lan
  dmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Landmarks Preservation Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-103c0615-bf6f-428d-9d21-fe1a6e755e2f@oakland-feed
@@ -2531,6 +2952,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
  ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
  ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
@@ -2548,6 +2974,11 @@ DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which
  landca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-b7a7e358-8168-45ac-aef3-409e15396ef5@oakland-feed
@@ -2600,6 +3031,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Final-FY-25-26-Annual-Repo
  rt":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
  /documents/coh/final-fy-25-26-annual-report-attachment-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Commission on Homelessness
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-5bcd972a-734a-4fb6-8dad-adf8296eadd6@oakland-feed
@@ -2625,6 +3061,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
  ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
  s.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Ethics Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2efce907-f34b-4a47-87ef-496169964cfb@oakland-feed
@@ -2676,6 +3117,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_SPECIAL-BOARD_A
  /1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-admi
  nistration/2026/2026.10.28_special-board_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-a6ea4045-ddaa-4253-8fbc-923dede15925@oakland-feed
@@ -2699,6 +3145,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_INVESTMENT_AGEN
  public-meetings/oakland-police-amp-fire-retirement-system-board-of-adminis
  tration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+  – Investment & Financial Matters Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-68f92f31-c9ab-44cf-b381-a92b50e4fc2e@oakland-feed
@@ -2722,6 +3174,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_AUDIT_AGENDA-PA
  c-meetings/oakland-police-amp-fire-retirement-system-board-of-administrati
  on/2026/2026.10.28_audit_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
+  – Audit & Operations Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-b34703f3-3d1e-4c31-ade5-2c8a6431305b@oakland-feed
@@ -2739,6 +3197,12 @@ DESCRIPTION:This is an in-person meeting of the Bicyclist and Pedestrian Ad
  s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Policy and 
+ Legislative Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-622d3365-c912-480f-b43f-9963e5c62304@oakland-feed
@@ -2778,52 +3242,95 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.22.26-OPC-Regular-Meeti
  city/v/1/police-commission/agendas/10.22.26-opc-regular-meeting-agenda-10.
  22.26-fin.docx22.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-af09a49e-59a4-4919-8b8f-c12a6ce3c672@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261022T173000
-DTEND;TZID=America/Los_Angeles:20261022T183000
-SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
- ommittee
-LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
- ip/2026/agenda-for-executive-committee-10.22.26-final.pdf\nDetails: https:
- //www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261022T180000
+DTEND;TZID=America/Los_Angeles:20261022T210000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
+ kland\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
+ versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
+ /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
+ -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
+ //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
+ afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
+ budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
+ AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
+ akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
+ tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
+ https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-for-executive-committee-10.22.26-final
- .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
+ Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
+ -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
+ c-safety-planning-and-oversight-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
+ 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
+ land-public-safety-planning-and-oversight-commission/2026-attachments/octo
+ ber-2026/opd-budget-update-19-oct-26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
+ sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
+ -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-10f31d79-e4c0-4b5c-8c19-362361a6ffa9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261022T160000
-DTEND;TZID=America/Los_Angeles:20261022T180000
+DTSTART;TZID=America/Los_Angeles:20261022T180000
+DTEND;TZID=America/Los_Angeles:20261022T210000
 SUMMARY:Children's Initiative Oversight Commission
-LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
- lic participation. The public may observe the meeting in-person or via Zoo
- m. For details on public comment\, see below. Please click the link below 
- to join the meeting.\nDocuments:\n• CIOC October 2026 Agenda: https://ww
- w.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cio
- c/cioc-oct-2026-agenda-updated_1.pdf\n• CIOC October 2026 Meeting Minute
- s: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/
- documents/cioc/cioc-meeting-minutes-102226-ex.pdf\nJoin online: https://us
- 06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Government
- /Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
+ kland\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
+ versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
+ /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
+ -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
+ //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
+ afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
+ budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
+ AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
+ akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
+ tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
+ https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Agenda":
- https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
- uments/cioc/cioc-oct-2026-agenda-updated_1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Meeting 
- Minutes":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
- sions/documents/cioc/cioc-meeting-minutes-102226-ex.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
+ Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
+ -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
+ c-safety-planning-and-oversight-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
+ 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
+ land-public-safety-planning-and-oversight-commission/2026-attachments/octo
+ ber-2026/opd-budget-update-19-oct-26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
+ sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
+ -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Initiative Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-12b8b04a-1110-4e5e-b438-213c24932970@oakland-feed
@@ -2875,19 +3382,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261020T180000
+DTSTART;TZID=America/Los_Angeles:20261020T173000
 DTEND;TZID=America/Los_Angeles:20261020T193000
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
-  includes agendas\, minutes\, policies\, and other documents that will be 
- used or discussed during the meeting\, can be accessed here or through the
-  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
- g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
- oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
- klandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3008c4a9-4850-41b7-aabf-146f1fa5f831@oakland-feed
@@ -2925,6 +3443,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
  blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
  -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Public Safety Planning and Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-5164006f-8296-4f79-9914-a29f68b94d80@oakland-feed
@@ -2948,6 +3471,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
  ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
  26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-02ae8c81-9336-4642-827c-07437dd554a0@oakland-feed
@@ -2966,6 +3494,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cancellation notice":https
  ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
  s/mcpd/files/mcpd-october-19-2026-agenda-notice-of-cancellation.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-39cc577a-3d19-4ccb-8c65-eaebbfb6a07b@oakland-feed
@@ -3004,6 +3537,11 @@ DESCRIPTION:People may be able to observe this meeting remotely\, however\,
  Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-e5671583-9ecc-44c2-b102-a54437e4424a@oakland-feed
@@ -3040,6 +3578,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="October-15-2026-CSB-Agenda
  .pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
  ns/documents/csb/csb-agendas/october-15-2026-csb-agenda.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Civil Service Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-b1d4901a-c23a-4721-b872-f6d9934ac883@oakland-feed
@@ -3060,6 +3603,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  26/updated-final-head-start-advisory-board-meeting-agenda-packet-october-1
  5-2026-2.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Head Start Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
@@ -3076,6 +3624,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
  026/agenda/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Budget Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-917354d1-615b-449a-bda6-bd2bb5ee6f9b@oakland-feed
@@ -3096,6 +3649,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  y-commission/2026/prac-packet-oct.-2026-final-special-meeting-revised-agen
  da-10.9.2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parks and Recreation Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1e275e78-2792-4bc1-8fdd-2a7cd60d0c3a@oakland-feed
@@ -3143,6 +3701,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
  nity-action-partnership/2026/administering-board-agenda-10.12.26-final.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
@@ -3162,6 +3725,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
  s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-ddba0076-a65b-40b4-b266-1fc1817d7595@oakland-feed
@@ -3195,6 +3763,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
  v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
  df.fin.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-54b0e451-63e4-4b72-9a51-d3c5f16543ca@oakland-feed
@@ -3236,6 +3809,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-7-2026-Community-Polici
  /new-folder/10-7-2026-community-policing-advisory-board-agenda-materials-f
  inal.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1e12a4ea-b42e-4813-b62d-0017c1ce9c1f@oakland-feed
@@ -3260,6 +3838,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft Minutes":https://www
  .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/poc/
  minutes/10-07-2026-ofcy-poc-meeting-minutes-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-13496c36-6c17-4f31-93b9-57a72dcbba4d@oakland-feed
@@ -3309,6 +3893,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="MCOA Meeting Agenda":https
  ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
  s/mcoa/mcoa-october-7-2026-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Aging
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-6273b64a-d304-4329-bed7-beb58eaddcd4@oakland-feed
@@ -3321,6 +3910,11 @@ DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
  tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8720f924-0900-4c43-9bd9-3f5ced144568@oakland-feed
@@ -3373,6 +3967,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.05.26 OYC Meeting Minut
  es":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
  /documents/oyc/oyc-minutes10.5.26[posting].pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-c0ef2ce7-a94b-49b0-b876-3a186af89f4f@oakland-feed
@@ -3392,5 +3991,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-10-5-26-Agenda-Packet
  .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
  ic-art-advisory-committee/2026/paac-10-5-26-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Art Advisory Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

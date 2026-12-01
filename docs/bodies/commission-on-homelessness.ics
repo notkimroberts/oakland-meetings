@@ -46,6 +46,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-10.28
  .26.pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commis
  sions/documents/coh/draft-of-coh-minutes-10.28.26.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Commission on Homelessness
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2537b01a-d780-43fa-9159-51dd4490bede@oakland-feed
@@ -152,5 +157,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Final-FY-25-26-Annual-Repo
  rt":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
  /documents/coh/final-fy-25-26-annual-report-attachment-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Commission on Homelessness
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

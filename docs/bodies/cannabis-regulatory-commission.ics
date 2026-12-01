@@ -42,6 +42,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Agenda-Dec-Regular-Mee
  ting-PACKET.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1739a185-862f-4350-8052-14e7a6f18c38@oakland-feed
@@ -60,6 +65,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
  enda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-19df9ca3-f6cb-44b6-8bcd-99cdd7adccaa@oakland-feed
@@ -78,5 +88,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
  enda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
  p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

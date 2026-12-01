@@ -41,6 +41,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
  ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
  ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Housing\, Residential Rent and Relocation Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-622d3365-c912-480f-b43f-9963e5c62304@oakland-feed

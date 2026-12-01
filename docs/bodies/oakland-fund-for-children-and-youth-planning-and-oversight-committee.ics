@@ -44,6 +44,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02-26 - Regular POC Mee
  -amp-commissions/documents/poc/agendas/12-02-26-regular-poc-meeting-agenda
  -packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-d723eefd-6b57-489e-916e-58207bbfb3f0@oakland-feed
@@ -63,6 +69,12 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-04-2026 Agenda Packet":
  https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
  uments/poc/agendas/11-4-2026-poc-agenda-packet.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1e12a4ea-b42e-4813-b62d-0017c1ce9c1f@oakland-feed
@@ -87,5 +99,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft Minutes":https://www
  .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/poc/
  minutes/10-07-2026-ofcy-poc-meeting-minutes-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
+ ittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

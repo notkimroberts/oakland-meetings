@@ -41,6 +41,12 @@ DESCRIPTION:This was a special meeting of the BPAC Infrastructure Committee
  eetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastruct
+ ure Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-7a591864-5942-4fa1-b23a-828ee7ddde7c@oakland-feed

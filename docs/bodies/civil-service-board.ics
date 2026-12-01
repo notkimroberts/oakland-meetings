@@ -57,5 +57,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="October-15-2026-CSB-Agenda
  .pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
  ns/documents/csb/csb-agendas/october-15-2026-csb-agenda.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Civil Service Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

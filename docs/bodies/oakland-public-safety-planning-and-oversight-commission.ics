@@ -53,6 +53,11 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
  tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
  ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Oakland Public Safety Planning and Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3008c4a9-4850-41b7-aabf-146f1fa5f831@oakland-feed
@@ -90,5 +95,10 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
  blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
  -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Public Safety Planning and Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
