@@ -1,0 +1,543 @@
+{
+  "id" : "ynuh-geyh",
+  "name" : "Council District",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1633022119,
+  "description" : "Oakland City Council Districts updated in Dec 2013 pursuant to the redistricting process. City limits as defined by LAFCO.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 279,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37744729,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1633022122,
+  "publicationGroup" : 18467659,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1722024974,
+  "tableId" : 18467659,
+  "totalTimesRated" : 0,
+  "viewCount" : 518,
+  "viewLastModified" : 1633022122,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1633022122,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4065675,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1633022122,
+    "targetAudience" : "public",
+    "workflowId" : 1504,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1633022122,
+      "failureCount" : 0,
+      "startedAt" : 1633022122,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "7485-rkjr",
+      "displayName" : "City of Oakland Parking and Mobility"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 549147156,
+    "name" : "the_geom",
+    "dataTypeName" : "multipolygon",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 139659701,
+    "format" : { }
+  }, {
+    "id" : 549147158,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139659703,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "7",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      }, {
+        "item" : "1",
+        "count" : "1"
+      }, {
+        "item" : "2",
+        "count" : "1"
+      }, {
+        "item" : "4",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147160,
+    "name" : "ID",
+    "dataTypeName" : "number",
+    "fieldName" : "id",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139659705,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "31",
+      "null" : "0",
+      "top" : [ {
+        "item" : "31",
+        "count" : "1"
+      }, {
+        "item" : "22",
+        "count" : "1"
+      }, {
+        "item" : "9",
+        "count" : "1"
+      }, {
+        "item" : "13",
+        "count" : "1"
+      }, {
+        "item" : "15",
+        "count" : "1"
+      }, {
+        "item" : "11",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      } ],
+      "smallest" : "3",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147163,
+    "name" : "NAME",
+    "dataTypeName" : "text",
+    "fieldName" : "name",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659708,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "CCD7",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CCD4",
+        "count" : "1"
+      }, {
+        "item" : "CCD3",
+        "count" : "1"
+      }, {
+        "item" : "CCD5",
+        "count" : "1"
+      }, {
+        "item" : "CCD7",
+        "count" : "1"
+      }, {
+        "item" : "CCD1",
+        "count" : "1"
+      }, {
+        "item" : "CCD2",
+        "count" : "1"
+      }, {
+        "item" : "CCD6",
+        "count" : "1"
+      } ],
+      "smallest" : "CCD1",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147165,
+    "name" : "FULLNAME",
+    "dataTypeName" : "text",
+    "fieldName" : "fullname",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659710,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "COUNCIL DISTRICT 7",
+      "null" : "0",
+      "top" : [ {
+        "item" : "COUNCIL DISTRICT 5",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 4",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 2",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 3",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 1",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 6",
+        "count" : "1"
+      }, {
+        "item" : "COUNCIL DISTRICT 7",
+        "count" : "1"
+      } ],
+      "smallest" : "COUNCIL DISTRICT 1",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147167,
+    "name" : "ACTIONID",
+    "dataTypeName" : "text",
+    "fieldName" : "actionid",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659712,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "7",
+      "count" : "7",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147170,
+    "name" : "AGENCY",
+    "dataTypeName" : "text",
+    "fieldName" : "agency",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659715,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "7",
+      "count" : "7",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147171,
+    "name" : "RESPONSE",
+    "dataTypeName" : "text",
+    "fieldName" : "response",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659716,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "7",
+      "count" : "7",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147172,
+    "name" : "MESSAGE",
+    "dataTypeName" : "number",
+    "fieldName" : "message",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139659717,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "7",
+      "count" : "7",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147173,
+    "name" : "COUNCILMEMBER",
+    "dataTypeName" : "text",
+    "fieldName" : "councilmember",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659718,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "Sheng Thao",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sheng Thao",
+        "count" : "1"
+      }, {
+        "item" : "Noel Gallo",
+        "count" : "1"
+      }, {
+        "item" : "Dan Kalb",
+        "count" : "1"
+      }, {
+        "item" : "Loren Taylor",
+        "count" : "1"
+      }, {
+        "item" : "Nikki Fortunato Bas",
+        "count" : "1"
+      }, {
+        "item" : "Larry Reid",
+        "count" : "1"
+      }, {
+        "item" : "Lynette Gibson McElhaney",
+        "count" : "1"
+      } ],
+      "smallest" : "Dan Kalb",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147174,
+    "name" : "EMAIL",
+    "dataTypeName" : "text",
+    "fieldName" : "email",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659719,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "SThao@Oaklandca.gov",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ngallo@oaklandnet.com",
+        "count" : "1"
+      }, {
+        "item" : "lreid@oaklandnet.com",
+        "count" : "1"
+      }, {
+        "item" : "dkalb@oaklandnet.com",
+        "count" : "1"
+      }, {
+        "item" : "LTaylor@oaklandca.gov",
+        "count" : "1"
+      }, {
+        "item" : "SThao@Oaklandca.gov",
+        "count" : "1"
+      }, {
+        "item" : "lmcelhaney@oaklandnet.com",
+        "count" : "1"
+      }, {
+        "item" : "NFortunatoBas@oaklandca.gov",
+        "count" : "1"
+      } ],
+      "smallest" : "dkalb@oaklandnet.com",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147175,
+    "name" : "LINK",
+    "dataTypeName" : "text",
+    "fieldName" : "link",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659720,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "http://www2.oaklandnet.com/government/o/CityCouncil/o/District1/index.htm",
+      "null" : "0",
+      "top" : [ {
+        "item" : "https://www.oaklandca.gov/officials/loren-taylor",
+        "count" : "1"
+      }, {
+        "item" : "https://www.oaklandca.gov/officials/lynette-gibson-mcelhaney",
+        "count" : "1"
+      }, {
+        "item" : "https://www.oaklandca.gov/officials/sheng-thao",
+        "count" : "1"
+      }, {
+        "item" : "https://www.oaklandca.gov/officials/noel-gallo",
+        "count" : "1"
+      }, {
+        "item" : "https://www.oaklandca.gov/officials/nikki-fortunato-bas",
+        "count" : "1"
+      }, {
+        "item" : "http://www2.oaklandnet.com/government/o/CityCouncil/o/District1/index.htm",
+        "count" : "1"
+      }, {
+        "item" : "https://www.oaklandca.gov/officials/larry-reid",
+        "count" : "1"
+      } ],
+      "smallest" : "https://www.oaklandca.gov/officials/larry-reid",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147176,
+    "name" : "GLOBALID",
+    "dataTypeName" : "text",
+    "fieldName" : "globalid",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139659721,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "ead777a3-0611-46c6-8e66-4c41a13fe387",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3eb30767-dd2b-4738-a88d-2f03bca540a9",
+        "count" : "1"
+      }, {
+        "item" : "4e09bb08-0548-471b-bc0e-fe3edf524488",
+        "count" : "1"
+      }, {
+        "item" : "637a5256-93fa-4ad0-8852-dc10516cb68e",
+        "count" : "1"
+      }, {
+        "item" : "ead777a3-0611-46c6-8e66-4c41a13fe387",
+        "count" : "1"
+      }, {
+        "item" : "1e7f055b-0d6c-4eaa-b8ac-7dfd0400a139",
+        "count" : "1"
+      }, {
+        "item" : "2038bcb4-9f97-42a0-b467-c17327826d61",
+        "count" : "1"
+      }, {
+        "item" : "9ce6fe28-8ccf-4906-aca8-a0bd1b7cc534",
+        "count" : "1"
+      } ],
+      "smallest" : "1e7f055b-0d6c-4eaa-b8ac-7dfd0400a139",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147177,
+    "name" : "Shape__Area",
+    "dataTypeName" : "number",
+    "fieldName" : "shape_area",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139659722,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "882389503.76269531",
+      "null" : "0",
+      "top" : [ {
+        "item" : "214799390.71972656",
+        "count" : "1"
+      }, {
+        "item" : "237467733.93652344",
+        "count" : "1"
+      }, {
+        "item" : "110313471.35742188",
+        "count" : "1"
+      }, {
+        "item" : "367336433.23144531",
+        "count" : "1"
+      }, {
+        "item" : "882389503.76269531",
+        "count" : "1"
+      }, {
+        "item" : "116850978.62011719",
+        "count" : "1"
+      }, {
+        "item" : "244895345.82617188",
+        "count" : "1"
+      } ],
+      "smallest" : "110313471.35742188",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 549147178,
+    "name" : "Shape__Length",
+    "dataTypeName" : "number",
+    "fieldName" : "shape_length",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139659723,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "214965.99925158167",
+      "null" : "0",
+      "top" : [ {
+        "item" : "109742.88113470752",
+        "count" : "1"
+      }, {
+        "item" : "95531.5429671711",
+        "count" : "1"
+      }, {
+        "item" : "77753.865010260211",
+        "count" : "1"
+      }, {
+        "item" : "214965.99925158167",
+        "count" : "1"
+      }, {
+        "item" : "119162.8861170678",
+        "count" : "1"
+      }, {
+        "item" : "103471.87999276555",
+        "count" : "1"
+      }, {
+        "item" : "71339.408607853722",
+        "count" : "1"
+      } ],
+      "smallest" : "71339.408607853722",
+      "count" : "7",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "arcgis_connection" : {
+      "url" : "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/OaklandCouncilDistrict/FeatureServer/0"
+    }
+  },
+  "owner" : {
+    "id" : "7485-rkjr",
+    "displayName" : "City of Oakland Parking and Mobility",
+    "screenName" : "City of Oakland Parking and Mobility",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "7485-rkjr",
+    "displayName" : "City of Oakland Parking and Mobility",
+    "screenName" : "City of Oakland Parking and Mobility",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

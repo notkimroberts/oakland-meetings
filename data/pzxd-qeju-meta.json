@@ -1,0 +1,233 @@
+{
+  "id" : "pzxd-qeju",
+  "name" : "Council District",
+  "assetType" : "map",
+  "averageRating" : 0,
+  "createdAt" : 1633022124,
+  "description" : "Oakland City Council Districts updated in Dec 2013 pursuant to the redistricting process. City limits as defined by LAFCO.",
+  "diciBackend" : false,
+  "displayType" : "visualization_canvas_map",
+  "downloadCount" : 7,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "modifyingViewUid" : "ynuh-geyh",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37744731,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1633022125,
+  "publicationGroup" : 18467659,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1722024974,
+  "tableId" : 18467659,
+  "totalTimesRated" : 0,
+  "viewCount" : 359,
+  "viewLastModified" : 1786003097,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1633022125,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4065677,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1633022125,
+    "targetAudience" : "public",
+    "workflowId" : 1504,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1633022125,
+      "failureCount" : 0,
+      "startedAt" : 1633022125,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "7485-rkjr",
+      "displayName" : "City of Oakland Parking and Mobility"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "displayFormat" : {
+    "visualizationCanvasMetadata" : {
+      "vifs" : [ {
+        "configuration" : {
+          "viewSourceDataLink" : true,
+          "mapCenterAndZoom" : {
+            "center" : {
+              "lng" : -122.2353080003185,
+              "lat" : 37.758717499806
+            },
+            "zoom" : 9
+          },
+          "basemapOptions" : {
+            "maxClusteringZoomLevel" : 9,
+            "searchBoundaryLowerRightLongitude" : -122.114787999989,
+            "searchBoundaryUpperLeftLongitude" : -122.355828000648,
+            "searchBoundaryUpperLeftLatitude" : 37.885367999863,
+            "navigationControl" : true,
+            "basemapStyle" : "mapbox://styles/mapbox/basic-v9",
+            "geoCoderControl" : false,
+            "geoLocateControl" : true,
+            "searchBoundaryLowerRightLatitude" : 37.632066999749
+          },
+          "mapPitchAndBearing" : {
+            "bearing" : 0,
+            "pitch" : 0
+          },
+          "datasetMetadata" : false,
+          "panAndZoom" : true,
+          "locateUser" : false
+        },
+        "series" : [ {
+          "visible" : true,
+          "color" : {
+            "palette" : "custom",
+            "customPalette" : {
+              "fullname" : {
+                "COUNCIL DISTRICT 6" : {
+                  "dashed" : false,
+                  "color" : "#e8beff",
+                  "charmName" : "",
+                  "index" : 5,
+                  "id" : "COUNCIL DISTRICT 6",
+                  "label" : "COUNCIL DISTRICT 6"
+                },
+                "COUNCIL DISTRICT 5" : {
+                  "dashed" : false,
+                  "color" : "#b09837",
+                  "charmName" : "",
+                  "index" : 4,
+                  "id" : "COUNCIL DISTRICT 5",
+                  "label" : "COUNCIL DISTRICT 5"
+                },
+                "COUNCIL DISTRICT 4" : {
+                  "dashed" : false,
+                  "color" : "#3a72ab",
+                  "charmName" : "",
+                  "index" : 3,
+                  "id" : "COUNCIL DISTRICT 4",
+                  "label" : "COUNCIL DISTRICT 4"
+                },
+                "COUNCIL DISTRICT 3" : {
+                  "dashed" : false,
+                  "color" : "#a63124",
+                  "charmName" : "",
+                  "index" : 2,
+                  "id" : "COUNCIL DISTRICT 3",
+                  "label" : "COUNCIL DISTRICT 3"
+                },
+                "COUNCIL DISTRICT 7" : {
+                  "dashed" : false,
+                  "color" : "#3bad2a",
+                  "charmName" : "",
+                  "index" : 6,
+                  "id" : "COUNCIL DISTRICT 7",
+                  "label" : "COUNCIL DISTRICT 7"
+                },
+                "COUNCIL DISTRICT 2" : {
+                  "dashed" : false,
+                  "color" : "#2e22a1",
+                  "charmName" : "",
+                  "index" : 1,
+                  "id" : "COUNCIL DISTRICT 2",
+                  "label" : "COUNCIL DISTRICT 2"
+                },
+                "COUNCIL DISTRICT 1" : {
+                  "dashed" : false,
+                  "color" : "#2f915e",
+                  "charmName" : "",
+                  "index" : 0,
+                  "id" : "COUNCIL DISTRICT 1",
+                  "label" : "COUNCIL DISTRICT 1"
+                },
+                "Other" : {
+                  "dashed" : false,
+                  "color" : "transparent",
+                  "charmName" : "",
+                  "index" : 7,
+                  "id" : "__$$other$$__",
+                  "label" : "Other"
+                }
+              }
+            },
+            "primary" : "#eb6900"
+          },
+          "mapOptions" : {
+            "shapeOutlineColor" : "#6e6e6e",
+            "simplificationLevel" : "1",
+            "colorByQuantificationMethod" : "category",
+            "mapFlyoutTitleColumnName" : "name",
+            "shapeFillOpacity" : 100,
+            "colorBoundariesBy" : "fullname",
+            "mapType" : "boundaryMap",
+            "shapeOutlineWidth" : 0.4,
+            "additionalFlyoutColumns" : [ "id", "name", "fullname", "actionid", "agency", "response", "message", "councilmember", "email", "link", "globalid" ]
+          },
+          "showLegend" : true,
+          "type" : "map",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "count"
+            },
+            "domain" : "data.oaklandca.gov",
+            "name" : "Council District",
+            "source" : "Council District",
+            "type" : "socrata.soql",
+            "datasetUid" : "ynuh-geyh",
+            "dimension" : {
+              "columnName" : "the_geom"
+            }
+          },
+          "primary" : true
+        } ],
+        "origin" : {
+          "type" : "visualization_canvas",
+          "url" : "https://data.oaklandca.gov/d/ynuh-geyh"
+        },
+        "format" : {
+          "type" : "visualization_interchange_format",
+          "version" : 3
+        },
+        "description" : "",
+        "id" : "d0cc60c3-c254-46db-ba57-64f8d31cb3ac",
+        "title" : ""
+      } ]
+    }
+  },
+  "grants" : [ {
+    "inherited" : true,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "arcgis_connection" : {
+      "url" : "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/OaklandCouncilDistrict/FeatureServer/0"
+    },
+    "availableDisplayTypes" : [ "visualization" ]
+  },
+  "owner" : {
+    "id" : "7485-rkjr",
+    "displayName" : "City of Oakland Parking and Mobility",
+    "screenName" : "City of Oakland Parking and Mobility",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "7485-rkjr",
+    "displayName" : "City of Oakland Parking and Mobility",
+    "screenName" : "City of Oakland Parking and Mobility",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
