@@ -8,12 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          mkdir -p data
-          for q in "oakland council districts 2022" "oakland city council districts 2021 redistricting" "oakland council district F5"; do
-            curl -s "https://hub.arcgis.com/api/v3/search?q=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$q")&page%5Bsize%5D=12" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(x['id'],'|',x['attributes'].get('name'),'|',x['attributes'].get('url'),'|',x['attributes'].get('source'),'|',x['attributes'].get('modified')) for x in d.get('data',[])]" || true
-            echo ----
-          done
-          curl -sL "https://services3.arcgis.com/1zwfeKyNt5HjZMFx/arcgis/rest/services/Oakland_City_Council_Districts/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson" -o data/ebaldc.geojson
-          python3 -c "import json;d=json.load(open('data/ebaldc.geojson'));print(len(d['features']));print(d['features'][0]['properties'])" || true
+          curl -sL "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Council_Districts_2022/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson" -o data/cd2022.geojson
+          curl -sL "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Council_Districts_2022/FeatureServer/0?f=json" -o data/cd2022-meta.json
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -m "district data 3" && git push
+          git add data && git commit -m "district data 4" && git push
