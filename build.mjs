@@ -413,6 +413,9 @@ function buildICS(events, calName = "Oakland City Meetings") {
       lines.push(`ATTACH${fmt};X-APPLE-FILENAME="${d.title.replace(/["\\\r\n]/g, "")}":${d.url}`);
     }
     lines.push(`STATUS:${cancelled ? "CANCELLED" : "CONFIRMED"}`);
+    if (!cancelled) {
+      lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(cleanName(e.EventBodyName))}`, "TRIGGER:-PT10M", "END:VALARM");
+    }
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
