@@ -73,17 +73,4 @@ DESCRIPTION:People may be able to observe this meeting remotely\, however\,
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 END:VEVENT
-BEGIN:VEVENT
-UID:web-42160908-2830-4816-b6b0-e379a63887d0@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261001T180000
-DTEND;TZID=America/Los_Angeles:20261001T200000
-SUMMARY:Special Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Join online: https://us06web.zoom.us/j/86463050838\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-END:VEVENT
 END:VCALENDAR

@@ -42,26 +42,32 @@ DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:Special Budget Advisory Commission
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/budget-advisory-commission/2026/bac-2026-11-18-ag
- enda-final.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Age
- ndas/Public-Meetings
+ city/v/1/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
+ 1-18-agenda-final.pdf\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
- 026/bac-2026-11-18-agenda-final.pdf
+ 026/agenda/bac-2026-11-18-agenda-final.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-e50a75b5-2ce6-4e36-aee6-5a1e8cf561eb@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261111T180000
-DTEND;TZID=America/Los_Angeles:20261111T200000
-SUMMARY:CANCELLED: Budget Advisory Commission
-DESCRIPTION:Cancelled. Wednesday\, November 11\, 2026 6:00 PM to 8:00 PM Re
- gular Meeting - Cancelled\nDetails: https://www.oaklandca.gov/Government/M
- eetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261111T210000
+SUMMARY:Budget Advisory Commission
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
+ dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
+ et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
+ aklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
+ ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
+ ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
@@ -70,13 +76,13 @@ DTSTART;TZID=America/Los_Angeles:20261014T180000
 DTEND;TZID=America/Los_Angeles:20261014T200000
 SUMMARY:Budget Advisory Commission
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/2/public-meetings/budget-advisory-commission/2026/bac-2026-10-14-ag
- enda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Ag
- endas/Public-Meetings
+ city/v/2/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
+ 0-14-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meet
+ ings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
- 026/bac-2026-10-14-agenda-packet.pdf
+ 026/agenda/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

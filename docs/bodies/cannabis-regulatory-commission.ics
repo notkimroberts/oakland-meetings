@@ -79,17 +79,4 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
  p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
 END:VEVENT
-BEGIN:VEVENT
-UID:web-f96531c5-b0cd-402a-8050-fa86552e9dfd@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261001T183000
-DTEND;TZID=America/Los_Angeles:20261001T203000
-SUMMARY:CANCELLED: Cannabis Regulatory Commission
-DESCRIPTION:Cancelled. The Cannabis Regulatory Commission Meeting for Thurs
- day\, October 1\, 2026 is canceled due a scheduling conflict. Next meeting
-  Thursday\, November 5\, 2026.\nDetails: https://www.oaklandca.gov/Governm
- ent/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR
