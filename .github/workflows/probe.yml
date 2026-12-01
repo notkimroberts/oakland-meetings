@@ -9,8 +9,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           mkdir -p data
-          curl -sL "https://data.oaklandca.gov/api/geospatial/g7vb-tiyh?method=export&format=GeoJSON" -o data/districts.geojson
-          curl -sL "https://data.oaklandca.gov/api/views/g7vb-tiyh.json" -o data/districts-meta.json
-          ls -la data; head -c 600 data/districts.geojson
+          for id in pzxd-qeju ynuh-geyh we3s-95vi; do
+            curl -sL "https://data.oaklandca.gov/resource/$id.geojson?\$limit=50" -o data/$id.geojson
+            curl -sL "https://data.oaklandca.gov/api/views/$id.json" -o data/$id-meta.json
+          done
+          curl -sL "https://data.oaklandca.gov/api/views/g7vb-tiyh.json?method=getDefaultView" -o data/g7-default.json || true
+          ls -la data
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -m "district data" && git push
+          git add data && git commit -m "district data 2" && git push
