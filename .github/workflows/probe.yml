@@ -1,0 +1,10 @@
+name: probe
+on: push
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s "https://api.us.socrata.com/api/catalog/v1?domains=data.oaklandca.gov&q=council%20district&limit=10" | python3 -c "import json,sys;[print(r['resource']['id'],'|',r['resource']['name'],'|',r['resource']['updatedAt']) for r in json.load(sys.stdin)['results']]"
+          echo ---- hub
+          curl -s "https://hub.arcgis.com/api/v3/search?q=oakland%20city%20council%20districts&page%5Bsize%5D=10" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(x['id'],'|',x['attributes'].get('name'),'|',x['attributes'].get('url'),'|',x['attributes'].get('source')) for x in d.get('data',[])]" || true
