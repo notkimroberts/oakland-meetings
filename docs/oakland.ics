@@ -228,14 +228,19 @@ SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
  d the City Council
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369\nDetails: https:/
- /oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3E-E1A0-45E
- 6-AF77-6123DD1EB369&Options=info|&Search=
+ M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1466546&GUID=A9967A3E-E1A0-45E6
+ -AF77-6123DD1EB369\nDetails: https://oakland.legistar.com/MeetingDetail.as
+ px?ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&Options=info|&Sear
+ ch=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3
  E-E1A0-45E6-AF77-6123DD1EB369&Options=info|&Search=
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB
  369
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1E
+ B369
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1931,22 +1936,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-0493ec12-89c3-4e59-af26-66c2872305b5@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261130T173000
-DTEND;TZID=America/Los_Angeles:20261130T203000
+DTSTART;TZID=America/Los_Angeles:20261130T180000
+DTEND;TZID=America/Los_Angeles:20261130T200000
 SUMMARY:Cultural Affairs Commission
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Alam
- eda\, CA\, 94612
-DESCRIPTION:Documents:\n• Cultural Affairs Commission Agenda Packet 11-30
- -26: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/cultu
- ral-affairs-commission/2026/new-folder/new-folder/cultural-affairs-commiss
- ion_agenda-packet_11-30-26.pdf\nJoin online: https://us06web.zoom.us/j/839
- 25702928\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/P
- ublic-Meetings
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
+ 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cultural Affairs Commissio
- n Agenda Packet 11-30-26":https://www.oaklandca.gov/files/assets/city/v/1/
- public-meetings/cultural-affairs-commission/2026/new-folder/new-folder/cul
- tural-affairs-commission_agenda-packet_11-30-26.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2156,20 +2156,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T153000
-DTEND;TZID=America/Los_Angeles:20261119T164500
+DTSTART;TZID=America/Los_Angeles:20261119T170000
+DTEND;TZID=America/Los_Angeles:20261119T190000
 SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall - Council Chambers - 3rd Floor\, 1 Frank H. Ogaw
- a Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/head-start-advisory-board/2026/head-start-advisor
- y-board-meeting-agenda-packet-11.19.26.pdf\nJoin online: https://us02web.z
- oom.us/j/82547093209\nDetails: https://www.oaklandca.gov/Government/Meetin
- gs-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
+ ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
+ ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
+ ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
- 26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
+ sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
+ v_2026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2859,49 +2859,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-ee1a3f59-4bec-437b-98aa-7ce4c9be79d7@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261102T180000
-DTEND;TZID=America/Los_Angeles:20261102T200000
+DTSTART;TZID=America/Los_Angeles:20261102T170000
+DTEND;TZID=America/Los_Angeles:20261102T190000
 SUMMARY:Landmarks Preservation Advisory Board
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/landmarks-preservation-advisory-board/2026/agenda
- -for-november-2-2026-lpab-meeting.pdf\n• 2026 Planning Commission\, Comm
- ittees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/f
- iles/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-com
- mission-committee-landmarks-board-meeting-calendar.pdf\n• 11.2.2026_LPAB
- _Info_Item_Presentation_Facilities-Division-Overview-10-27-2026_rb.pdf: ht
- tps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/landmarks-pr
- eservation-advisory-board/2026/11.2.2026_lpab_info_item_presentation_facil
- ities-division-overview-10-27-2026_rb.pdf\n• 9.14.2026_Landmarks-Preserv
- ation-Advisory-Board-Meeting-Minutes_DRAFT.pdf: https://www.oaklandca.gov/
- files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boar
- d/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dra
- ft.pdf\n• 2027-Meeting-Calendar-DRAFT.pdf: https://www.oaklandca.gov/fil
- es/assets/city/v/1/public-meetings/landmarks-preservation-advisory-board/2
- 026/2027-meeting-calendar-draft.pdf\nDetails: https://www.oaklandca.gov/Go
- vernment/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 11.5.26_PAC-Agenda-packet.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commissio
+ n/2026/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.z
+ oom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetin
+ gs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-advis
- ory-board/2026/agenda-for-november-2-2026-lpab-meeting.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.2.2026_LPAB_Info_Item_P
- resentation_Facilities-Division-Overview-10-27-2026_rb.pdf":https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-a
- dvisory-board/2026/11.2.2026_lpab_info_item_presentation_facilities-divisi
- on-overview-10-27-2026_rb.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="9.14.2026_Landmarks-Preser
- vation-Advisory-Board-Meeting-Minutes_DRAFT.pdf":https://www.oaklandca.gov
- /files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boa
- rd/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dr
- aft.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027-Meeting-Calendar-DRAF
- T.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/lan
- dmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
+ pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
+ cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3251,80 +3220,53 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-af09a49e-59a4-4919-8b8f-c12a6ce3c672@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261022T180000
-DTEND;TZID=America/Los_Angeles:20261022T210000
-SUMMARY:Alameda County-Oakland Community Action Partnership
-LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
- kland\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
- versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
- -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
- //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
- afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
- budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
- AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
- akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
- tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
- https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
- Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261022T173000
+DTEND;TZID=America/Los_Angeles:20261022T183000
+SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
+ ommittee
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/agenda-for-executive-committee-10.22.26-final.pdf\nDetails: https:
+ //www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
- Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
- -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
- c-safety-planning-and-oversight-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
- 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
- land-public-safety-planning-and-oversight-commission/2026-attachments/octo
- ber-2026/opd-budget-update-19-oct-26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
- sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
- blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
- -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-executive-committee-10.22.26-final
+ .pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership
+DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
+ ve Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-10f31d79-e4c0-4b5c-8c19-362361a6ffa9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261022T180000
-DTEND;TZID=America/Los_Angeles:20261022T210000
+DTSTART;TZID=America/Los_Angeles:20261022T160000
+DTEND;TZID=America/Los_Angeles:20261022T180000
 SUMMARY:Children's Initiative Oversight Commission
-LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
- kland\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
- versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
- -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
- //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
- afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
- budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
- AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
- akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
- tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
- https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
- Government/Meetings-Agendas/Public-Meetings
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• CIOC October 2026 Agenda: https://ww
+ w.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cio
+ c/cioc-oct-2026-agenda-updated_1.pdf\n• CIOC October 2026 Meeting Minute
+ s: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/
+ documents/cioc/cioc-meeting-minutes-102226-ex.pdf\nJoin online: https://us
+ 06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Government
+ /Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
- Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
- -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
- c-safety-planning-and-oversight-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
- 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
- land-public-safety-planning-and-oversight-commission/2026-attachments/octo
- ber-2026/opd-budget-update-19-oct-26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
- sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
- blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
- -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Agenda":
+ https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
+ uments/cioc/cioc-oct-2026-agenda-updated_1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Meeting 
+ Minutes":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
+ sions/documents/cioc/cioc-meeting-minutes-102226-ex.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3382,24 +3324,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261020T173000
+DTSTART;TZID=America/Los_Angeles:20261020T180000
 DTEND;TZID=America/Los_Angeles:20261020T193000
 SUMMARY:Police Commission
-LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
- les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
- 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
- /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
+  includes agendas\, minutes\, policies\, and other documents that will be 
+ used or discussed during the meeting\, can be accessed here or through the
+  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
+ g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
+ oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
- /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
- oyc/oyc-agenda10.19.26[posting].pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
- ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
- 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

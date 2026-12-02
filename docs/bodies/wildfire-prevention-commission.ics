@@ -27,20 +27,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T153000
-DTEND;TZID=America/Los_Angeles:20261119T164500
+DTSTART;TZID=America/Los_Angeles:20261119T170000
+DTEND;TZID=America/Los_Angeles:20261119T190000
 SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall - Council Chambers - 3rd Floor\, 1 Frank H. Ogaw
- a Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/head-start-advisory-board/2026/head-start-advisor
- y-board-meeting-agenda-packet-11.19.26.pdf\nJoin online: https://us02web.z
- oom.us/j/82547093209\nDetails: https://www.oaklandca.gov/Government/Meetin
- gs-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
+ ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
+ ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
+ ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
+ gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
- 26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
+ sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
+ v_2026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

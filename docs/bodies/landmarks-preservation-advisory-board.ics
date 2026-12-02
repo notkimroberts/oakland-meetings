@@ -65,49 +65,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-ee1a3f59-4bec-437b-98aa-7ce4c9be79d7@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261102T180000
-DTEND;TZID=America/Los_Angeles:20261102T200000
+DTSTART;TZID=America/Los_Angeles:20261102T170000
+DTEND;TZID=America/Los_Angeles:20261102T190000
 SUMMARY:Landmarks Preservation Advisory Board
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/landmarks-preservation-advisory-board/2026/agenda
- -for-november-2-2026-lpab-meeting.pdf\n• 2026 Planning Commission\, Comm
- ittees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/f
- iles/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-com
- mission-committee-landmarks-board-meeting-calendar.pdf\n• 11.2.2026_LPAB
- _Info_Item_Presentation_Facilities-Division-Overview-10-27-2026_rb.pdf: ht
- tps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/landmarks-pr
- eservation-advisory-board/2026/11.2.2026_lpab_info_item_presentation_facil
- ities-division-overview-10-27-2026_rb.pdf\n• 9.14.2026_Landmarks-Preserv
- ation-Advisory-Board-Meeting-Minutes_DRAFT.pdf: https://www.oaklandca.gov/
- files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boar
- d/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dra
- ft.pdf\n• 2027-Meeting-Calendar-DRAFT.pdf: https://www.oaklandca.gov/fil
- es/assets/city/v/1/public-meetings/landmarks-preservation-advisory-board/2
- 026/2027-meeting-calendar-draft.pdf\nDetails: https://www.oaklandca.gov/Go
- vernment/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 11.5.26_PAC-Agenda-packet.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commissio
+ n/2026/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.z
+ oom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetin
+ gs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-advis
- ory-board/2026/agenda-for-november-2-2026-lpab-meeting.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.2.2026_LPAB_Info_Item_P
- resentation_Facilities-Division-Overview-10-27-2026_rb.pdf":https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-a
- dvisory-board/2026/11.2.2026_lpab_info_item_presentation_facilities-divisi
- on-overview-10-27-2026_rb.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="9.14.2026_Landmarks-Preser
- vation-Advisory-Board-Meeting-Minutes_DRAFT.pdf":https://www.oaklandca.gov
- /files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boa
- rd/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dr
- aft.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027-Meeting-Calendar-DRAF
- T.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/lan
- dmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
+ pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
+ cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
