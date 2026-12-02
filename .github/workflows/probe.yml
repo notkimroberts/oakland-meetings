@@ -8,7 +8,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          curl -sL "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Council_Districts_2022/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson" -o data/cd2022.geojson
-          curl -sL "https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Council_Districts_2022/FeatureServer/0?f=json" -o data/cd2022-meta.json
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -m "district data 4" && git push
+          mkdir -p mou && cd mou
+          B=https://oakland.legistar1.com/oakland/attachments
+          for f in report:a9a974b1-2ad9-44d3-a6f3-cb34dfdd4984 A:09c96074-ac3a-4e49-82c0-e2ce2f61d042 B:019ace1d-17bd-4c95-9d5d-ed07f03a713b C:37c8ea30-1d72-47c1-a2aa-b5bd43fdb540 D:791e6975-1032-4068-8efe-8fa18207401f E:6d5933dc-5ca3-45a9-8d9b-5fddd2c5ccc7 F:01becaba-3d52-4bd6-b1f4-c7c081ac4b92 supp:d4125936-a38e-4011-9547-32b3e72f11da; do
+            n=${f%%:*}; id=${f#*:}; curl -sL -A "Mozilla/5.0" "$B/$id.pdf" -o "$n.pdf"; done
+          ls -la
+          cd ..; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mou && git commit -m "mou docs" && git push
