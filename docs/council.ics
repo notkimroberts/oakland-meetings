@@ -254,18 +254,16 @@ UID:legistar-mtg-1461884@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261130T123000
 DTEND;TZID=America/Los_Angeles:20261130T143000
-SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
-  and Police Commission
+SUMMARY:CANCELLED: Special Joint Meeting of the Oakland City Council\, OPSP
+ OC\, CPAB\, and Police Commission
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
-URL:https://oakland.legistar.com/Calendar.aspx
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CP
- AB\, and Police Commission
-TRIGGER:-PT10M
-END:VALARM
+DESCRIPTION:At The Call Of The November 19\, 2026 Rules And Legislation Com
+ mittee\, This Meeting Has Been Cancelled.\nDetails: https://oakland.legist
+ ar.com/MeetingDetail.aspx?ID=1461884&GUID=CE2AAEA7-6E95-4468-95E7-D86ACE3C
+ 6563&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1461884&GUID=CE2AAEA
+ 7-6E95-4468-95E7-D86ACE3C6563&Options=info|&Search=
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-mtg-1464211@oakland-feed

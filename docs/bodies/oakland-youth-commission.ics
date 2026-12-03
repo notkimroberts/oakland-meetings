@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-ea873317-8623-4e0f-a6f5-cd98554f5f4e@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261207T173000
+DTEND;TZID=America/Los_Angeles:20261207T193000
+SUMMARY:Oakland Youth Commission
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 4\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 12/7/2026 - OYC Meeting Agenda: https://www.oak
+ landca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commission/
+ 2026/2026-12-07-oakland-youth-commission-meeting-agenda.pdf\nJoin online: 
+ https://oaklandca.zoom.us/j/87562484847\nDetails: https://www.oaklandca.go
+ v/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12/7/2026 - OYC Meeting Ag
+ enda":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakl
+ and-youth-commission/2026/2026-12-07-oakland-youth-commission-meeting-agen
+ da.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oakland Youth Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-c6049a8d-0426-41dc-b674-8f73fad5c4cc@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261116T173000

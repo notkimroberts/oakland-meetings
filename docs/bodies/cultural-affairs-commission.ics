@@ -45,17 +45,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-0493ec12-89c3-4e59-af26-66c2872305b5@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261130T180000
-DTEND;TZID=America/Los_Angeles:20261130T200000
+DTSTART;TZID=America/Los_Angeles:20261130T173000
+DTEND;TZID=America/Los_Angeles:20261130T203000
 SUMMARY:Cultural Affairs Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
- 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
- Meetings
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Alam
+ eda\, CA\, 94612
+DESCRIPTION:Documents:\n• Cultural Affairs Commission Agenda Packet 11-30
+ -26: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/cultu
+ ral-affairs-commission/2026/new-folder/new-folder/cultural-affairs-commiss
+ ion_agenda-packet_11-30-26.pdf\nJoin online: https://us06web.zoom.us/j/839
+ 25702928\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/P
+ ublic-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cultural Affairs Commissio
+ n Agenda Packet 11-30-26":https://www.oaklandca.gov/files/assets/city/v/1/
+ public-meetings/cultural-affairs-commission/2026/new-folder/new-folder/cul
+ tural-affairs-commission_agenda-packet_11-30-26.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
