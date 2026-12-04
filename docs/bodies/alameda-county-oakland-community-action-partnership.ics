@@ -136,27 +136,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-09280633-0eb3-4db0-9830-bb50d3d728d9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261112T090000
-DTEND;TZID=America/Los_Angeles:20261112T110000
-SUMMARY:Special Alameda County-Oakland Community Action Partnership
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Documents:\n• SPECIAL-OAKLAND-WORKFORCE-DEVELOPMENT-BOARD-MEE
- TING-AGENDA-PACKET-11-13-2026.pdf: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/oakland-workforce-development-board/special-oakla
- nd-workforce-development-board-meeting-agenda-packet-11-13-2026.pdf\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261112T173000
+DTEND;TZID=America/Los_Angeles:20261112T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Advocacy Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
+ • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
+ tee-meeting-agenda-11.12.26-cancellation.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="SPECIAL-OAKLAND-WORKFORCE-
- DEVELOPMENT-BOARD-MEETING-AGENDA-PACKET-11-13-2026.pdf":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/oakland-workforce-developmen
- t-board/special-oakland-workforce-development-board-meeting-agenda-packet-
- 11-13-2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Alameda County-Oakland Community Action Partnership
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/advocacy-committee-meeting-agenda-11.12.26-ca
+ ncellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-bb4ba6cb-23d8-4142-a85f-5c753ad30340@oakland-feed

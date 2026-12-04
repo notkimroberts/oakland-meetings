@@ -25,41 +25,69 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-fb3ac661-258f-4364-8799-dca942c21f89@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261223T030000
+DTEND;TZID=America/Los_Angeles:20261223T050000
+SUMMARY:CANCELLED: Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
+ ecember 23\, 2026\, City of Oakland Planning Commission Committee meeting 
+ has been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION
+  COMMITTEE MEETING: January 13\, 2027\nDocuments:\n• Agenda: https://www
+ .oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/p
+ c-cmte-cancellation-notices/2026/december-23-pc-cmte-cancellation-notice.p
+ df\n• 2027 Planning Commission\, Committees\, and Landmarks Board Meetin
+ g Calendar: https://www.oaklandca.gov/files/assets/city/v/2/public-meeting
+ s/planning-commission/meeting-calendars/2027-planning-commission-committee
+ s-lpab-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
+ cancellation-notices/2026/december-23-pc-cmte-cancellation-notice.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/2/public-meetings/planning-commission/meeting-calend
+ ars/2027-planning-commission-committees-lpab-calendar.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-31042907-3cc1-4bdb-a436-53a312d650c4@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261209T150000
 DTEND;TZID=America/Los_Angeles:20261209T170000
-SUMMARY:Planning Commission Committee
+SUMMARY:CANCELLED: Planning Commission Committee
 LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/4/public-meetings/planning-commission/2026/agenda-for-december-16-2
- 026-planning-commission-meeting.pdf\n• 2026 Planning Commission\, Commit
- tees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/fil
- es/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-commi
- ssion-committee-landmarks-board-meeting-calendar.pdf\n• 2027 Planning Co
- mmission\, Committees\, and Landmarks Board Meeting Calendar: https://www.
- oaklandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation
- -advisory-board/2026/2027-meeting-calendar-draft.pdf\nDetails: https://www
- .oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
+ ecember 9\, 2026\, City of Oakland Planning Commission Committee meeting h
+ as been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION 
+ COMMITTEE MEETING: December 23\, 2026\nDocuments:\n• Agenda: https://www
+ .oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/p
+ c-cmte-cancellation-notices/2026/12.9.2026-pc-cmte-cancellation-notice_.pd
+ f\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeting
+  Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
+ issions/documents/pc/2026-planning-commission-committee-landmarks-board-me
+ eting-calendar.pdf\n• 2027 Planning Commission\, Committees\, and Landma
+ rks Board Meeting Calendar: https://www.oaklandca.gov/files/assets/city/v/
+ 2/public-meetings/planning-commission/meeting-calendars/2027-planning-comm
+ ission-committees-lpab-calendar.pdf\nDetails: https://www.oaklandca.gov/Go
+ vernment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/4/public-meetings/planning-commission/2026/age
- nda-for-december-16-2026-planning-commission-meeting.pdf
+ dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
+ cancellation-notices/2026/12.9.2026-pc-cmte-cancellation-notice_.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
  Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
  v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
  commission-committee-landmarks-board-meeting-calendar.pdf
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
  Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
- ard/2026/2027-meeting-calendar-draft.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Planning Commission Committee
-TRIGGER:-PT10M
-END:VALARM
+ v/files/assets/city/v/2/public-meetings/planning-commission/meeting-calend
+ ars/2027-planning-commission-committees-lpab-calendar.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-51347024-d296-4040-bfc5-06bff5e9c0ee@oakland-feed
