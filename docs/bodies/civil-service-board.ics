@@ -25,6 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-b192a28e-3cca-42f1-aa67-1913dbe58c62@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+SUMMARY:Special Civil Service Board
+DESCRIPTION:Documents:\n• Dec-8-special-csb-meeting-agenda.pdf: https://w
+ ww.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cs
+ b/csb-agendas/dec-8-special-csb-meeting-agenda.pdf\nDetails: https://www.o
+ aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Dec-8-special-csb-meeting-
+ agenda.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
+ missions/documents/csb/csb-agendas/dec-8-special-csb-meeting-agenda.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Civil Service Board
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-1e9cc84a-74c2-4aa6-b888-8ce3c4b7aa7c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T173000

@@ -26,6 +26,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:legistar-mtg-1472288@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261207T170000
+DTEND;TZID=America/Los_Angeles:20261207T190000
+SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
+  and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1472288&GUID=850535CE-FFFA-4727-9A44-6CD1E057CDDB\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1472288&GUID=850535CE-FFFA-472
+ 7-9A44-6CD1E057CDDB&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1472288&GUID=850535C
+ E-FFFA-4727-9A44-6CD1E057CDDB&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1472288&GUID=850535CE-FFFA-4727-9A44-6CD1E057C
+ DDB
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CP
+ AB\, and Police Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1461884@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261130T123000

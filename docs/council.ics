@@ -31,8 +31,15 @@ DTSTART;TZID=America/Los_Angeles:20261217T103000
 DTEND;TZID=America/Los_Angeles:20261217T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
-URL:https://oakland.legistar.com/Calendar.aspx
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1470320&GUID=E2E3C605-1D1F-45CB-A1CD-6669E2DC66AB\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1470320&GUID=E2E3C605-1D1F-45C
+ B-A1CD-6669E2DC66AB&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1470320&GUID=E2E3C60
+ 5-1D1F-45CB-A1CD-6669E2DC66AB&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1470320&GUID=E2E3C605-1D1F-45CB-A1CD-6669E2DC6
+ 6AB
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -197,6 +204,31 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-mtg-1472288@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261207T170000
+DTEND;TZID=America/Los_Angeles:20261207T190000
+SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
+  and Police Commission
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1472288&GUID=850535CE-FFFA-4727-9A44-6CD1E057CDDB\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1472288&GUID=850535CE-FFFA-472
+ 7-9A44-6CD1E057CDDB&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1472288&GUID=850535C
+ E-FFFA-4727-9A44-6CD1E057CDDB&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1472288&GUID=850535CE-FFFA-4727-9A44-6CD1E057C
+ DDB
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CP
+ AB\, and Police Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-mtg-1463012@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261203T103000
@@ -204,14 +236,19 @@ DTEND;TZID=America/Los_Angeles:20261203T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8AE5\nDetails: https:/
- /oakland.legistar.com/MeetingDetail.aspx?ID=1463012&GUID=47C1798C-1392-40F
- 5-9A86-3039047F8AE5&Options=info|&Search=
+ M=A&ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8AE5\n• Minutes: htt
+ ps://oakland.legistar.com/View.ashx?M=M&ID=1463012&GUID=47C1798C-1392-40F5
+ -9A86-3039047F8AE5\nDetails: https://oakland.legistar.com/MeetingDetail.as
+ px?ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8AE5&Options=info|&Sear
+ ch=
 URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1463012&GUID=47C1798
  C-1392-40F5-9A86-3039047F8AE5&Options=info|&Search=
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
  gistar.com/View.ashx?M=A&ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F8
  AE5
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
+ egistar.com/View.ashx?M=M&ID=1463012&GUID=47C1798C-1392-40F5-9A86-3039047F
+ 8AE5
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

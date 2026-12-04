@@ -72,6 +72,33 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:web-daab605e-d22d-4d3e-b639-326ac74a5eb9@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261207T170000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:* Special Concurrent Meeting of the Oakland City Council\, SSOC
+ \, CPAB\, and OPC Please note that the agenda for this meeting is prepared
+  and published by the Office of the City Clerk\, as the Police Commission 
+ is not the primary host. The agenda and accompanying meeting materials can
+  be accessed here: https://oakland.legistar.com/View.ashx?M=A&ID=1472288&G
+ UID=850535CE-FFFA-4727-9A44-6\nDocuments:\n• Agenda12.7-special-mtg.pdf:
+  https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas
+ /special-meetings/agenda12.7-special-mtg.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda12.7-special-mtg.pdf
+ ":https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agenda
+ s/special-meetings/agenda12.7-special-mtg.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261112T173000
