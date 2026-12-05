@@ -30,9 +30,14 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Budget Advisory Commission
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
+ 2-09-agenda-package.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
+ tings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
+ 026/agenda/bac-2026-12-09-agenda-package.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

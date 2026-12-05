@@ -55,8 +55,15 @@ DTEND;TZID=America/Los_Angeles:20261215T173000
 SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
  d the City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Details: https://oakland.legistar.com/Calendar.aspx
-URL:https://oakland.legistar.com/Calendar.aspx
+DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
+ M=A&ID=1469621&GUID=7F3D9E97-8F50-4FBF-BE7C-A93FE778FE35\nDetails: https:/
+ /oakland.legistar.com/MeetingDetail.aspx?ID=1469621&GUID=7F3D9E97-8F50-4FB
+ F-BE7C-A93FE778FE35&Options=info|&Search=
+URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1469621&GUID=7F3D9E9
+ 7-8F50-4FBF-BE7C-A93FE778FE35&Options=info|&Search=
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
+ gistar.com/View.ashx?M=A&ID=1469621&GUID=7F3D9E97-8F50-4FBF-BE7C-A93FE778F
+ E35
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
