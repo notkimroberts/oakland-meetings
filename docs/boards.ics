@@ -140,12 +140,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261217T173000
-DTEND;TZID=America/Los_Angeles:20261217T220000
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T200000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time. Please join us after the meeting for the annual B
+ PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
+ zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -982,21 +987,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-bd87b96b-8950-4954-8bb1-0efb9239d331@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T173000
-DTEND;TZID=America/Los_Angeles:20261119T183000
-SUMMARY:CANCELLED: Police Commission Selection Panel – Fund Development C
- ommittee
-DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nDocum
- ents:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/alameda-county-oakland-community-action-partnership/2026/agenda-f
- or-fund-development-committee-11.19.26-cancellation.pdf\nDetails: https://
- www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261119T180000
+DTEND;TZID=America/Los_Angeles:20261119T210000
+SUMMARY:Police Commission Selection Panel
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 1\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• November 19th 2026 Selection Panel Agenda Packe
+ t.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/pol
+ ice-commission-selection-panel/2026/november-19th-2026-selection-panel-age
+ nda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/87873006671\n
+ Details: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meet
+ ings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-for-fund-development-committee-11.19.2
- 6-cancellation.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="November 19th 2026 Selecti
+ on Panel Agenda Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/
+ 1/public-meetings/police-commission-selection-panel/2026/november-19th-202
+ 6-selection-panel-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission Selection Panel
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-440d6dfe-a2d6-4116-adea-8de189eb95c9@oakland-feed
@@ -1447,20 +1459,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-fb3ad403-134c-41e8-a79a-e0e4ccba1d0c@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261112T180000
-DTEND;TZID=America/Los_Angeles:20261112T210000
+DTSTART;TZID=America/Los_Angeles:20261112T153000
+DTEND;TZID=America/Los_Angeles:20261112T173000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastructure 
  Committee
-LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
- dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
- et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:This was a special meeting of the BPAC Infrastructure Committee
+  on November 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled
+  to meet on the first Thursday of every other month (beginning in January)
+  from 3:30 PM to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/M
+ eetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
- ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
- ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2015,23 +2025,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a6ea4045-ddaa-4253-8fbc-923dede15925@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261028T180000
-DTEND;TZID=America/Los_Angeles:20261028T193000
+DTSTART;TZID=America/Los_Angeles:20261028T100000
+DTEND;TZID=America/Los_Angeles:20261028T110000
 SUMMARY:Oakland Police & Fire Retirement System Board of Administration –
-  Policy and Legislative Committee
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:This is an in-person meeting of the Bicyclist and Pedestrian Ad
- visory Commission's (BPAC) Policy and Legislative Committee on July 27\, 2
- 026. The Committee meets quarterly on the fourth Monday of January\, April
- \, July\, and October from 6:00 PM to 7:30 PM in City Hall.\nDetails: http
- s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+  Investment & Financial Matters Committee
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The meeting of the Investment & Financial Matters Committee of 
+ the Oakland Police and Fire Retirement System (PFRS) is scheduled to take 
+ place Wednesday\, October 28\, 2026.\nDocuments:\n• 2026.10.28_INVESTMEN
+ T_AGENDA-PACKET_PFRS_FINAL.pdf: https://www.oaklandca.gov/files/assets/cit
+ y/v/1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-a
+ dministration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf\nJoi
+ n online: https://us02web.zoom.us/j/82880493983\nDetails: https://www.oakl
+ andca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_INVESTMENT_AGEN
+ DA-PACKET_PFRS_FINAL.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
+ public-meetings/oakland-police-amp-fire-retirement-system-board-of-adminis
+ tration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
-  – Policy and Legislative Committee
+  – Investment & Financial Matters Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
