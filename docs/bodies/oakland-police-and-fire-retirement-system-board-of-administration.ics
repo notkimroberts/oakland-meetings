@@ -211,29 +211,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a6ea4045-ddaa-4253-8fbc-923dede15925@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261028T100000
-DTEND;TZID=America/Los_Angeles:20261028T110000
+DTSTART;TZID=America/Los_Angeles:20261028T180000
+DTEND;TZID=America/Los_Angeles:20261028T193000
 SUMMARY:Oakland Police & Fire Retirement System Board of Administration –
-  Investment & Financial Matters Committee
-LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:The meeting of the Investment & Financial Matters Committee of 
- the Oakland Police and Fire Retirement System (PFRS) is scheduled to take 
- place Wednesday\, October 28\, 2026.\nDocuments:\n• 2026.10.28_INVESTMEN
- T_AGENDA-PACKET_PFRS_FINAL.pdf: https://www.oaklandca.gov/files/assets/cit
- y/v/1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-a
- dministration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf\nJoi
- n online: https://us02web.zoom.us/j/82880493983\nDetails: https://www.oakl
- andca.gov/Government/Meetings-Agendas/Public-Meetings
+  Policy and Legislative Committee
+LOCATION:City Hall\, Hearing Room 3\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:This is an in-person meeting of the Bicyclist and Pedestrian Ad
+ visory Commission's (BPAC) Policy and Legislative Committee on July 27\, 2
+ 026. The Committee meets quarterly on the fourth Monday of January\, April
+ \, July\, and October from 6:00 PM to 7:30 PM in City Hall.\nDetails: http
+ s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_INVESTMENT_AGEN
- DA-PACKET_PFRS_FINAL.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
- public-meetings/oakland-police-amp-fire-retirement-system-board-of-adminis
- tration/2026/2026.10.28_investment_agenda-packet_pfrs_final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
-  – Investment & Financial Matters Committee
+  – Policy and Legislative Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

@@ -27,51 +27,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-eae7de00-535e-45a9-84c9-b17e56919e77@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261203T180000
-DTEND;TZID=America/Los_Angeles:20261203T203000
-SUMMARY:Privacy Advisory Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 12-2-2026-CPAB-Meeting-Agenda-and-Materials.pdf
- : https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/communit
- y-policing-advisory-board/2026/12-2-2026-cpab-meeting-agenda-and-materials
- .pdf\n• 261123_Citywide-Weekly-Crime-Report-16Nov26-22Nov26.pdf: https:/
- /www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-policin
- g-advisory-board/2026/new-folder/new-folder/new-folder/261123_citywide-wee
- kly-crime-report-16nov26-22nov26.pdf\n• New-ProposedReso-Edits-Dec-2-202
- 6-agenda-item.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/community-policing-advisory-board/2026/new-folder/new-folder/new-
- folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf\n• Public-Comme
- nt-_Regarding-Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf: 
- https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-
- policing-advisory-board/2026/new-folder/new-folder/new-folder/public-comme
- nt-_regarding-use-of-the-word-empower-in-the-79235-revision_redacted.pdf\n
- Join online: https://oaklandca-gov.zoom.us/j/82120321086\nDetails: https:/
- /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261203T170000
+DTEND;TZID=America/Los_Angeles:20261203T190000
+SUMMARY:CANCELLED: Privacy Advisory Commission
+DESCRIPTION:Cancelled. Regular Meeting: Cancelled\nJoin online: https://oak
+ landca-gov.zoom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-2-2026-CPAB-Meeting-Age
- nda-and-Materials.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/community-policing-advisory-board/2026/12-2-2026-cpab-meeting
- -agenda-and-materials.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="261123_Citywide-Weekly-Cri
- me-Report-16Nov26-22Nov26.pdf":https://www.oaklandca.gov/files/assets/city
- /v/1/public-meetings/community-policing-advisory-board/2026/new-folder/new
- -folder/new-folder/261123_citywide-weekly-crime-report-16nov26-22nov26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="New-ProposedReso-Edits-Dec
- -2-2026-agenda-item.pdf":https://www.oaklandca.gov/files/assets/city/v/1/p
- ublic-meetings/community-policing-advisory-board/2026/new-folder/new-folde
- r/new-folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public-Comment-_Regarding-
- Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf":https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/community-policing-advis
- ory-board/2026/new-folder/new-folder/new-folder/public-comment-_regarding-
- use-of-the-word-empower-in-the-79235-revision_redacted.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Privacy Advisory Commission
-TRIGGER:-PT10M
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed

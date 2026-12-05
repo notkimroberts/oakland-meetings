@@ -28,18 +28,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-fb3ad403-134c-41e8-a79a-e0e4ccba1d0c@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261112T153000
-DTEND;TZID=America/Los_Angeles:20261112T173000
+DTSTART;TZID=America/Los_Angeles:20261112T180000
+DTEND;TZID=America/Los_Angeles:20261112T210000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastructure 
  Committee
-LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
-  Oakland\, CA\, Oakland\, CA\, 94612
-DESCRIPTION:This was a special meeting of the BPAC Infrastructure Committee
-  on November 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled
-  to meet on the first Thursday of every other month (beginning in January)
-  from 3:30 PM to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/M
- eetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
+ dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
+ et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
+ aklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
+ ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
+ ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

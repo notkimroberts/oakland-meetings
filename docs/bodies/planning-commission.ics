@@ -250,33 +250,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-afa2235d-3968-493c-9cba-225b768f86e3@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261021T160000
-DTEND;TZID=America/Los_Angeles:20261021T180000
-SUMMARY:Planning Commission
-LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
- lic participation. The public may observe the meeting in-person or via Zoo
- m. For details on public comment\, see below. Please click the link below 
- to join the meeting.\nDocuments:\n• CIOC October 2026 Agenda: https://ww
- w.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cio
- c/cioc-oct-2026-agenda-updated_1.pdf\n• CIOC October 2026 Meeting Minute
- s: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/
- documents/cioc/cioc-meeting-minutes-102226-ex.pdf\nJoin online: https://us
- 06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Government
- /Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261021T150000
+DTEND;TZID=America/Los_Angeles:20261021T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
+ ctober 21\, 2026\, City of Oakland Planning Commission meeting has been ca
+ nceled due to lack of quorum. NEXT SCHEDULED PLANNING COMMISSION MEETING: 
+ November 4\, 2026\nDocuments:\n• Agenda: https://www.oaklandca.gov/files
+ /assets/city/v/1/public-meetings/planning-commission/2026/10.21.2026-pc-ca
+ ncellation-notice.pdf\n• 2026 Planning Commission\, Committees\, and Lan
+ dmarks Board Meeting Calendar: https://www.oaklandca.gov/files/assets/city
+ /v/1/boards-amp-commissions/documents/pc/2026-planning-commission-committe
+ e-landmarks-board-meeting-calendar.pdf\nDetails: https://www.oaklandca.gov
+ /Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Agenda":
- https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
- uments/cioc/cioc-oct-2026-agenda-updated_1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Meeting 
- Minutes":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
- sions/documents/cioc/cioc-meeting-minutes-102226-ex.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Planning Commission
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/planning-commission/2026/10.
+ 21.2026-pc-cancellation-notice.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
+ commission-committee-landmarks-board-meeting-calendar.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-13496c36-6c17-4f31-93b9-57a72dcbba4d@oakland-feed
