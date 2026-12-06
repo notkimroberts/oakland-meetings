@@ -27,32 +27,22 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261217T170000
+DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T200000
-SUMMARY:Bicyclist and Pedestrian Advisory Commission – Discipline Committ
- ee
-LOCATION:CPRA Conference Room\, 250 Frank Ogawa Plaza\, Ste 6302\, Oakland\
- , CA\, 94612
-DESCRIPTION:12/14/26 Discipline Committee Post-Skelly Decision Review Once 
- the meeting begins\, the Chair will call it to order. Upon establishing a 
- quorum\, the committee will move directly into a Closed Session. The durat
- ion of the Closed Session is uncertain. After the session concludes\, quor
- um will be reestablished\, and the meeting will be adjourned.\nDocuments:\
- n• Discipline-Committee-Post-Skelly-Descision-Review.12.14.26.pdf: https
- ://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas/discp
- line-committee-agendas/discipline-committee-post-skelly-descision-review.1
- 2.14.26.pdf\nJoin online: https://us02web.zoom.us/j/88471044888\nDetails: 
- https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+SUMMARY:Bicyclist and Pedestrian Advisory Commission
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time. Please join us after the meeting for the annual B
+ PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
+ zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
- Skelly-Descision-Review.12.14.26.pdf":https://www.oaklandca.gov/files/asse
- ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
- ne-committee-post-skelly-descision-review.12.14.26.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Bicyclist and Pedestrian Advisory Commission – Discipline Com
- mittee
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

@@ -213,41 +213,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-0da3844e-0fd9-4f17-a5a1-0f05da1bf495@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261008T173000
-DTEND;TZID=America/Los_Angeles:20261008T220000
-SUMMARY:Police Commission
-LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Documents:\n• 10.8.26-OPC-Regular-Meeting-Agenda-10.8.26.pdf.
- fin.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission
- /agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.pdf.fin.pdf\nJoin onli
- ne: https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261008T100000
+DTEND;TZID=America/Los_Angeles:20261008T140000
+SUMMARY:Special Police Commission
+LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
+ a\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda
+ -package-special-retreat-october-10-2026.pdf\nJoin online: https://us02web
+ .zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meet
+ ings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
- g-Agenda-10.8.26.pdf.fin.pdf":https://www.oaklandca.gov/files/assets/city/
- v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
- df.fin.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
+ s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Police Commission
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:web-6273b64a-d304-4329-bed7-beb58eaddcd4@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261006T180000
-DTEND;TZID=America/Los_Angeles:20261006T190000
-SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:Join online: https://us02web.zoom.us/j/89739648039\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Police Commission
+DESCRIPTION:Special Police Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
