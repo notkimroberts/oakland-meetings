@@ -104,20 +104,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-0440e8f1-7844-4cf5-9ed1-078d1b78d5b3@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261007T173000
-DTEND;TZID=America/Los_Angeles:20261007T220000
+DTSTART;TZID=America/Los_Angeles:20261007T180000
+DTEND;TZID=America/Los_Angeles:20261007T203000
 SUMMARY:Community Policing Advisory Board
-LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Documents:\n• 10.8.26-OPC-Regular-Meeting-Agenda-10.8.26.pdf.
- fin.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission
- /agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.pdf.fin.pdf\nJoin onli
- ne: https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-7-2026-Community-Policing-Advisory-Board-Age
+ nda-Materials-final.pdf: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/community-policing-advisory-board/2026/new-folder/10-7-2026
+ -community-policing-advisory-board-agenda-materials-final.pdf\nJoin online
+ : https://oaklandca-gov.zoom.us/j/82120321086\nDetails: https://www.oaklan
+ dca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
- g-Agenda-10.8.26.pdf.fin.pdf":https://www.oaklandca.gov/files/assets/city/
- v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
- df.fin.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-7-2026-Community-Polici
+ ng-Advisory-Board-Agenda-Materials-final.pdf":https://www.oaklandca.gov/fi
+ les/assets/city/v/1/public-meetings/community-policing-advisory-board/2026
+ /new-folder/10-7-2026-community-policing-advisory-board-agenda-materials-f
+ inal.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

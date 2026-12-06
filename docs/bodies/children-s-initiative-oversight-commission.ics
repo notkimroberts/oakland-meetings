@@ -86,31 +86,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-10f31d79-e4c0-4b5c-8c19-362361a6ffa9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261022T160000
-DTEND;TZID=America/Los_Angeles:20261022T180000
-SUMMARY:Children's Initiative Oversight Commission
-LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
- lic participation. The public may observe the meeting in-person or via Zoo
- m. For details on public comment\, see below. Please click the link below 
- to join the meeting.\nDocuments:\n• CIOC October 2026 Agenda: https://ww
- w.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cio
- c/cioc-oct-2026-agenda-updated_1.pdf\n• CIOC October 2026 Meeting Minute
- s: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/
- documents/cioc/cioc-meeting-minutes-102226-ex.pdf\nJoin online: https://us
- 06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Government
- /Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261022T173000
+DTEND;TZID=America/Los_Angeles:20261022T183000
+SUMMARY:Children's Initiative Oversight Commission – Executive Committee
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/agenda-for-executive-committee-10.22.26-final.pdf\nDetails: https:
+ //www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Agenda":
- https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/doc
- uments/cioc/cioc-oct-2026-agenda-updated_1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC October 2026 Meeting 
- Minutes":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commis
- sions/documents/cioc/cioc-meeting-minutes-102226-ex.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-executive-committee-10.22.26-final
+ .pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Children's Initiative Oversight Commission
+DESCRIPTION:Children's Initiative Oversight Commission – Executive Commit
+ tee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

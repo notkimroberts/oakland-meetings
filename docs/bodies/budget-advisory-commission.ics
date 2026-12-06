@@ -27,17 +27,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-129d31c5-5b15-415e-83f3-c20dc75ff52b@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261209T180000
-DTEND;TZID=America/Los_Angeles:20261209T200000
+DTSTART;TZID=America/Los_Angeles:20261209T173000
+DTEND;TZID=America/Los_Angeles:20261209T193000
 SUMMARY:Budget Advisory Commission
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
- 2-09-agenda-package.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
- tings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Documents:\n• PAAC-12-7-26-Agenda-Packet.pdf: https://www.oak
+ landca.gov/files/assets/city/v/1/public-meetings/public-art-advisory-commi
+ ttee/2026/paac-12-7-26-agenda-packet.pdf\nJoin online: https://us06web.zoo
+ m.us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings
+ -Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
- 026/agenda/bac-2026-12-09-agenda-package.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-12-7-26-Agenda-Packet
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
+ ic-art-advisory-committee/2026/paac-12-7-26-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

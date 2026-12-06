@@ -51,24 +51,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-1739a185-862f-4350-8052-14e7a6f18c38@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261105T180000
+DTSTART;TZID=America/Los_Angeles:20261105T183000
 DTEND;TZID=America/Los_Angeles:20261105T203000
 SUMMARY:Cannabis Regulatory Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 11-4-2026-Community-Policing-Advisory-Board-Mee
- ting-Agenda-and-Attachments.pdf: https://www.oaklandca.gov/files/assets/ci
- ty/v/1/public-meetings/community-policing-advisory-board/2026/new-folder/n
- ew-folder/11-4-2026-community-policing-advisory-board-meeting-agenda-and-a
- ttachments.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/82120321086\n
- Details: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meet
- ings
+LOCATION:City Hall - Council Chambers\, 1 Frank H. Ogawa Plaza\, Oakland\, 
+ CA\, 94612
+DESCRIPTION:Documents:\n• CRC-Nov-Regular-Meeting-Agenda-Packet.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf\nDetails: https://ww
+ w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-4-2026-Community-Polici
- ng-Advisory-Board-Meeting-Agenda-and-Attachments.pdf":https://www.oaklandc
- a.gov/files/assets/city/v/1/public-meetings/community-policing-advisory-bo
- ard/2026/new-folder/new-folder/11-4-2026-community-policing-advisory-board
- -meeting-agenda-and-attachments.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Nov-Regular-Meeting-Ag
+ enda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/crc/2026/crc-nov-regular-meeting-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

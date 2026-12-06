@@ -29,19 +29,22 @@ UID:web-b192a28e-3cca-42f1-aa67-1913dbe58c62@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
-SUMMARY:Special Civil Service Board
-DESCRIPTION:Documents:\n• Dec-8-special-csb-meeting-agenda.pdf: https://w
- ww.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cs
- b/csb-agendas/dec-8-special-csb-meeting-agenda.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+SUMMARY:Civil Service Board
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Documents:\n• PAAC-12-7-26-Agenda-Packet.pdf: https://www.oak
+ landca.gov/files/assets/city/v/1/public-meetings/public-art-advisory-commi
+ ttee/2026/paac-12-7-26-agenda-packet.pdf\nJoin online: https://us06web.zoo
+ m.us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings
+ -Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Dec-8-special-csb-meeting-
- agenda.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
- missions/documents/csb/csb-agendas/dec-8-special-csb-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-12-7-26-Agenda-Packet
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
+ ic-art-advisory-committee/2026/paac-12-7-26-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Civil Service Board
+DESCRIPTION:Civil Service Board
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
