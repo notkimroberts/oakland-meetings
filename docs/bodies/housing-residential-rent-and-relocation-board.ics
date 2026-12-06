@@ -70,25 +70,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-ddba0076-a65b-40b4-b266-1fc1817d7595@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261008T100000
-DTEND;TZID=America/Los_Angeles:20261008T140000
-SUMMARY:Special Housing\, Residential Rent and Relocation Board
-LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/boards-amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda
- -package-special-retreat-october-10-2026.pdf\nJoin online: https://us02web
- .zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meet
- ings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261008T180000
+DTEND;TZID=America/Los_Angeles:20261008T210000
+SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Cancelled. CANCELLED Meeting: No agenda is available because th
+ ere are no items for the Board to review at this time.\nDetails: https://w
+ ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
- s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Housing\, Residential Rent and Relocation Board
-TRIGGER:-PT10M
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR
