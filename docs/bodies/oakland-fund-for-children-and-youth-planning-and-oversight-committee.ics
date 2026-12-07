@@ -76,41 +76,4 @@ DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-1e12a4ea-b42e-4813-b62d-0017c1ce9c1f@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261007T180000
-DTEND;TZID=America/Los_Angeles:20261007T200000
-SUMMARY:Oakland Fund for Children and Youth Planning and Oversight Committe
- e
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 4\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 10.07.26 POC Agenda Packet: https://www.oakland
- ca.gov/files/assets/city/v/1/boards-amp-commissions/documents/poc/agendas/
- 10.07.2026-poc-agenda-packet.pdf\n• Draft Minutes: https://www.oaklandca
- .gov/files/assets/city/v/1/boards-amp-commissions/documents/poc/minutes/10
- -07-2026-ofcy-poc-meeting-minutes-draft.pdf\n• 10-07-2026 POC Regular Me
- eting Minutes - Approved: https://www.oaklandca.gov/files/assets/city/v/1/
- public-meetings/oakland-fund-for-children-and-youth-planning-and-oversight
- -committee/2026/10-07-2026-poc-regular-meeting-minutes-approved.pdf\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.07.26 POC Agenda Packet
- ":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/d
- ocuments/poc/agendas/10.07.2026-poc-agenda-packet.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft Minutes":https://www
- .oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/poc/
- minutes/10-07-2026-ofcy-poc-meeting-minutes-draft.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-07-2026 POC Regular Mee
- ting Minutes - Approved":https://www.oaklandca.gov/files/assets/city/v/1/p
- ublic-meetings/oakland-fund-for-children-and-youth-planning-and-oversight-
- committee/2026/10-07-2026-poc-regular-meeting-minutes-approved.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Oakland Fund for Children and Youth Planning and Oversight Comm
- ittee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

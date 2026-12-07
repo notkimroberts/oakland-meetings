@@ -70,17 +70,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-b282a4a9-ff7d-4541-a58f-a317ec19e03e@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261015T180000
-DTEND;TZID=America/Los_Angeles:20261015T200000
+DTSTART;TZID=America/Los_Angeles:20261015T173000
+DTEND;TZID=America/Los_Angeles:20261015T193000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
- 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
- Meetings
+LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
+ a\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Cancellation notice: https://www.oaklandca.gov/
+ files/assets/city/v/1/boards-amp-commissions/documents/mcpd/files/mcpd-oct
+ ober-19-2026-agenda-notice-of-cancellation.pdf\nDetails: https://www.oakla
+ ndca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cancellation notice":https
+ ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
+ s/mcpd/files/mcpd-october-19-2026-agenda-notice-of-cancellation.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
