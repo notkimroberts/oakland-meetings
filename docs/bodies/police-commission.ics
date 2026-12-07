@@ -61,9 +61,15 @@ DTSTART;TZID=America/Los_Angeles:20261210T173000
 DTEND;TZID=America/Los_Angeles:20261210T220000
 SUMMARY:Police Commission
 LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Join online: https://us02web.zoom.us/j/88294451366\nDetails: ht
- tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 12.10.26.2OPC-Regular-Meeting-12.10.26.-FIN.3.p
+ df: https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agen
+ das/12.10.26.2opc-regular-meeting-12.10.26.-fin.3.pdf\nJoin online: https:
+ //us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.gov/Govern
+ ment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.10.26.2OPC-Regular-Meet
+ ing-12.10.26.-FIN.3.pdf":https://www.oaklandca.gov/files/assets/city/v/1/p
+ olice-commission/agendas/12.10.26.2opc-regular-meeting-12.10.26.-fin.3.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

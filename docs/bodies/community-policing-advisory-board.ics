@@ -28,44 +28,19 @@ BEGIN:VEVENT
 UID:web-00d5ba78-2f98-44d8-a6ef-e04a504ca6bd@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T203000
+DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Community Policing Advisory Board
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 12-2-2026-CPAB-Meeting-Agenda-and-Materials.pdf
- : https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/communit
- y-policing-advisory-board/2026/12-2-2026-cpab-meeting-agenda-and-materials
- .pdf\n• 261123_Citywide-Weekly-Crime-Report-16Nov26-22Nov26.pdf: https:/
- /www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-policin
- g-advisory-board/2026/new-folder/new-folder/new-folder/261123_citywide-wee
- kly-crime-report-16nov26-22nov26.pdf\n• New-ProposedReso-Edits-Dec-2-202
- 6-agenda-item.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/community-policing-advisory-board/2026/new-folder/new-folder/new-
- folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf\n• Public-Comme
- nt-_Regarding-Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf: 
- https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-
- policing-advisory-board/2026/new-folder/new-folder/new-folder/public-comme
- nt-_regarding-use-of-the-word-empower-in-the-79235-revision_redacted.pdf\n
- Join online: https://oaklandca-gov.zoom.us/j/82120321086\nDetails: https:/
- /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland
+ \, CA\, 94612
+DESCRIPTION:Documents:\n• 12-02-26 - Regular POC Meeting Agenda Packet: h
+ ttps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docu
+ ments/poc/agendas/12-02-26-regular-poc-meeting-agenda-packet.pdf\nDetails:
+  https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-2-2026-CPAB-Meeting-Age
- nda-and-Materials.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/community-policing-advisory-board/2026/12-2-2026-cpab-meeting
- -agenda-and-materials.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="261123_Citywide-Weekly-Cri
- me-Report-16Nov26-22Nov26.pdf":https://www.oaklandca.gov/files/assets/city
- /v/1/public-meetings/community-policing-advisory-board/2026/new-folder/new
- -folder/new-folder/261123_citywide-weekly-crime-report-16nov26-22nov26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="New-ProposedReso-Edits-Dec
- -2-2026-agenda-item.pdf":https://www.oaklandca.gov/files/assets/city/v/1/p
- ublic-meetings/community-policing-advisory-board/2026/new-folder/new-folde
- r/new-folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public-Comment-_Regarding-
- Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf":https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/community-policing-advis
- ory-board/2026/new-folder/new-folder/new-folder/public-comment-_regarding-
- use-of-the-word-empower-in-the-79235-revision_redacted.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02-26 - Regular POC Mee
+ ting Agenda Packet":https://www.oaklandca.gov/files/assets/city/v/1/boards
+ -amp-commissions/documents/poc/agendas/12-02-26-regular-poc-meeting-agenda
+ -packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

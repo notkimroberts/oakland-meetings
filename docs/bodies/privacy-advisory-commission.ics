@@ -27,13 +27,22 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-eae7de00-535e-45a9-84c9-b17e56919e77@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261203T170000
-DTEND;TZID=America/Los_Angeles:20261203T190000
+DTSTART;TZID=America/Los_Angeles:20261203T100000
+DTEND;TZID=America/Los_Angeles:20261203T130000
 SUMMARY:CANCELLED: Privacy Advisory Commission
-DESCRIPTION:Cancelled. Regular Meeting: Cancelled\nJoin online: https://oak
- landca-gov.zoom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Gover
- nment/Meetings-Agendas/Public-Meetings
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
+ t System (PFRS) Board of Administration is cancelled. The next meeting is 
+ scheduled for January 27\, 2027.\nDocuments:\n• 2026.11.25-12.02-12.30_C
+ ANCELLATION-NOTICE_PFRS.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-admi
+ nistration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.11.25-12.02-12.30_CAN
+ CELLATION-NOTICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/oakland-police-amp-fire-retirement-system-board-of-admini
+ stration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
