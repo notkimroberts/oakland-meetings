@@ -67,18 +67,4 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - October 22, 2026"
  egular-meeting-october-22-2026.pdf
 STATUS:CANCELLED
 END:VEVENT
-BEGIN:VEVENT
-UID:web-ddba0076-a65b-40b4-b266-1fc1817d7595@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261008T180000
-DTEND;TZID=America/Los_Angeles:20261008T210000
-SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board
-LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:Cancelled. CANCELLED Meeting: No agenda is available because th
- ere are no items for the Board to review at this time.\nDetails: https://w
- ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

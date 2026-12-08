@@ -265,23 +265,4 @@ DESCRIPTION:Alameda County-Oakland Community Action Partnership
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-54b0e451-63e4-4b72-9a51-d3c5f16543ca@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261008T173000
-DTEND;TZID=America/Los_Angeles:20261008T183000
-SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
- Advocacy Committee
-DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
- • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
- s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
- tee-meeting-agenda-10.8.26-cancellation.pdf\nDetails: https://www.oaklandc
- a.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/advocacy-committee-meeting-agenda-10.8.26-can
- cellation.pdf
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

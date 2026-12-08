@@ -27,26 +27,24 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-08072560-ebb6-4189-a9d0-7d9010256a29@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261202T100000
-DTEND;TZID=America/Los_Angeles:20261202T120000
-SUMMARY:Mayor's Commission on Aging
-LOCATION:Oakland City Hall - Hearing Room 1\, 150 Frank H. Ogawa pl\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:The Mayor’s Commission on Aging will convene to review ongoin
- g initiatives\, discuss new and continuing business\, receive updates from
-  City departments\, and hear public comment related to issues impacting ol
- der adults in Oakland.\nDocuments:\n• 12-02 MCOA Meeting Agenda: https:/
- /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
- mcoa/mcoa_december_2_2026_agenda_____2.pdf\nDetails: https://www.oaklandca
- .gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261202T173000
+DTEND;TZID=America/Los_Angeles:20261202T183000
+SUMMARY:Mayor's Commission on Aging – Executive Committee
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 4340 (4th Floor)\, 150 Frank H. O
+ gawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/agenda-for-special-executive-committee-12.01.26-final.pdf\nDetails
+ : https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02 MCOA Meeting Agenda"
- :https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/do
- cuments/mcoa/mcoa_december_2_2026_agenda_____2.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-special-executive-committee-12.01.
+ 26-final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Mayor's Commission on Aging
+DESCRIPTION:Mayor's Commission on Aging – Executive Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

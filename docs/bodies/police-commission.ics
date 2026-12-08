@@ -109,19 +109,25 @@ BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261112T173000
-DTEND;TZID=America/Los_Angeles:20261112T183000
-SUMMARY:CANCELLED: Police Commission – Advocacy Committee
-DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
- • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
- s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
- tee-meeting-agenda-11.12.26-cancellation.pdf\nDetails: https://www.oakland
- ca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261112T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Documents:\n• 11.12.26-OPC-Regular-Meeting-Agenda-11.12.26.fi
+ n.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission/a
+ gendas/11.12.26-opc-regular-meeting-agenda-11.12.26.fin.pdf\nJoin online: 
+ https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/advocacy-committee-meeting-agenda-11.12.26-ca
- ncellation.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.12.26-OPC-Regular-Meeti
+ ng-Agenda-11.12.26.fin.pdf":https://www.oaklandca.gov/files/assets/city/v/
+ 1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.f
+ in.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-f1ce5f94-a6c4-4776-8958-733537637251@oakland-feed
@@ -204,30 +210,6 @@ DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
  oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
  klandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Police Commission
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:web-0da3844e-0fd9-4f17-a5a1-0f05da1bf495@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261008T173000
-DTEND;TZID=America/Los_Angeles:20261008T220000
-SUMMARY:Police Commission
-LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Documents:\n• 10.8.26-OPC-Regular-Meeting-Agenda-10.8.26.pdf.
- fin.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission
- /agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.pdf.fin.pdf\nJoin onli
- ne: https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10.8.26-OPC-Regular-Meetin
- g-Agenda-10.8.26.pdf.fin.pdf":https://www.oaklandca.gov/files/assets/city/
- v/1/police-commission/agendas/10.8.26-opc-regular-meeting-agenda-10.8.26.p
- df.fin.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

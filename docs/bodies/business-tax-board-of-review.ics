@@ -27,37 +27,23 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T150000
-DTEND;TZID=America/Los_Angeles:20261216T170000
-SUMMARY:Business Tax Board of Review
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/4/public-meetings/planning-commission/2026/agenda-for-december-16-2
- 026-planning-commission-meeting.pdf\n• 2026 Planning Commission\, Commit
- tees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/fil
- es/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-commi
- ssion-committee-landmarks-board-meeting-calendar.pdf\n• 2027 Planning Co
- mmission\, Committees\, and Landmarks Board Meeting Calendar: https://www.
- oaklandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation
- -advisory-board/2026/2027-meeting-calendar-draft.pdf\nDetails: https://www
- .oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261216T133000
+DTEND;TZID=America/Los_Angeles:20261216T153000
+SUMMARY:Special Business Tax Board of Review
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/4/public-meetings/planning-commission/2026/age
- nda-for-december-16-2026-planning-commission-meeting.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
- ard/2026/2027-meeting-calendar-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
+ Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
+ 026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Business Tax Board of Review
+DESCRIPTION:Special Business Tax Board of Review
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
