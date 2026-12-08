@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-d7186e5e-70aa-4ca1-bf85-53d9477ea191@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261209T163000
+DTEND;TZID=America/Los_Angeles:20261209T183000
+SUMMARY:CANCELLED: Parks and Recreation Advisory Commission
+DESCRIPTION:Cancelled. DUE TO A LACK OF NOTICE\, THIS MEETING IS CANCELLED.
+  THE NEXT SCHEDULED SPECIAL PARKS AND RECREATION ADVISORY COMMISSION MEETI
+ NG WILL BE HELD AT A LATER DATE.\nDocuments:\n• Agenda: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advis
+ ory-commission/2026/final-dec.-2026-prac-packet.pdf\nDetails: https://www.
+ oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final-dec.-2026-prac-packet.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-b76b08af-dfa8-418c-84c3-89ad9925af48@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261116T163000

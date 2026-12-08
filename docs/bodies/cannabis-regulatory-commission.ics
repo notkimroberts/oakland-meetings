@@ -27,26 +27,23 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-2bd304f3-9acd-42c6-a18a-f24ae9b56233@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261203T183000
-DTEND;TZID=America/Los_Angeles:20261203T203000
-SUMMARY:Cannabis Regulatory Commission
-LOCATION:City Hall - Council Chambers\, 1 Frank H. Ogawa Plaza\, Oakland\, 
- CA\, 94612
-DESCRIPTION:Documents:\n• CRC-Agenda-Dec-Regular-Meeting-PACKET.pdf: http
- s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
- ts/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf\nJoin online: https:
- //us06web.zoom.us/j/83746265075\nDetails: https://www.oaklandca.gov/Govern
- ment/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261203T100000
+DTEND;TZID=America/Los_Angeles:20261203T130000
+SUMMARY:CANCELLED: Cannabis Regulatory Commission
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the Oakland Police and Fire Retiremen
+ t System (PFRS) Board of Administration is cancelled. The next meeting is 
+ scheduled for January 27\, 2027.\nDocuments:\n• 2026.11.25-12.02-12.30_C
+ ANCELLATION-NOTICE_PFRS.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-admi
+ nistration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Agenda-Dec-Regular-Mee
- ting-PACKET.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
- p-commissions/documents/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cannabis Regulatory Commission
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.11.25-12.02-12.30_CAN
+ CELLATION-NOTICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/oakland-police-amp-fire-retirement-system-board-of-admini
+ stration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1739a185-862f-4350-8052-14e7a6f18c38@oakland-feed
