@@ -498,8 +498,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9600@oakland-feed
-DTSTAMP:20261027T182739Z
-LAST-MODIFIED:20261027T182739Z
+DTSTAMP:20261209T204003Z
+LAST-MODIFIED:20261209T204003Z
 DTSTART;TZID=America/Los_Angeles:20261027T090000
 DTEND;TZID=America/Los_Angeles:20261027T110000
 SUMMARY:Special Finance & Management Committee
@@ -521,8 +521,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9601@oakland-feed
-DTSTAMP:20261028T161217Z
-LAST-MODIFIED:20261028T161217Z
+DTSTAMP:20261209T204100Z
+LAST-MODIFIED:20261209T204100Z
 DTSTART;TZID=America/Los_Angeles:20261027T113000
 DTEND;TZID=America/Los_Angeles:20261027T133000
 SUMMARY:Public Works And Transportation Committee
@@ -544,8 +544,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9602@oakland-feed
-DTSTAMP:20261027T213710Z
-LAST-MODIFIED:20261027T213710Z
+DTSTAMP:20261209T204153Z
+LAST-MODIFIED:20261209T204153Z
 DTSTART;TZID=America/Los_Angeles:20261027T133000
 DTEND;TZID=America/Los_Angeles:20261027T153000
 SUMMARY:Community & Economic Development Committee
@@ -567,8 +567,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9603@oakland-feed
-DTSTAMP:20261028T181101Z
-LAST-MODIFIED:20261028T181101Z
+DTSTAMP:20261209T204516Z
+LAST-MODIFIED:20261209T204516Z
 DTSTART;TZID=America/Los_Angeles:20261027T160000
 DTEND;TZID=America/Los_Angeles:20261027T180000
 SUMMARY:Life Enrichment Committee
@@ -590,8 +590,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9604@oakland-feed
-DTSTAMP:20261028T030243Z
-LAST-MODIFIED:20261028T030243Z
+DTSTAMP:20261209T204609Z
+LAST-MODIFIED:20261209T204609Z
 DTSTART;TZID=America/Los_Angeles:20261027T180000
 DTEND;TZID=America/Los_Angeles:20261027T200000
 SUMMARY:Public Safety Committee
@@ -731,8 +731,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9613@oakland-feed
-DTSTAMP:20261118T030116Z
-LAST-MODIFIED:20261118T030116Z
+DTSTAMP:20261209T204952Z
+LAST-MODIFIED:20261209T204952Z
 DTSTART;TZID=America/Los_Angeles:20261117T113000
 DTEND;TZID=America/Los_Angeles:20261117T133000
 SUMMARY:Special Public Works And Transportation Committee
@@ -754,8 +754,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9614@oakland-feed
-DTSTAMP:20261117T233751Z
-LAST-MODIFIED:20261117T233751Z
+DTSTAMP:20261209T205031Z
+LAST-MODIFIED:20261209T205031Z
 DTSTART;TZID=America/Los_Angeles:20261117T133000
 DTEND;TZID=America/Los_Angeles:20261117T153000
 SUMMARY:Special Community & Economic Development Committee
@@ -777,8 +777,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9615@oakland-feed
-DTSTAMP:20261118T025139Z
-LAST-MODIFIED:20261118T025139Z
+DTSTAMP:20261209T205128Z
+LAST-MODIFIED:20261209T205128Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Special Life Enrichment Committee
@@ -800,8 +800,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9616@oakland-feed
-DTSTAMP:20261118T172109Z
-LAST-MODIFIED:20261118T172109Z
+DTSTAMP:20261209T205247Z
+LAST-MODIFIED:20261209T205247Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Special Public Safety Committee
@@ -954,16 +954,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9626@oakland-feed
-DTSTAMP:20261204T225120Z
-LAST-MODIFIED:20261204T225120Z
+DTSTAMP:20261209T063522Z
+LAST-MODIFIED:20261209T063522Z
 DTSTART;TZID=America/Los_Angeles:20261208T093000
 DTEND;TZID=America/Los_Angeles:20261208T113000
 SUMMARY:Finance & Management Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9626_A__Finance___Management_Committee_26-12-08__Agenda.pdf\nDetails: http
- s://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15529D0E-
- EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+ 9626_A__Finance___Management_Committee_26-12-08__Agenda.pdf\nMinutes: http
+ s://oakland.legistar1.com/oakland/meetings/2026/12/9626_M__Finance___Manag
+ ement_Committee_26-12-08_Meeting_Minutes.pdf\nDetails: https://oakland.leg
+ istar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15529D0E-EFE8-4C09-817E-
+ CE554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9626&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
@@ -975,16 +977,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9627@oakland-feed
-DTSTAMP:20261204T224853Z
-LAST-MODIFIED:20261204T224853Z
+DTSTAMP:20261209T064717Z
+LAST-MODIFIED:20261209T064717Z
 DTSTART;TZID=America/Los_Angeles:20261208T113000
 DTEND;TZID=America/Los_Angeles:20261208T133000
 SUMMARY:Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nDetails: https://oakl
- and.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C0
- 9-817E-CE554309072E\nAgenda status: FINAL
+ 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nMinutes: https://oakl
+ and.legistar1.com/oakland/meetings/2026/12/9627_M___Public_Works_And_Trans
+ portation_Committee_26-12-08_Meeting_Minutes.pdf\nDetails: https://oakland
+ .legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C09-8
+ 17E-CE554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
@@ -996,16 +1000,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9628@oakland-feed
-DTSTAMP:20261204T224658Z
-LAST-MODIFIED:20261204T224658Z
+DTSTAMP:20261209T190531Z
+LAST-MODIFIED:20261209T190531Z
 DTSTART;TZID=America/Los_Angeles:20261208T133000
 DTEND;TZID=America/Los_Angeles:20261208T153000
 SUMMARY:Community & Economic Development Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9628_A__Community___Economic_Development_Committee_26-12-08__Agenda.pdf\nD
- etails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134
- &G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+ 9628_A__Community___Economic_Development_Committee_26-12-08__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/12/9628_M__Com
+ munity___Economic_Development_Committee_26-12-08_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9628&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
@@ -1017,16 +1023,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9629@oakland-feed
-DTSTAMP:20261204T224536Z
-LAST-MODIFIED:20261204T224536Z
+DTSTAMP:20261209T190232Z
+LAST-MODIFIED:20261209T190232Z
 DTSTART;TZID=America/Los_Angeles:20261208T160000
 DTEND;TZID=America/Los_Angeles:20261208T180000
 SUMMARY:Life Enrichment Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf\nDetails: https://o
- akland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15529D0E-EFE8-
- 4C09-817E-CE554309072E\nAgenda status: FINAL
+ 9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf\nMinutes: https://o
+ akland.legistar1.com/oakland/meetings/2026/12/9629_M__Life_Enrichment_Comm
+ ittee_26-12-08_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/
+ MeetingDetail.aspx?LEGID=9629&GID=134&G=15529D0E-EFE8-4C09-817E-CE55430907
+ 2E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
@@ -1038,16 +1046,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9630@oakland-feed
-DTSTAMP:20261204T015233Z
-LAST-MODIFIED:20261204T015233Z
+DTSTAMP:20261209T190114Z
+LAST-MODIFIED:20261209T190114Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Public Safety Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9630_A__Public_Safety_Committee_26-12-08__Agenda.pdf\nDetails: https://oak
- land.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15529D0E-EFE8-4C
- 09-817E-CE554309072E\nAgenda status: SUPPLEMENTAL
+ 9630_A__Public_Safety_Committee_26-12-08__Agenda.pdf\nMinutes: https://oak
+ land.legistar1.com/oakland/meetings/2026/12/9630_M__Public_Safety_Committe
+ e_26-12-08_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meet
+ ingDetail.aspx?LEGID=9630&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\n
+ Agenda status: SUPPLEMENTAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9630&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED

@@ -72,8 +72,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9601@oakland-feed
-DTSTAMP:20261028T161217Z
-LAST-MODIFIED:20261028T161217Z
+DTSTAMP:20261209T204100Z
+LAST-MODIFIED:20261209T204100Z
 DTSTART;TZID=America/Los_Angeles:20261027T113000
 DTEND;TZID=America/Los_Angeles:20261027T133000
 SUMMARY:Public Works And Transportation Committee
@@ -95,8 +95,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9613@oakland-feed
-DTSTAMP:20261118T030116Z
-LAST-MODIFIED:20261118T030116Z
+DTSTAMP:20261209T204952Z
+LAST-MODIFIED:20261209T204952Z
 DTSTART;TZID=America/Los_Angeles:20261117T113000
 DTEND;TZID=America/Los_Angeles:20261117T133000
 SUMMARY:Special Public Works And Transportation Committee
@@ -118,16 +118,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9627@oakland-feed
-DTSTAMP:20261204T224853Z
-LAST-MODIFIED:20261204T224853Z
+DTSTAMP:20261209T064717Z
+LAST-MODIFIED:20261209T064717Z
 DTSTART;TZID=America/Los_Angeles:20261208T113000
 DTEND;TZID=America/Los_Angeles:20261208T133000
 SUMMARY:Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nDetails: https://oakl
- and.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C0
- 9-817E-CE554309072E\nAgenda status: FINAL
+ 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nMinutes: https://oakl
+ and.legistar1.com/oakland/meetings/2026/12/9627_M___Public_Works_And_Trans
+ portation_Committee_26-12-08_Meeting_Minutes.pdf\nDetails: https://oakland
+ .legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C09-8
+ 17E-CE554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED

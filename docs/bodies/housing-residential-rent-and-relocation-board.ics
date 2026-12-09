@@ -27,25 +27,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-062e55e8-01f5-44fd-8700-df410b4c8d44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261112T180000
-DTEND;TZID=America/Los_Angeles:20261112T210000
-SUMMARY:Housing\, Residential Rent and Relocation Board
-LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
- nd\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
- dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
- et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261112T153000
+DTEND;TZID=America/Los_Angeles:20261112T173000
+SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board – BPAC
+  Infrastructure Committee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
+ possible special meeting of the BPAC Infrastructure Committee on November 
+ 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on t
+ he first Thursday of every other month (beginning in January) from 3:30 PM
+  to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agend
+ as/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
- ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
- ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Housing\, Residential Rent and Relocation Board
-TRIGGER:-PT10M
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-622d3365-c912-480f-b43f-9963e5c62304@oakland-feed
