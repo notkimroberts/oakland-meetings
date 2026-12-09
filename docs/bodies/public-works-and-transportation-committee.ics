@@ -25,26 +25,90 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-mtg-1460146@oakland-feed
-DTSTAMP:20260101T000000Z
+UID:legistar-oakland-9581@oakland-feed
+DTSTAMP:20261014T002950Z
+LAST-MODIFIED:20261014T002950Z
+DTSTART;TZID=America/Los_Angeles:20260922T113000
+DTEND;TZID=America/Los_Angeles:20260922T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 581_A___Public_Works_And_Transportation_Committee_26-09-22__Agenda.pdf\nMi
+ nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9581_M___Publ
+ ic_Works_And_Transportation_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
+ s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9581&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9592@oakland-feed
+DTSTAMP:20261027T211022Z
+LAST-MODIFIED:20261027T211022Z
+DTSTART;TZID=America/Los_Angeles:20261013T113000
+DTEND;TZID=America/Los_Angeles:20261013T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9592_A___Public_Works_And_Transportation_Committee_26-10-13__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9592_M___Pu
+ blic_Works_And_Transportation_Committee_26-10-13_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9592&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9601@oakland-feed
+DTSTAMP:20261028T161217Z
+LAST-MODIFIED:20261028T161217Z
+DTSTART;TZID=America/Los_Angeles:20261027T113000
+DTEND;TZID=America/Los_Angeles:20261027T133000
+SUMMARY:Public Works And Transportation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9601_A___Public_Works_And_Transportation_Committee_26-10-27__Agenda.pdf\nM
+ inutes: https://oakland.legistar1.com/oakland/meetings/2026/10/9601_M___Pu
+ blic_Works_And_Transportation_Committee_26-10-27_Meeting_Minutes.pdf\nDeta
+ ils: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=
+ 15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9601&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Public Works And Transportation Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9613@oakland-feed
+DTSTAMP:20261118T030116Z
+LAST-MODIFIED:20261118T030116Z
 DTSTART;TZID=America/Los_Angeles:20261117T113000
 DTEND;TZID=America/Los_Angeles:20261117T133000
 SUMMARY:Special Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1460146&GUID=A1F5F728-96D9-40C6
- -9DF5-C544F741FDD2\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741FDD2&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460146&GUID=A1F5F72
- 8-96D9-40C6-9DF5-C544F741FDD2&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741F
- DD2
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1460146&GUID=A1F5F728-96D9-40C6-9DF5-C544F741
- FDD2
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9613_A___Special_Public_Works_And_Transportation_Committee_26-11-17__Agend
+ a.pdf\nMinutes: https://oakland.legistar1.com/oakland/meetings/2026/11/961
+ 3_M___Special_Public_Works_And_Transportation_Committee_26-11-17_Meeting_M
+ inutes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID
+ =9613&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9613&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -53,82 +117,19 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-mtg-1455303@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261027T113000
-DTEND;TZID=America/Los_Angeles:20261027T133000
+UID:legistar-oakland-9627@oakland-feed
+DTSTAMP:20261204T224853Z
+LAST-MODIFIED:20261204T224853Z
+DTSTART;TZID=America/Los_Angeles:20261208T113000
+DTEND;TZID=America/Los_Angeles:20261208T133000
 SUMMARY:Public Works And Transportation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1455303&GUID=229D3597-B877-4D5F
- -824F-92FDD1D2DD0F\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455303&GUID=229D359
- 7-B877-4D5F-824F-92FDD1D2DD0F&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2D
- D0F
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1455303&GUID=229D3597-B877-4D5F-824F-92FDD1D2
- DD0F
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Public Works And Transportation Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1449214@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261013T113000
-DTEND;TZID=America/Los_Angeles:20261013T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1449214&GUID=9239A309-0402-447A
- -B06F-9CE254A700C5\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A700C5&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449214&GUID=9239A30
- 9-0402-447A-B06F-9CE254A700C5&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A70
- 0C5
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1449214&GUID=9239A309-0402-447A-B06F-9CE254A7
- 00C5
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Public Works And Transportation Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1437472@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20260922T113000
-DTEND;TZID=America/Los_Angeles:20260922T133000
-SUMMARY:Public Works And Transportation Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1437472&GUID=F323C8B8-7C35-4A43
- -88D3-7B0F000D9DFF\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9DFF&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437472&GUID=F323C8B
- 8-7C35-4A43-88D3-7B0F000D9DFF&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D9
- DFF
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1437472&GUID=F323C8B8-7C35-4A43-88D3-7B0F000D
- 9DFF
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9627_A__Public_Works_Committee_26-12-08__Agenda.pdf\nDetails: https://oakl
+ and.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15529D0E-EFE8-4C0
+ 9-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9627&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

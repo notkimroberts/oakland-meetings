@@ -25,21 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-mtg-1467585@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261208T160000
-DTEND;TZID=America/Los_Angeles:20261208T180000
+UID:legistar-oakland-9583@oakland-feed
+DTSTAMP:20261028T020240Z
+LAST-MODIFIED:20261028T020240Z
+DTSTART;TZID=America/Los_Angeles:20260922T160000
+DTEND;TZID=America/Los_Angeles:20260922T180000
 SUMMARY:Life Enrichment Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1467585&GUID=A63B68F3-F7E9-49B3-8A2E-0F52AD668653\nDetails: https:/
- /oakland.legistar.com/MeetingDetail.aspx?ID=1467585&GUID=A63B68F3-F7E9-49B
- 3-8A2E-0F52AD668653&Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1467585&GUID=A63B68F
- 3-F7E9-49B3-8A2E-0F52AD668653&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1467585&GUID=A63B68F3-F7E9-49B3-8A2E-0F52AD668
- 653
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 583_A__Life_Enrichment_Committee_26-09-22__Agenda.pdf\nMinutes: https://oa
+ kland.legistar1.com/oakland/meetings/2026/9/9583_M__Life_Enrichment_Commit
+ tee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Me
+ etingDetail.aspx?LEGID=9583&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E
+ \nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9583&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -48,26 +48,62 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-mtg-1460148@oakland-feed
-DTSTAMP:20260101T000000Z
+UID:legistar-oakland-9594@oakland-feed
+DTSTAMP:20261005T161101Z
+LAST-MODIFIED:20261005T161101Z
+DTSTART;TZID=America/Los_Angeles:20261013T160000
+DTEND;TZID=America/Los_Angeles:20261013T180000
+SUMMARY:Life Enrichment Committee - CANCELLED
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:This Meeting Has Been Cancelled. The Next Regularly Scheduled L
+ ife Enrichment Committee Meeting Is Scheduled To Be Held On Tuesday\, Octo
+ ber 27\, 2026 At 4:00 P.M.\nAgenda: https://oakland.legistar1.com/oakland/
+ meetings/2026/10/9594_A__Life_Enrichment_Committee_-_CANCELLED_26-10-13__A
+ genda.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=
+ 9594&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9594&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9603@oakland-feed
+DTSTAMP:20261028T181101Z
+LAST-MODIFIED:20261028T181101Z
+DTSTART;TZID=America/Los_Angeles:20261027T160000
+DTEND;TZID=America/Los_Angeles:20261027T180000
+SUMMARY:Life Enrichment Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9603_A__Life_Enrichment_Committee_26-10-27__Agenda.pdf\nMinutes: https://o
+ akland.legistar1.com/oakland/meetings/2026/10/9603_M__Life_Enrichment_Comm
+ ittee_26-10-27_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/
+ MeetingDetail.aspx?LEGID=9603&GID=134&G=15529D0E-EFE8-4C09-817E-CE55430907
+ 2E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9603&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9615@oakland-feed
+DTSTAMP:20261118T025139Z
+LAST-MODIFIED:20261118T025139Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Special Life Enrichment Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F7CD1\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1460148&GUID=AC9F00DD-B5E9-4A92
- -806C-1521A16F7CD1\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F7CD1&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1460148&GUID=AC9F00D
- D-B5E9-4A92-806C-1521A16F7CD1&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F7
- CD1
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1460148&GUID=AC9F00DD-B5E9-4A92-806C-1521A16F
- 7CD1
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/11/
+ 9615_A__Special_Life_Enrichment_Committee_26-11-17__Agenda.pdf\nMinutes: h
+ ttps://oakland.legistar1.com/oakland/meetings/2026/11/9615_M__Special_Life
+ _Enrichment_Committee_26-11-17_Meeting_Minutes.pdf\nDetails: https://oakla
+ nd.legistar.com/MeetingDetail.aspx?LEGID=9615&GID=134&G=15529D0E-EFE8-4C09
+ -817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9615&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -76,74 +112,19 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:legistar-mtg-1455305@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261027T160000
-DTEND;TZID=America/Los_Angeles:20261027T180000
+UID:legistar-oakland-9629@oakland-feed
+DTSTAMP:20261204T224536Z
+LAST-MODIFIED:20261204T224536Z
+DTSTART;TZID=America/Los_Angeles:20261208T160000
+DTEND;TZID=America/Los_Angeles:20261208T180000
 SUMMARY:Life Enrichment Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A0768\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1455305&GUID=DF24E4DF-AE29-42E1
- -B50A-9D8E724A0768\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A0768&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1455305&GUID=DF24E4D
- F-AE29-42E1-B50A-9D8E724A0768&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A0
- 768
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1455305&GUID=DF24E4DF-AE29-42E1-B50A-9D8E724A
- 0768
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Life Enrichment Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1449216@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261013T160000
-DTEND;TZID=America/Los_Angeles:20261013T180000
-SUMMARY:Life Enrichment Committee - CANCELLED
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:This Meeting Has Been Cancelled. The Next Regularly Scheduled L
- ife Enrichment Committee Meeting Is Scheduled To Be Held On Tuesday\, Octo
- ber 27\, 2026 At 4:00 P.M.\nDocuments:\n• Agenda: https://oakland.legist
- ar.com/View.ashx?M=A&ID=1449216&GUID=7F16391A-4AF1-4B89-AC6B-E154A2244F06\
- nDetails: https://oakland.legistar.com/MeetingDetail.aspx?ID=1449216&GUID=
- 7F16391A-4AF1-4B89-AC6B-E154A2244F06&Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1449216&GUID=7F16391
- A-4AF1-4B89-AC6B-E154A2244F06&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1449216&GUID=7F16391A-4AF1-4B89-AC6B-E154A2244
- F06
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1437474@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20260922T160000
-DTEND;TZID=America/Los_Angeles:20260922T180000
-SUMMARY:Life Enrichment Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD5705BB\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1437474&GUID=FEA742E2-45BE-445F
- -B244-2677BD5705BB\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD5705BB&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437474&GUID=FEA742E
- 2-45BE-445F-B244-2677BD5705BB&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD570
- 5BB
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1437474&GUID=FEA742E2-45BE-445F-B244-2677BD57
- 05BB
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf\nDetails: https://o
+ akland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15529D0E-EFE8-
+ 4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9629&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

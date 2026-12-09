@@ -26,142 +26,128 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-mtg-1469621@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261215T153000
-DTEND;TZID=America/Los_Angeles:20261215T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1469621&GUID=7F3D9E97-8F50-4FBF-BE7C-A93FE778FE35\nDetails: https:/
- /oakland.legistar.com/MeetingDetail.aspx?ID=1469621&GUID=7F3D9E97-8F50-4FB
- F-BE7C-A93FE778FE35&Options=info|&Search=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1469621&GUID=7F3D9E9
- 7-8F50-4FBF-BE7C-A93FE778FE35&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1469621&GUID=7F3D9E97-8F50-4FBF-BE7C-A93FE778F
- E35
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
- y and the City Council
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1466546@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261201T153000
-DTEND;TZID=America/Los_Angeles:20261201T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1466546&GUID=A9967A3E-E1A0-45E6
- -AF77-6123DD1EB369\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1466546&GUID=A9967A3
- E-E1A0-45E6-AF77-6123DD1EB369&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB
- 369
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1466546&GUID=A9967A3E-E1A0-45E6-AF77-6123DD1E
- B369
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
- y and the City Council
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1452835@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261020T153000
-DTEND;TZID=America/Los_Angeles:20261020T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E86705C05\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1452835&GUID=B12AC0D6-3AC0-45C4
- -A84B-CF0E86705C05\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E86705C05&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1452835&GUID=B12AC0D
- 6-3AC0-45C4-A84B-CF0E86705C05&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E86705
- C05
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1452835&GUID=B12AC0D6-3AC0-45C4-A84B-CF0E8670
- 5C05
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
- y and the City Council
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1447149@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261006T153000
-DTEND;TZID=America/Los_Angeles:20261006T173000
-SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
- d the City Council
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74DFD9\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1447149&GUID=C9C0EC3E-F367-48AF
- -9AAA-FD8B5A74DFD9\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74DFD9&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1447149&GUID=C9C0EC3
- E-F367-48AF-9AAA-FD8B5A74DFD9&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74D
- FD9
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1447149&GUID=C9C0EC3E-F367-48AF-9AAA-FD8B5A74
- DFD9
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
- y and the City Council
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:legistar-mtg-1437469@oakland-feed
-DTSTAMP:20260101T000000Z
+UID:legistar-oakland-9578@oakland-feed
+DTSTAMP:20261007T023124Z
+LAST-MODIFIED:20261007T023124Z
 DTSTART;TZID=America/Los_Angeles:20260915T153000
 DTEND;TZID=America/Los_Angeles:20260915T173000
 SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
  d the City Council
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Documents:\n• Agenda: https://oakland.legistar.com/View.ashx?
- M=A&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2D2A1\n• Minutes: htt
- ps://oakland.legistar.com/View.ashx?M=M&ID=1437469&GUID=7E49A93B-06B7-41C8
- -A5A6-5D200FF2D2A1\nDetails: https://oakland.legistar.com/MeetingDetail.as
- px?ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2D2A1&Options=info|&Sear
- ch=
-URL:https://oakland.legistar.com/MeetingDetail.aspx?ID=1437469&GUID=7E49A93
- B-06B7-41C8-A5A6-5D200FF2D2A1&Options=info|&Search=
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://oakland.le
- gistar.com/View.ashx?M=A&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2D
- 2A1
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://oakland.l
- egistar.com/View.ashx?M=M&ID=1437469&GUID=7E49A93B-06B7-41C8-A5A6-5D200FF2
- D2A1
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
+ 578_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_a
+ nd_the_City_Council_26-09-15__Agenda.pdf\nMinutes: https://oakland.legista
+ r1.com/oakland/meetings/2026/9/9578_M___Concurrent_Meeting_of_the_Oakland_
+ Redevelopment_Successor_Agency_and_the_City_Council_26-09-15_Meeting_Minut
+ es.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=957
+ 8&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: SUPPLEMEN
+ TAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9578&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9589@oakland-feed
+DTSTAMP:20261009T213324Z
+LAST-MODIFIED:20261009T213324Z
+DTSTART;TZID=America/Los_Angeles:20261006T153000
+DTEND;TZID=America/Los_Angeles:20261006T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9589_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
+ and_the_City_Council_26-10-06__Agenda.pdf\nMinutes: https://oakland.legist
+ ar1.com/oakland/meetings/2026/10/9589_M___Concurrent_Meeting_of_the_Oaklan
+ d_Redevelopment_Successor_Agency_and_the_City_Council_26-10-06_Meeting_Min
+ utes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9
+ 589&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9589&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9597@oakland-feed
+DTSTAMP:20261022T231607Z
+LAST-MODIFIED:20261022T231607Z
+DTSTART;TZID=America/Los_Angeles:20261020T153000
+DTEND;TZID=America/Los_Angeles:20261020T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/10/
+ 9597_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
+ and_the_City_Council_26-10-20__Agenda.pdf\nMinutes: https://oakland.legist
+ ar1.com/oakland/meetings/2026/10/9597_M___Concurrent_Meeting_of_the_Oaklan
+ d_Redevelopment_Successor_Agency_and_the_City_Council_26-10-20_Meeting_Min
+ utes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9
+ 597&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: SUPPLEM
+ ENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9597&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9622@oakland-feed
+DTSTAMP:20261202T165353Z
+LAST-MODIFIED:20261202T165353Z
+DTSTART;TZID=America/Los_Angeles:20261201T153000
+DTEND;TZID=America/Los_Angeles:20261201T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9622_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
+ and_the_City_Council_26-12-01__Agenda.pdf\nMinutes: https://oakland.legist
+ ar1.com/oakland/meetings/2026/12/9622_M___Concurrent_Meeting_of_the_Oaklan
+ d_Redevelopment_Successor_Agency_and_the_City_Council_26-12-01_Meeting_Min
+ utes.pdf\nDetails: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9
+ 622&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: SUPPLEM
+ ENTAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9622&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9632@oakland-feed
+DTSTAMP:20261204T223929Z
+LAST-MODIFIED:20261204T223929Z
+DTSTART;TZID=America/Los_Angeles:20261215T153000
+DTEND;TZID=America/Los_Angeles:20261215T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
+ and_the_City_Council_26-12-15__Agenda.pdf\nDetails: https://oakland.legist
+ ar.com/MeetingDetail.aspx?LEGID=9632&GID=134&G=15529D0E-EFE8-4C09-817E-CE5
+ 54309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9632&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
