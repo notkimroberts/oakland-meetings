@@ -100,28 +100,4 @@ DESCRIPTION:Mayor's Commission on Persons with Disabilities
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261010T100000
-DTEND;TZID=America/Los_Angeles:20261010T140000
-SUMMARY:Special Mayor's Commission on Persons with Disabilities
-LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/boards-amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda
- -package-special-retreat-october-10-2026.pdf\nJoin online: https://us02web
- .zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meet
- ings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
- s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Mayor's Commission on Persons with Disabilities
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

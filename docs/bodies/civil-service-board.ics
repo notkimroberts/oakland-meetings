@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-0ff9a876-bfac-4e8b-b0c7-8ce99c2a7eaf@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T173000
+DTEND;TZID=America/Los_Angeles:20261217T193000
+SUMMARY:CANCELLED: Civil Service Board
+DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• dec-17-26-canceled
+ -meeting.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-c
+ ommissions/documents/csb/csb-agendas/dec-17-26-canceled-meeting.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="dec-17-26-canceled-meeting
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/csb/csb-agendas/dec-17-26-canceled-meeting.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-b192a28e-3cca-42f1-aa67-1913dbe58c62@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000

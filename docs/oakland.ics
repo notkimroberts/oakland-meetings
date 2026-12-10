@@ -1069,8 +1069,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9631@oakland-feed
-DTSTAMP:20261204T221401Z
-LAST-MODIFIED:20261204T221401Z
+DTSTAMP:20261209T233032Z
+LAST-MODIFIED:20261209T233032Z
 DTSTART;TZID=America/Los_Angeles:20261210T103000
 DTEND;TZID=America/Los_Angeles:20261210T123000
 SUMMARY:Rules & Legislation Committee
@@ -1269,6 +1269,22 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:web-0ff9a876-bfac-4e8b-b0c7-8ce99c2a7eaf@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T173000
+DTEND;TZID=America/Los_Angeles:20261217T193000
+SUMMARY:CANCELLED: Civil Service Board
+DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• dec-17-26-canceled
+ -meeting.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-c
+ ommissions/documents/csb/csb-agendas/dec-17-26-canceled-meeting.pdf\nDetai
+ ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="dec-17-26-canceled-meeting
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissio
+ ns/documents/csb/csb-agendas/dec-17-26-canceled-meeting.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-aaa19f79-2b69-4fbe-8740-a8a180fc5107@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261216T170000
@@ -1409,6 +1425,25 @@ ACTION:DISPLAY
 DESCRIPTION:Police Commission
 TRIGGER:-PT10M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:web-cca26aa1-b1be-4523-ac43-47a955323e5b@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261210T173000
+DTEND;TZID=America/Los_Angeles:20261210T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Advocacy Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
+ • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
+ tee-meeting-agenda-12.10.26-cancellation.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/advocacy-committee-meeting-agenda-12.10.26-ca
+ ncellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-129d31c5-5b15-415e-83f3-c20dc75ff52b@oakland-feed
@@ -2593,20 +2628,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-062e55e8-01f5-44fd-8700-df410b4c8d44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261112T153000
-DTEND;TZID=America/Los_Angeles:20261112T173000
-SUMMARY:CANCELLED: Housing\, Residential Rent and Relocation Board – BPAC
-  Infrastructure Committee
-LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
-  Oakland\, CA\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
- possible special meeting of the BPAC Infrastructure Committee on November 
- 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on t
- he first Thursday of every other month (beginning in January) from 3:30 PM
-  to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agend
- as/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261112T180000
+DTEND;TZID=America/Los_Angeles:20261112T210000
+SUMMARY:Housing\, Residential Rent and Relocation Board
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakla
+ nd\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda - November 12\, 2026: https://www.oaklan
+ dca.gov/files/assets/city/v/1/housing-comm-dev/documents/hrrrb-agenda-pack
+ et-full-board-regular-meeting-november-12-2026.pdf\nDetails: https://www.o
+ aklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda - November 12, 2026
+ ":https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documen
+ ts/hrrrb-agenda-packet-full-board-regular-meeting-november-12-2026.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Housing\, Residential Rent and Relocation Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
@@ -3755,54 +3795,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-c63f755c-36c4-47d6-9810-e9d2d8a04a78@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261012T150000
-DTEND;TZID=America/Los_Angeles:20261012T170000
-SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
- City of Oakland Planning Commission Committee
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+DTSTART;TZID=America/Los_Angeles:20261012T173000
+DTEND;TZID=America/Los_Angeles:20261012T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
- ctober 14\, 2026\, City of Oakland Planning Commission Committee meeting h
- as been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION 
- COMMITTEE MEETING: October 28\, 2026\nDocuments:\n• Agenda: https://www.
- oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc
- -cmte-cancellation-notices/2026/10.14.2026-pc-cmte-cancellation-notice.pdf
- \n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeting 
- Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
- ssions/documents/pc/2026-planning-commission-committee-landmarks-board-mee
- ting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-
- Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
- cancellation-notices/2026/10.14.2026-pc-cmte-cancellation-notice.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:web-db12e269-c5b2-419e-8290-ed88bf0ce22e@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261010T100000
-DTEND;TZID=America/Los_Angeles:20261010T140000
-SUMMARY:Special Mayor's Commission on Persons with Disabilities
-LOCATION:City Hall\, Hearing Room 3\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/boards-amp-commissions/documents/mcpd/agendas-minutes/mcpd-agenda
- -package-special-retreat-october-10-2026.pdf\nJoin online: https://us02web
- .zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meet
- ings-Agendas/Public-Meetings
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/administering-board-agenda-10.12.26-final.pdf\nDetails: https://ww
+ w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/mcpd/agenda
- s-minutes/mcpd-agenda-package-special-retreat-october-10-2026.pdf
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/administering-board-agenda-10.12.26-final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Mayor's Commission on Persons with Disabilities
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
