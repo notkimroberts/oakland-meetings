@@ -121,31 +121,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-2efce907-f34b-4a47-87ef-496169964cfb@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261028T150000
-DTEND;TZID=America/Los_Angeles:20261028T170000
-SUMMARY:CANCELLED: Planning Commission Committee
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
- 2
-DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The O
- ctober 28\, 2026\, City of Oakland Planning Commission Committee meeting h
- as been canceled due to lack of quorum. NEXT SCHEDULED PLANNING COMMISSION
-  COMMITTEE MEETING: November 25\, 2026\nDocuments:\n• Agenda: https://ww
- w.oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/
- pc-cmte-cancellation-notices/2026/october-28_pc-cmte-cancellation-notice_.
- pdf\n• 2026 Planning Commission\, Committees\, and Landmarks Board Meeti
- ng Calendar: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-co
- mmissions/documents/pc/2026-planning-commission-committee-landmarks-board-
- meeting-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meetin
- gs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261028T110000
+DTEND;TZID=America/Los_Angeles:20261028T130000
+SUMMARY:Planning Commission Committee
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The meeting of the Oakland Police and Fire Retirement System (P
+ FRS) Board of Administration is scheduled to take place Wednesday\, Octobe
+ r 28\, 2026.\nDocuments:\n• 2026.10.28_SPECIAL-BOARD_AGENDA-PACKET_PFRS_
+ FINAL.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings
+ /oakland-police-amp-fire-retirement-system-board-of-administration/2026/20
+ 26.10.28_special-board_agenda-packet_pfrs_final.pdf\nJoin online: https://
+ us02web.zoom.us/j/82880493983\nDetails: https://www.oaklandca.gov/Governme
+ nt/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
- cancellation-notices/2026/october-28_pc-cmte-cancellation-notice_.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
- commission-committee-landmarks-board-meeting-calendar.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.10.28_SPECIAL-BOARD_A
+ GENDA-PACKET_PFRS_FINAL.pdf":https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-police-amp-fire-retirement-system-board-of-admi
+ nistration/2026/2026.10.28_special-board_agenda-packet_pfrs_final.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Planning Commission Committee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-1e275e78-2792-4bc1-8fdd-2a7cd60d0c3a@oakland-feed

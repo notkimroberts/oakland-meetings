@@ -51,4 +51,28 @@ DESCRIPTION:Special Concurrent Meeting of the Oakland Redevelopment Success
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9636@oakland-feed
+DTSTAMP:20261211T183312Z
+LAST-MODIFIED:20261211T183312Z
+DTSTART;TZID=America/Los_Angeles:20261215T123000
+DTEND;TZID=America/Los_Angeles:20261215T143000
+SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
+ gency/City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
+ 9636_A_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_A
+ gency_City_Council_26-12-15__Agenda.pdf\nDetails: https://oakland.legistar
+ .com/MeetingDetail.aspx?LEGID=9636&GID=134&G=15529D0E-EFE8-4C09-817E-CE554
+ 309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9636&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Concurrent Meeting of the Oakland Redevelopment Success
+ or Agency/City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

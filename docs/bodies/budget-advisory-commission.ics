@@ -81,21 +81,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261014T153000
-DTEND;TZID=America/Los_Angeles:20261014T170000
+DTSTART;TZID=America/Los_Angeles:20261014T180000
+DTEND;TZID=America/Los_Angeles:20261014T200000
 SUMMARY:Budget Advisory Commission
-LOCATION:Oakland City Hall - Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oak
- land\, CA\, 94612
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/head-start-advisory-board/2026/updated-final-head
- -start-advisory-board-meeting-agenda-packet-october-15-2026-2.pdf\nJoin on
- line: https://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandc
- a.gov/Government/Meetings-Agendas/Public-Meetings
+ city/v/2/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
+ 0-14-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meet
+ ings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
- 26/updated-final-head-start-advisory-board-meeting-agenda-packet-october-1
- 5-2026-2.pdf
+ dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
+ 026/agenda/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

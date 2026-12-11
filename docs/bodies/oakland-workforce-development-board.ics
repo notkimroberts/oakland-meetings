@@ -27,25 +27,23 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-beccad72-6c21-4996-96ff-6e259dbb3981@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261113T090000
-DTEND;TZID=America/Los_Angeles:20261113T110000
-SUMMARY:Special Oakland Workforce Development Board
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:Documents:\n• SPECIAL-OAKLAND-WORKFORCE-DEVELOPMENT-BOARD-MEE
- TING-AGENDA-PACKET-11-13-2026.pdf: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/oakland-workforce-development-board/special-oakla
- nd-workforce-development-board-meeting-agenda-packet-11-13-2026.pdf\nDetai
- ls: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261113T163000
+DTEND;TZID=America/Los_Angeles:20261113T183000
+SUMMARY:Oakland Workforce Development Board
+DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
+ RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
+ e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
+ ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
+ /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="SPECIAL-OAKLAND-WORKFORCE-
- DEVELOPMENT-BOARD-MEETING-AGENDA-PACKET-11-13-2026.pdf":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/oakland-workforce-developmen
- t-board/special-oakland-workforce-development-board-meeting-agenda-packet-
- 11-13-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Oakland Workforce Development Board
+DESCRIPTION:Oakland Workforce Development Board
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

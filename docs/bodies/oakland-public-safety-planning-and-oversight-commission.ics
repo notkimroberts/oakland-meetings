@@ -28,58 +28,61 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-661dd003-ea04-429c-9e49-6b32c7629423@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T180000
-DTEND;TZID=America/Los_Angeles:20261116T210000
-SUMMARY:Special Oakland Public Safety Planning and Oversight Commission
-LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
- kland\, CA\, 94612
-DESCRIPTION:Documents:\n• OPSPOC-SPECIAL-Meeting-Agenda-Materials-for-11-
- 16-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetin
- gs/oakland-public-safety-planning-and-oversight-commission/2026-attachment
- s/opspoc-special-meeting-agenda-materials-for-11-16-2026.pdf\n• OFD-Upda
- ted-Measure-NN-Spending-Plan.pdf: https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
- ssion/2026-attachments/november-2026/ofd-updated-measure-nn-spending-plan.
- pdf\nJoin online: https://us06web.zoom.us/j/82139474544\nDetails: https://
- www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261116T163000
+DTEND;TZID=America/Los_Angeles:20261116T183000
+SUMMARY:Oakland Public Safety Planning and Oversight Commission
+DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
+ RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
+ e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
+ ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
+ /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPSPOC-SPECIAL-Meeting-Age
- nda-Materials-for-11-16-2026.pdf":https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
- ssion/2026-attachments/opspoc-special-meeting-agenda-materials-for-11-16-2
- 026.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
- nding-Plan.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-mee
- tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
- ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Oakland Public Safety Planning and Oversight Commission
+DESCRIPTION:Oakland Public Safety Planning and Oversight Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3008c4a9-4850-41b7-aabf-146f1fa5f831@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261019T173000
-DTEND;TZID=America/Los_Angeles:20261019T193000
+DTSTART;TZID=America/Los_Angeles:20261019T180000
+DTEND;TZID=America/Los_Angeles:20261019T210000
 SUMMARY:Oakland Public Safety Planning and Oversight Commission
-LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
- les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
- 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
- /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
+LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
+ kland\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
+ versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
+ /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
+ -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
+ //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
+ afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
+ budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
+ AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
+ akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
+ tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
+ https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
- /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
- oyc/oyc-agenda10.19.26[posting].pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
- ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
- 26-oyc-minutes[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
+ Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
+ -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
+ c-safety-planning-and-oversight-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
+ 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
+ land-public-safety-planning-and-oversight-commission/2026-attachments/octo
+ ber-2026/opd-budget-update-19-oct-26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
+ sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
+ -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

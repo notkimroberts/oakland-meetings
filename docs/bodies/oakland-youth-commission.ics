@@ -59,26 +59,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-c6049a8d-0426-41dc-b674-8f73fad5c4cc@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T173000
-DTEND;TZID=America/Los_Angeles:20261116T193000
+DTSTART;TZID=America/Los_Angeles:20261116T163000
+DTEND;TZID=America/Los_Angeles:20261116T183000
 SUMMARY:Oakland Youth Commission
-LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda Packet: https://www.oaklandca.gov/files/
- assets/city/v/1/public-meetings/oakland-youth-commission/2026/oyc-agenda11
- .16.26[posting].pdf\n• 2026-11-16 - Oakland Youth Commission Meeting Min
- utes: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakl
- and-youth-commission/2026/2026-11-16-oakland-youth-commission-meeting-minu
- tes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pu
- blic-Meetings
+DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
+ RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
+ e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
+ ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
+ /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda Packet":https://www
- .oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commiss
- ion/2026/oyc-agenda11.16.26[posting].pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-11-16 - Oakland Youth
-  Commission Meeting Minutes":https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-youth-commission/2026/2026-11-16-oakland-youth-
- commission-meeting-minutes.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
