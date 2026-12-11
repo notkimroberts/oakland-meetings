@@ -210,16 +210,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9631@oakland-feed
-DTSTAMP:20261209T233032Z
-LAST-MODIFIED:20261209T233032Z
+DTSTAMP:20261210T233447Z
+LAST-MODIFIED:20261210T233447Z
 DTSTART;TZID=America/Los_Angeles:20261210T103000
 DTEND;TZID=America/Los_Angeles:20261210T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+ 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/12/9631_M__Rules___Legislat
+ ion_Committee_26-12-10_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED

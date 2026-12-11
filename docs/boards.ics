@@ -264,6 +264,29 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:web-20873fda-8ffc-4dda-bb12-93726c74c8f6@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261214T173000
+DTEND;TZID=America/Los_Angeles:20261214T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/abm-agenda-12.14.26-final.pdf\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/abm-agenda-12.14.26-final.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
@@ -2284,25 +2307,27 @@ BEGIN:VEVENT
 UID:web-af09a49e-59a4-4919-8b8f-c12a6ce3c672@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261022T173000
-DTEND;TZID=America/Los_Angeles:20261022T183000
-SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
- ommittee
-LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+DTEND;TZID=America/Los_Angeles:20261022T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
  and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
- ip/2026/agenda-for-executive-committee-10.22.26-final.pdf\nDetails: https:
- //www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-for-executive-committee-10.22.26-final
- .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
- ve Committee
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -2341,20 +2366,29 @@ BEGIN:VEVENT
 UID:web-12b8b04a-1110-4e5e-b438-213c24932970@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261021T173000
-DTEND;TZID=America/Los_Angeles:20261021T183000
-SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
- Program Planning Committee
-DESCRIPTION:Cancelled. Program Planning Committee Meeting (Canceled)\nDocum
- ents:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/alameda-county-oakland-community-action-partnership/2026/agenda-p
- rogram-planning-committee-meeting-10.21.-26-cancellation.pdf\nDetails: htt
- ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261021T193000
+SUMMARY:Alameda County-Oakland Community Action Partnership
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-program-planning-committee-meeting-10.
- 21.-26-cancellation.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alameda County-Oakland Community Action Partnership
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-afa2235d-3968-493c-9cba-225b768f86e3@oakland-feed
@@ -2409,38 +2443,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3008c4a9-4850-41b7-aabf-146f1fa5f831@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261019T180000
-DTEND;TZID=America/Los_Angeles:20261019T210000
+DTSTART;TZID=America/Los_Angeles:20261019T173000
+DTEND;TZID=America/Los_Angeles:20261019T193000
 SUMMARY:Oakland Public Safety Planning and Oversight Commission
-LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
- kland\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026-Oakland-Public-Safety-Planning-and-O
- versight-Meeting-Agenda.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/10-19-2026-oakland-public-safety-planning-and
- -oversight-meeting-agenda.pdf\n• OPD-Budget-Update-19-Oct-26.pdf: https:
- //www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-s
- afety-planning-and-oversight-commission/2026-attachments/october-2026/opd-
- budget-update-19-oct-26.pdf\n• Oakland-MACRO-RFP-SOW_revised_Oct-2026-DR
- AFT.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/o
- akland-public-safety-planning-and-oversight-commission/2026-attachments/oc
- tober-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf\nJoin online: 
- https://us06web.zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/
- Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
+ les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
+ 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
+ /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
+ nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
+ tings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026-Oakland-Public-
- Safety-Planning-and-Oversight-Meeting-Agenda.pdf":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/oakland-public-safety-planning-and
- -oversight-commission/2026-attachments/new-folder/10-19-2026-oakland-publi
- c-safety-planning-and-oversight-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPD-Budget-Update-19-Oct-2
- 6.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
- land-public-safety-planning-and-oversight-commission/2026-attachments/octo
- ber-2026/opd-budget-update-19-oct-26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-MACRO-RFP-SOW_revi
- sed_Oct-2026-DRAFT.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pu
- blic-meetings/oakland-public-safety-planning-and-oversight-commission/2026
- -attachments/october-2026/oakland-macro-rfp-sow_revised_oct-2026-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
+ oyc/oyc-agenda10.19.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
+ ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
+ 26-oyc-minutes[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2611,17 +2631,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261014T180000
-DTEND;TZID=America/Los_Angeles:20261014T200000
+DTSTART;TZID=America/Los_Angeles:20261014T153000
+DTEND;TZID=America/Los_Angeles:20261014T170000
 SUMMARY:Budget Advisory Commission
+LOCATION:Oakland City Hall - Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oak
+ land\, CA\, 94612
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/2/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
- 0-14-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meet
- ings-Agendas/Public-Meetings
+ city/v/1/public-meetings/head-start-advisory-board/2026/updated-final-head
+ -start-advisory-board-meeting-agenda-packet-october-15-2026-2.pdf\nJoin on
+ line: https://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandc
+ a.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
- 026/agenda/bac-2026-10-14-agenda-packet.pdf
+ dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
+ 26/updated-final-head-start-advisory-board-meeting-agenda-packet-october-1
+ 5-2026-2.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2687,23 +2711,20 @@ BEGIN:VEVENT
 UID:web-c63f755c-36c4-47d6-9810-e9d2d8a04a78@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261012T173000
-DTEND;TZID=America/Los_Angeles:20261012T193000
-SUMMARY:Alameda County-Oakland Community Action Partnership
-LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
- ip/2026/administering-board-agenda-10.12.26-final.pdf\nDetails: https://ww
- w.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261012T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Fund Development Committee
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 4340\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nDocum
+ ents:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/agenda-f
+ or-fund-development-committee-10.15.26-cancellation.pdf\nDetails: https://
+ www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/administering-board-agenda-10.12.26-final.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership
-TRIGGER:-PT10M
-END:VALARM
+ nity-action-partnership/2026/agenda-for-fund-development-committee-10.15.2
+ 6-cancellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

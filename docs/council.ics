@@ -659,8 +659,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9609@oakland-feed
-DTSTAMP:20261120T171255Z
-LAST-MODIFIED:20261120T171255Z
+DTSTAMP:20261210T221425Z
+LAST-MODIFIED:20261210T221425Z
 DTSTART;TZID=America/Los_Angeles:20261110T153000
 DTEND;TZID=America/Los_Angeles:20261110T173000
 SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
@@ -1046,8 +1046,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9630@oakland-feed
-DTSTAMP:20261209T190114Z
-LAST-MODIFIED:20261209T190114Z
+DTSTAMP:20261210T224457Z
+LAST-MODIFIED:20261210T224457Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Public Safety Committee
@@ -1069,16 +1069,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9631@oakland-feed
-DTSTAMP:20261209T233032Z
-LAST-MODIFIED:20261209T233032Z
+DTSTAMP:20261210T233447Z
+LAST-MODIFIED:20261210T233447Z
 DTSTART;TZID=America/Los_Angeles:20261210T103000
 DTEND;TZID=America/Los_Angeles:20261210T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
- 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nDetails: https
- ://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-E
- FE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+ 9631_A__Rules___Legislation_Committee_26-12-10__Agenda.pdf\nMinutes: https
+ ://oakland.legistar1.com/oakland/meetings/2026/12/9631_M__Rules___Legislat
+ ion_Committee_26-12-10_Meeting_Minutes.pdf\nDetails: https://oakland.legis
+ tar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15529D0E-EFE8-4C09-817E-CE
+ 554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9631&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
@@ -1090,8 +1092,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9632@oakland-feed
-DTSTAMP:20261204T223929Z
-LAST-MODIFIED:20261204T223929Z
+DTSTAMP:20261211T003308Z
+LAST-MODIFIED:20261211T003308Z
 DTSTART;TZID=America/Los_Angeles:20261215T153000
 DTEND;TZID=America/Los_Angeles:20261215T173000
 SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
@@ -1101,7 +1103,7 @@ DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
  9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_
  and_the_City_Council_26-12-15__Agenda.pdf\nDetails: https://oakland.legist
  ar.com/MeetingDetail.aspx?LEGID=9632&GID=134&G=15529D0E-EFE8-4C09-817E-CE5
- 54309072E\nAgenda status: FINAL
+ 54309072E\nAgenda status: SUPPLEMENTAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9632&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
