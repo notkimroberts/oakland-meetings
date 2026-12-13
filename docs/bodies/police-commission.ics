@@ -152,18 +152,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261029T180000
+DTSTART;TZID=America/Los_Angeles:20261029T173000
 DTEND;TZID=America/Los_Angeles:20261029T193000
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which 
- includes agendas\, minutes\, policies\, and other documents that will be u
- sed or discussed during the meeting\, can be accessed here or through the 
- Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLhg
- 76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJo
- in online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oak
- landca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda11.2.26[posting].p
+ df\n• Meeting Minutes: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/oakland-youth-commission/2026/oyc-minutes11.2.26[posting].p
+ df\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-age
+ nda11.2.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
+ ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
+ ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -198,10 +204,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261020
+DTSTART;TZID=America/Los_Angeles:20261020T180000
+DTEND;TZID=America/Los_Angeles:20261020T193000
 SUMMARY:Police Commission
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
+  includes agendas\, minutes\, policies\, and other documents that will be 
+ used or discussed during the meeting\, can be accessed here or through the
+  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
+ g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
+ oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
+ klandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 BEGIN:VALARM

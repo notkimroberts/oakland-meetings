@@ -55,18 +55,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-39cc577a-3d19-4ccb-8c65-eaebbfb6a07b@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261019
-SUMMARY:Affordable Housing & Infrastructure (I-BOND) Public Oversight Commi
- ttee
-DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261019T170000
+DTEND;TZID=America/Los_Angeles:20261019T190000
+SUMMARY:CANCELLED: Affordable Housing & Infrastructure (I-BOND) Public Over
+ sight Committee
+LOCATION:City Hall Hearing Room 2\, One Frank Ogawa Plaza\, Oakland\, CA 94
+ 612\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. Cancelled 10-19-26 I-BOND Public Oversight Committee
+  Meeting\nDocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/affordable-housing-amp-infrastructure-i-bond-publi
+ c-oversight-committee/2026/10-19-26-i-bond-committee-meeting-agenda-packet
+ .pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publi
+ c-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Affordable Housing & Infrastructure (I-BOND) Public Oversight C
- ommittee
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/affordable-housing-amp-infra
+ structure-i-bond-public-oversight-committee/2026/10-19-26-i-bond-committee
+ -meeting-agenda-packet.pdf
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

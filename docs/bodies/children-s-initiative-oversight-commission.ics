@@ -53,29 +53,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-1a57532e-7b93-4048-97f0-3c208f2551f2@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261104T160000
-DTEND;TZID=America/Los_Angeles:20261104T180000
+DTSTART;TZID=America/Los_Angeles:20261104T173000
+DTEND;TZID=America/Los_Angeles:20261104T193000
 SUMMARY:Children's Initiative Oversight Commission
-LOCATION:City Council Chamber\, 3rd Floor\, 1 Frank H. Ogawa Plaza\, Oaklan
- d\, CA\, 94612
-DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
- lic participation. The public may observe the meeting in-person or via Zoo
- m. For details on public comment\, see below. Please click the link below 
- to join the meeting.\nDocuments:\n• CIOC November 2026 Special Meeting A
- genda: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissi
- ons/documents/cioc/cioc-special-meeting-agenda-packet-11042026.pdf\n• CI
- OC November Meeting Minutes: https://www.oaklandca.gov/files/assets/city/v
- /1/boards-amp-commissions/documents/cioc/cioc-meeting-minutes-1142026.pdf\
- nJoin online: https://us06web.zoom.us/j/84549958561\nDetails: https://www.
- oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda11.2.26[posting].p
+ df\n• Meeting Minutes: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/oakland-youth-commission/2026/oyc-minutes11.2.26[posting].p
+ df\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC November 2026 Special
-  Meeting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
- p-commissions/documents/cioc/cioc-special-meeting-agenda-packet-11042026.p
- df
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CIOC November Meeting Minu
- tes":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
- s/documents/cioc/cioc-meeting-minutes-1142026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-age
+ nda11.2.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
+ ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
+ ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
