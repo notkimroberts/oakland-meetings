@@ -81,17 +81,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3d79f87c-1aa8-4baf-8fb4-9f0ccde28b25@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261014T180000
-DTEND;TZID=America/Los_Angeles:20261014T200000
+DTSTART;VALUE=DATE:20261014
 SUMMARY:Budget Advisory Commission
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/2/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
- 0-14-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government/Meet
- ings-Agendas/Public-Meetings
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/2/public-meetings/budget-advisory-commission/2
- 026/agenda/bac-2026-10-14-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

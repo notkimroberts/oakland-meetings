@@ -25,30 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:web-55100294-99a9-4027-9c62-a64ebbf219ec@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T173000
-DTEND;TZID=America/Los_Angeles:20261116T193000
-SUMMARY:Mayor's Commission on Persons with Disabilities
-LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
- 26/mcpd-agenda-package-november-16-2026.pdf\nJoin online: https://us06web.
- zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
- -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mayor's Commission on Persons with Disabilities
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:web-9d21a80f-7960-48b7-8794-b7f12c80f3ae@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261116T173000
@@ -78,21 +54,37 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:web-02ae8c81-9336-4642-827c-07437dd554a0@oakland-feed
+UID:web-55100294-99a9-4027-9c62-a64ebbf219ec@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261019T173000
-DTEND;TZID=America/Los_Angeles:20261019T193000
+DTSTART;TZID=America/Los_Angeles:20261116T173000
+DTEND;TZID=America/Los_Angeles:20261116T193000
 SUMMARY:Mayor's Commission on Persons with Disabilities
 LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
  a\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Cancellation notice: https://www.oaklandca.gov/
- files/assets/city/v/1/boards-amp-commissions/documents/mcpd/files/mcpd-oct
- ober-19-2026-agenda-notice-of-cancellation.pdf\nDetails: https://www.oakla
- ndca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
+ 26/mcpd-agenda-package-november-16-2026.pdf\nJoin online: https://us06web.
+ zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Cancellation notice":https
- ://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/document
- s/mcpd/files/mcpd-october-19-2026-agenda-notice-of-cancellation.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
+ -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:web-02ae8c81-9336-4642-827c-07437dd554a0@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:Mayor's Commission on Persons with Disabilities
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

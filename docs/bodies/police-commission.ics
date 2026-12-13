@@ -198,17 +198,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91be0098-c5dc-4f10-8e23-19f705461a33@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261020T180000
-DTEND;TZID=America/Los_Angeles:20261020T193000
+DTSTART;VALUE=DATE:20261020
 SUMMARY:Police Commission
-LOCATION:Online\, Oakland\, CA
-DESCRIPTION:10/20/26 Immigration Policy Ad Hoc: The resource folder\, which
-  includes agendas\, minutes\, policies\, and other documents that will be 
- used or discussed during the meeting\, can be accessed here or through the
-  Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLh
- g76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJ
- oin online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oa
- klandca.gov/Government/Meetings-Agendas/Public-Meetings
+DESCRIPTION:Details: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 STATUS:CONFIRMED
 BEGIN:VALARM
