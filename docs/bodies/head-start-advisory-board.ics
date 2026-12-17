@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-e361221e-aad5-4f95-8080-7f94e55f4027@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T153000
+DTEND;TZID=America/Los_Angeles:20261217T170000
+SUMMARY:Head Start Advisory Board
+LOCATION:Oakland City Hall - Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/head-start-advisory-board/2026/final-head-start-a
+ dvisory-board-meeting-agenda-packet-december-17-2026_2.pdf\nJoin online: h
+ ttps://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandca.gov/G
+ overnment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
+ 26/final-head-start-advisory-board-meeting-agenda-packet-december-17-2026_
+ 2.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Head Start Advisory Board
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
@@ -41,31 +66,6 @@ URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
  dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
  26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Head Start Advisory Board
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:web-b1d4901a-c23a-4721-b872-f6d9934ac883@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261015T153000
-DTEND;TZID=America/Los_Angeles:20261015T170000
-SUMMARY:Head Start Advisory Board
-LOCATION:Oakland City Hall - Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oak
- land\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/head-start-advisory-board/2026/updated-final-head
- -start-advisory-board-meeting-agenda-packet-october-15-2026-2.pdf\nJoin on
- line: https://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandc
- a.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
- 26/updated-final-head-start-advisory-board-meeting-agenda-packet-october-1
- 5-2026-2.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

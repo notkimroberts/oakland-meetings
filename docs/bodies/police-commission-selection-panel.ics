@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-3658b384-684c-4d3e-8f27-bd6c66157e6c@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Police Commission Selection Panel
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• December-17-2026-Selection-Panel-Agenda-Packet.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/polic
+ e-commission-selection-panel/2026/december-17-2026-selection-panel-agenda-
+ packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/85757621560\nDeta
+ ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="December-17-2026-Selection
+ -Panel-Agenda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
+ public-meetings/police-commission-selection-panel/2026/december-17-2026-se
+ lection-panel-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission Selection Panel
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-bd87b96b-8950-4954-8bb1-0efb9239d331@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000

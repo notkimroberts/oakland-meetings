@@ -28,17 +28,20 @@ BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time. Please join us after the meeting for the annual B
- PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
- zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• December-17-2026-Selection-Panel-Agenda-Packet.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/polic
+ e-commission-selection-panel/2026/december-17-2026-selection-panel-agenda-
+ packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/85757621560\nDeta
+ ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="December-17-2026-Selection
+ -Panel-Agenda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
+ public-meetings/police-commission-selection-panel/2026/december-17-2026-se
+ lection-panel-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -51,27 +54,6 @@ UID:web-4c7772da-55ec-4c53-85af-e60ebc94c30c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
-SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
- 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
- Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bicyclist and Pedestrian Advisory Commission
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:web-b282a4a9-ff7d-4541-a58f-a317ec19e03e@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261015T180000
-DTEND;TZID=America/Los_Angeles:20261015T200000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
 LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
  94612

@@ -30,28 +30,23 @@ UID:web-0be7710f-415b-40fb-a8c1-7123c1c15515@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T210000
-SUMMARY:Special Oakland Public Safety Planning and Oversight Commission
+SUMMARY:CANCELLED: Oakland Public Safety Planning and Oversight Commission
 LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 1st 
  Floor\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• 12-15-2026-OPSPOC-Meeting-Agenda-and-Attachment
- s.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oak
- land-public-safety-planning-and-oversight-commission/2026-attachments/new-
- folder/december-2026/new-folder/new-folder/12-15-2026-opspoc-meeting-agend
- a-and-attachments.pdf\nJoin online: https://us06web.zoom.us/j/82139474544\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
+DESCRIPTION:Cancelled. CANCELLED\nDocuments:\n• 12-15-2026-OPSPOC-Meeting
+ -Agenda-and-Attachments.pdf: https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
+ /2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-202
+ 6-opspoc-meeting-agenda-and-attachments.pdf\nJoin online: https://us06web.
+ zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-15-2026-OPSPOC-Meeting-
  Agenda-and-Attachments.pdf":https://www.oaklandca.gov/files/assets/city/v/
  1/public-meetings/oakland-public-safety-planning-and-oversight-commission/
  2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-2026
  -opspoc-meeting-agenda-and-attachments.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Oakland Public Safety Planning and Oversight Commission
-TRIGGER:-PT10M
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-661dd003-ea04-429c-9e49-6b32c7629423@oakland-feed
