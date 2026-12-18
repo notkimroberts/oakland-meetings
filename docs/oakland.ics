@@ -1075,8 +1075,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9636@oakland-feed
-DTSTAMP:20261216T175316Z
-LAST-MODIFIED:20261216T175316Z
+DTSTAMP:20261218T001638Z
+LAST-MODIFIED:20261218T001638Z
 DTSTART;TZID=America/Los_Angeles:20261215T123000
 DTEND;TZID=America/Los_Angeles:20261215T143000
 SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
@@ -1101,8 +1101,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9633@oakland-feed
-DTSTAMP:20261217T194934Z
-LAST-MODIFIED:20261217T194934Z
+DTSTAMP:20261217T232918Z
+LAST-MODIFIED:20261217T232918Z
 DTSTART;TZID=America/Los_Angeles:20261217T103000
 DTEND;TZID=America/Los_Angeles:20261217T123000
 SUMMARY:Rules & Legislation Committee
@@ -1268,20 +1268,17 @@ BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T210000
+DTEND;TZID=America/Los_Angeles:20261217T200000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• December-17-2026-Selection-Panel-Agenda-Packet.
- pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/polic
- e-commission-selection-panel/2026/december-17-2026-selection-panel-agenda-
- packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/85757621560\nDeta
- ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:People may be able to observe this meeting remotely\, however\,
+  remote participation including public comment via teleconferencing is not
+  available at this time. Please join us after the meeting for the annual B
+ PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
+ zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="December-17-2026-Selection
- -Panel-Agenda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
- public-meetings/police-commission-selection-panel/2026/december-17-2026-se
- lection-panel-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1655,29 +1652,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-9c41e6a9-0b22-4c70-98f2-d1f3aedbfbe0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261214T170000
-DTEND;TZID=America/Los_Angeles:20261214T190000
-SUMMARY:Affordable Housing & Infrastructure (I-BOND) Public Oversight Commi
- ttee
-LOCATION:City Hall Hearing Room 1\, One Frank Ogawa Plaza\, Oakland\, CA 94
- 612\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agend: https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/affordable-housing-amp-infrastructure-i-bond-publi
- c-oversight-committee/2026/12-14-26-i-bond-committee-meeting-agenda-packet
- .pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publi
- c-Meetings
+DTSTART;TZID=America/Los_Angeles:20261214T173000
+DTEND;TZID=America/Los_Angeles:20261214T183000
+SUMMARY:CANCELLED: Affordable Housing & Infrastructure (I-BOND) Public Over
+ sight Committee
+DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
+ • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
+ tee-meeting-agenda-12.10.26-cancellation.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agend":https://www.oakland
- ca.gov/files/assets/city/v/1/public-meetings/affordable-housing-amp-infras
- tructure-i-bond-public-oversight-committee/2026/12-14-26-i-bond-committee-
- meeting-agenda-packet.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Affordable Housing & Infrastructure (I-BOND) Public Oversight C
- ommittee
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/advocacy-committee-meeting-agenda-12.10.26-ca
+ ncellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-cca26aa1-b1be-4523-ac43-47a955323e5b@oakland-feed
@@ -2004,45 +1993,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3d1b5d2b-665f-4284-a158-f2efdf7e0869@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261203T180000
-DTEND;TZID=America/Los_Angeles:20261203T203000
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T180000
 SUMMARY:Children's Initiative Oversight Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 12-2-2026-CPAB-Meeting-Agenda-and-Materials.pdf
- : https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/communit
- y-policing-advisory-board/2026/12-2-2026-cpab-meeting-agenda-and-materials
- .pdf\n• 261123_Citywide-Weekly-Crime-Report-16Nov26-22Nov26.pdf: https:/
- /www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-policin
- g-advisory-board/2026/new-folder/new-folder/new-folder/261123_citywide-wee
- kly-crime-report-16nov26-22nov26.pdf\n• New-ProposedReso-Edits-Dec-2-202
- 6-agenda-item.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/community-policing-advisory-board/2026/new-folder/new-folder/new-
- folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf\n• Public-Comme
- nt-_Regarding-Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf: 
- https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/community-
- policing-advisory-board/2026/new-folder/new-folder/new-folder/public-comme
- nt-_regarding-use-of-the-word-empower-in-the-79235-revision_redacted.pdf\n
- Join online: https://oaklandca-gov.zoom.us/j/82120321086\nDetails: https:/
- /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• Children's Initiative Agenda 120326.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/cioc/childrens-initiative-agenda120326.pdf\nJoin online: https
+ ://us06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-2-2026-CPAB-Meeting-Age
- nda-and-Materials.pdf":https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/community-policing-advisory-board/2026/12-2-2026-cpab-meeting
- -agenda-and-materials.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="261123_Citywide-Weekly-Cri
- me-Report-16Nov26-22Nov26.pdf":https://www.oaklandca.gov/files/assets/city
- /v/1/public-meetings/community-policing-advisory-board/2026/new-folder/new
- -folder/new-folder/261123_citywide-weekly-crime-report-16nov26-22nov26.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="New-ProposedReso-Edits-Dec
- -2-2026-agenda-item.pdf":https://www.oaklandca.gov/files/assets/city/v/1/p
- ublic-meetings/community-policing-advisory-board/2026/new-folder/new-folde
- r/new-folder/new-proposedreso-edits-dec-2-2026-agenda-item.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public-Comment-_Regarding-
- Use-of-the-word-Empower-in-the-79235-Revision_Redacted.pdf":https://www.oa
- klandca.gov/files/assets/city/v/1/public-meetings/community-policing-advis
- ory-board/2026/new-folder/new-folder/new-folder/public-comment-_regarding-
- use-of-the-word-empower-in-the-79235-revision_redacted.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
+ da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
+ commissions/documents/cioc/childrens-initiative-agenda120326.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
