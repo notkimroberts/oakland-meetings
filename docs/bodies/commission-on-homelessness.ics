@@ -156,57 +156,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-b7a7e358-8168-45ac-aef3-409e15396ef5@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261028T170000
-DTEND;TZID=America/Los_Angeles:20261028T200000
-SUMMARY:Commission on Homelessness
-LOCATION:City Hall - Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, 
- CA\, 94612
-DESCRIPTION:Documents:\n• COH-Agenda-10.28.26-Final.pdf: https://www.oakl
- andca.gov/files/assets/city/v/2/boards-amp-commissions/documents/coh/coh-a
- genda-10.28.26-final.pdf\n• Draft-of-COH-Minutes-09.23.26: https://www.o
- aklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/dr
- aft-of-coh-minutes-09.23.26_cr_edits-1.pdf\n• Oakland-Commission-on-Home
- lessness: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
- ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
- lic-1.pdf\n• Encampment Closures Policy Presentation COH-Oakland: https:
- //www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents
- /coh/encampment_closures_policy_presentation_coh-oakland.pptx.pdf\n• OHS
- -October-2026-Operational-Update: https://www.oaklandca.gov/files/assets/c
- ity/v/1/boards-amp-commissions/documents/coh/ohs-october-2026-operational-
- update-1.pdf\n• HSAP-Six-Month-Update: https://www.oaklandca.gov/files/a
- ssets/city/v/1/boards-amp-commissions/documents/coh/hsap-six-month-update-
- 1.pdf\n• Final-FY-25-26-Annual-Report: https://www.oaklandca.gov/files/a
- ssets/city/v/1/boards-amp-commissions/documents/coh/final-fy-25-26-annual-
- report-attachment-packet.pdf\nDetails: https://www.oaklandca.gov/Governmen
- t/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261028T163000
+DTEND;TZID=America/Los_Angeles:20261028T183000
+SUMMARY:Special Commission on Homelessness
+LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
+ www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
+ 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
+ ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
+ lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
+ nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-10.28.26-Final.
- pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commission
- s/documents/coh/coh-agenda-10.28.26-final.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
- .26":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
- s/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-Commission-on-Home
- lessness":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
- ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
- lic-1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Encampment Closures Policy
-  Presentation COH-Oakland":https://www.oaklandca.gov/files/assets/city/v/1
- /boards-amp-commissions/documents/coh/encampment_closures_policy_presentat
- ion_coh-oakland.pptx.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OHS-October-2026-Operation
- al-Update":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
- issions/documents/coh/ohs-october-2026-operational-update-1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="HSAP-Six-Month-Update":htt
- ps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docume
- nts/coh/hsap-six-month-update-1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Final-FY-25-26-Annual-Repo
- rt":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
- /documents/coh/final-fy-25-26-annual-report-attachment-packet.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
+ ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
+ -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
+ l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
+ ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
+ s.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Commission on Homelessness
+DESCRIPTION:Special Commission on Homelessness
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

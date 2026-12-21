@@ -51,24 +51,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-661dd003-ea04-429c-9e49-6b32c7629423@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T173000
-DTEND;TZID=America/Los_Angeles:20261116T193000
-SUMMARY:Oakland Public Safety Planning and Oversight Commission
-LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
- 26/mcpd-agenda-package-november-16-2026.pdf\nJoin online: https://us06web.
- zoom.us/j/88172140758\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261116T180000
+DTEND;TZID=America/Los_Angeles:20261116T210000
+SUMMARY:Special Oakland Public Safety Planning and Oversight Commission
+LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
+ kland\, CA\, 94612
+DESCRIPTION:Documents:\n• OPSPOC-SPECIAL-Meeting-Agenda-Materials-for-11-
+ 16-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetin
+ gs/oakland-public-safety-planning-and-oversight-commission/2026-attachment
+ s/opspoc-special-meeting-agenda-materials-for-11-16-2026.pdf\n• OFD-Upda
+ ted-Measure-NN-Spending-Plan.pdf: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
+ ssion/2026-attachments/november-2026/ofd-updated-measure-nn-spending-plan.
+ pdf\nJoin online: https://us06web.zoom.us/j/82139474544\nDetails: https://
+ www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
- -with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPSPOC-SPECIAL-Meeting-Age
+ nda-Materials-for-11-16-2026.pdf":https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
+ ssion/2026-attachments/opspoc-special-meeting-agenda-materials-for-11-16-2
+ 026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
+ nding-Plan.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-mee
+ tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
+ ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Oakland Public Safety Planning and Oversight Commission
+DESCRIPTION:Special Oakland Public Safety Planning and Oversight Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

@@ -283,23 +283,4 @@ DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-12b8b04a-1110-4e5e-b438-213c24932970@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261021T173000
-DTEND;TZID=America/Los_Angeles:20261021T183000
-SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
- Program Planning Committee
-DESCRIPTION:Cancelled. Program Planning Committee Meeting (Canceled)\nDocum
- ents:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
- meetings/alameda-county-oakland-community-action-partnership/2026/agenda-p
- rogram-planning-committee-meeting-10.21.-26-cancellation.pdf\nDetails: htt
- ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-program-planning-committee-meeting-10.
- 21.-26-cancellation.pdf
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR
