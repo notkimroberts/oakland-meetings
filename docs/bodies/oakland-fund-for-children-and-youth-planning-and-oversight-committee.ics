@@ -28,21 +28,23 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-3ee50c1f-70b9-48a6-934e-96982803c837@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T210000
+DTSTART;TZID=America/Los_Angeles:20261202T160000
+DTEND;TZID=America/Los_Angeles:20261202T180000
 SUMMARY:Oakland Fund for Children and Youth Planning and Oversight Committe
  e
-LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland
- \, CA\, 94612
-DESCRIPTION:Documents:\n• 12-02-26 - Regular POC Meeting Agenda Packet: h
- ttps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docu
- ments/poc/agendas/12-02-26-regular-poc-meeting-agenda-packet.pdf\nDetails:
-  https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• Children's Initiative Agenda 120326.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/cioc/childrens-initiative-agenda120326.pdf\nJoin online: https
+ ://us06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Gover
+ nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-02-26 - Regular POC Mee
- ting Agenda Packet":https://www.oaklandca.gov/files/assets/city/v/1/boards
- -amp-commissions/documents/poc/agendas/12-02-26-regular-poc-meeting-agenda
- -packet.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
+ da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
+ commissions/documents/cioc/childrens-initiative-agenda120326.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

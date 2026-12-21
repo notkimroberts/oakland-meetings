@@ -114,32 +114,4 @@ DESCRIPTION:Oakland Youth Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-5164006f-8296-4f79-9914-a29f68b94d80@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261019T173000
-DTEND;TZID=America/Los_Angeles:20261019T193000
-SUMMARY:Oakland Youth Commission
-LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 10-19-2026 Agenda: https://www.oaklandca.gov/fi
- les/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda10.19.2
- 6[posting].pdf\n• Minutes: https://www.oaklandca.gov/files/assets/city/v
- /1/boards-amp-commissions/documents/oyc/10.19.26-oyc-minutes[posting].pdf\
- nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Mee
- tings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-19-2026 Agenda":https:/
- /www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/
- oyc/oyc-agenda10.19.26[posting].pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
- ndca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/10.19.
- 26-oyc-minutes[posting].pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Oakland Youth Commission
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

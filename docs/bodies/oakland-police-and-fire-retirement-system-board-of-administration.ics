@@ -28,23 +28,31 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-a45ea237-fa98-43ab-bf99-ffcae99759d6@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261230T100000
-DTEND;TZID=America/Los_Angeles:20261230T130000
+DTSTART;TZID=America/Los_Angeles:20261230T030000
+DTEND;TZID=America/Los_Angeles:20261230T050000
 SUMMARY:CANCELLED: Oakland Police & Fire Retirement System Board of Adminis
- tration – PFRS Investment & Financial Matters Committee
-LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. The meeting of the PFRS Investment & Financial Matte
- rs Committee is cancelled. The next meeting is scheduled to take place Wed
- nesday\, January 27\, 2027.\nDocuments:\n• 2026.11.25-12.02-12.30_CANCEL
- LATION-NOTICE_PFRS.pdf: https://www.oaklandca.gov/files/assets/city/v/1/pu
- blic-meetings/oakland-police-amp-fire-retirement-system-board-of-administr
- ation/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf\nDetails: h
- ttps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ tration – City of Oakland Planning Commission Committee
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The D
+ ecember 23\, 2026\, City of Oakland Planning Commission Committee meeting 
+ has been canceled due to lack of items. NEXT SCHEDULED PLANNING COMMISSION
+  COMMITTEE MEETING: January 13\, 2027\nDocuments:\n• Agenda: https://www
+ .oaklandca.gov/files/assets/city/v/1/public-meetings/planning-commission/p
+ c-cmte-cancellation-notices/2026/december-23-pc-cmte-cancellation-notice.p
+ df\n• 2027 Planning Commission\, Committees\, and Landmarks Board Meetin
+ g Calendar: https://www.oaklandca.gov/files/assets/city/v/2/public-meeting
+ s/planning-commission/meeting-calendars/2027-planning-commission-committee
+ s-lpab-calendar.pdf\nDetails: https://www.oaklandca.gov/Government/Meeting
+ s-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.11.25-12.02-12.30_CAN
- CELLATION-NOTICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1
- /public-meetings/oakland-police-amp-fire-retirement-system-board-of-admini
- stration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/planning-commission/pc-cmte-
+ cancellation-notices/2026/december-23-pc-cmte-cancellation-notice.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/2/public-meetings/planning-commission/meeting-calend
+ ars/2027-planning-commission-committees-lpab-calendar.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT

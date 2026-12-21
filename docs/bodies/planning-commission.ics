@@ -25,6 +25,34 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-9dec5992-a120-46f7-bfd1-55ba41b33f36@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270106T150000
+DTEND;TZID=America/Los_Angeles:20270106T170000
+SUMMARY:CANCELLED: Planning Commission
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELED Cancellation Notice The J
+ anuary 6\, 2027\, City of Oakland Planning Commission meeting has been can
+ celed due to lack of items. NEXT SCHEDULED PLANNING COMMISSION MEETING: Ja
+ nuary 20\, 2026\nDocuments:\n• Agenda: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/public-meetings/planning-commission/2027/1.6.2027-pc-cancel
+ lation-notice.pdf\n• 2027 Planning Commission\, Committees\, and Landmar
+ ks Board Meeting Calendar: https://www.oaklandca.gov/files/assets/city/v/2
+ /public-meetings/planning-commission/meeting-calendars/2027-planning-commi
+ ssion-committees-lpab-calendar.pdf\nDetails: https://www.oaklandca.gov/Gov
+ ernment/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/planning-commission/2027/1.6
+ .2027-pc-cancellation-notice.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/2/public-meetings/planning-commission/meeting-calend
+ ars/2027-planning-commission-committees-lpab-calendar.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-4e10bc55-ee04-402b-966d-4605a4a98c90@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000

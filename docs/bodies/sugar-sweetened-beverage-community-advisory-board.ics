@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oakland Legistar Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland: Sugar-Sweetened Beverage Community Advisory Board
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:web-fafcd9a0-e4b8-42e3-b9dc-322275b5f4c6@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261214T183000
+DTEND;TZID=America/Los_Angeles:20261214T203000
+SUMMARY:CANCELLED: Sugar-Sweetened Beverage Community Advisory Board
+LOCATION:Hearing Room 1\, Oakland City Hall\, 1 Frank Ogawa Plaza\, Oakland
+ \, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been cancelled due to lack of quoru
+ m\nDocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/sugar-sweetened-beverage-community-advisory-board/2026/7.
+ 13.26-ssb-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government
+ /Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/sugar-sweetened-beverage-com
+ munity-advisory-board/2026/7.13.26-ssb-agenda-packet.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:web-8b9060c2-f42d-4e66-95e1-663996d2c9b2@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261109T183000
+DTEND;TZID=America/Los_Angeles:20261109T203000
+SUMMARY:CANCELLED: Sugar-Sweetened Beverage Community Advisory Board
+LOCATION:Hearing Room 1\, Oakland City Hall\, 1 Frank Ogawa Plaza\, Oakland
+ \, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been cancelled due to lack of quoru
+ m\nDocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/sugar-sweetened-beverage-community-advisory-board/2026/7.
+ 13.26-ssb-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government
+ /Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/sugar-sweetened-beverage-com
+ munity-advisory-board/2026/7.13.26-ssb-agenda-packet.pdf
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR
