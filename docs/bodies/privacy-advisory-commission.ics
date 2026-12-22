@@ -39,19 +39,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261105T153000
-DTEND;TZID=America/Los_Angeles:20261105T173000
-SUMMARY:CANCELLED: Privacy Advisory Commission – BPAC Infrastructure Comm
- ittee
-LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
-  Oakland\, CA\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
- possible special meeting of the BPAC Infrastructure Committee on November 
- 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on t
- he first Thursday of every other month (beginning in January) from 3:30 PM
-  to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agend
- as/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:Privacy Advisory Commission
+DESCRIPTION:Documents:\n• 11.5.26 PAC Agenda packet: https://www.oaklandc
+ a.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commission/20
+ 26/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.
+ us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetings-A
+ gendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26 PAC Agenda packet"
+ :https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/privacy-a
+ dvisory-commission/2026/11.5.26_pac-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

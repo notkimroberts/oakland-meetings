@@ -26,6 +26,47 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-3019fe03-d986-442f-8769-2136646929ee@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270114T153000
+DTEND;TZID=America/Los_Angeles:20270114T173000
+SUMMARY:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastructure 
+ Committee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:This is a special meeting of the BPAC Infrastructure Committee 
+ on January 14\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled t
+ o meet on the first Thursday of every other month (beginning in January) f
+ rom 3:30 PM to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Mee
+ tings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Infrastruct
+ ure Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:web-0cc40012-808d-48ba-833d-b2391eb87c8b@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270107T153000
+DTEND;TZID=America/Los_Angeles:20270107T173000
+SUMMARY:CANCELLED: Bicyclist and Pedestrian Advisory Commission (BPAC) Infr
+ astructure Committee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
+ special meeting of the BPAC Infrastructure Committee on January 14\, 2027 
+ from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on the first T
+ hursday of every other month (beginning in January) from 3:30 PM to 5:30 P
+ M.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-fb3ad403-134c-41e8-a79a-e0e4ccba1d0c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261112T153000
