@@ -152,30 +152,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261029T163000
-DTEND;TZID=America/Los_Angeles:20261029T183000
-SUMMARY:Special Police Commission
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
- www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
- 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
- ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
- nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261029T180000
+DTEND;TZID=America/Los_Angeles:20261029T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which 
+ includes agendas\, minutes\, policies\, and other documents that will be u
+ sed or discussed during the meeting\, can be accessed here or through the 
+ Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLhg
+ 76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJo
+ in online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oak
+ landca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
- ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
- -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
- l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
- s.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Police Commission
+DESCRIPTION:Police Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

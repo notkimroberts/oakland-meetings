@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9583@oakland-feed
-DTSTAMP:20261028T020240Z
-LAST-MODIFIED:20261028T020240Z
-DTSTART;TZID=America/Los_Angeles:20260922T160000
-DTEND;TZID=America/Los_Angeles:20260922T180000
-SUMMARY:Life Enrichment Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 583_A__Life_Enrichment_Committee_26-09-22__Agenda.pdf\nMinutes: https://oa
- kland.legistar1.com/oakland/meetings/2026/9/9583_M__Life_Enrichment_Commit
- tee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Me
- etingDetail.aspx?LEGID=9583&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E
- \nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9583&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Life Enrichment Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:legistar-oakland-9594@oakland-feed
 DTSTAMP:20261005T161101Z
 LAST-MODIFIED:20261005T161101Z

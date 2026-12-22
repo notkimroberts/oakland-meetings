@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9582@oakland-feed
-DTSTAMP:20261013T210630Z
-LAST-MODIFIED:20261013T210630Z
-DTSTART;TZID=America/Los_Angeles:20260922T133000
-DTEND;TZID=America/Los_Angeles:20260922T153000
-SUMMARY:Community & Economic Development Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 582_A__Community___Economic_Development_Committee_26-09-22__Agenda.pdf\nMi
- nutes: https://oakland.legistar1.com/oakland/meetings/2026/9/9582_M__Commu
- nity___Economic_Development_Committee_26-09-22_Meeting_Minutes.pdf\nDetail
- s: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9582&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Community & Economic Development Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:legistar-oakland-9593@oakland-feed
 DTSTAMP:20261027T203909Z
 LAST-MODIFIED:20261027T203909Z

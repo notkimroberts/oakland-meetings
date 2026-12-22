@@ -195,6 +195,30 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission,
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:web-f6d9e873-9da6-49c6-86d9-c79c3cd5b2cf@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+DTEND;TZID=America/Los_Angeles:20261221T210000
+SUMMARY:CANCELLED: Oakland Public Safety Planning and Oversight Commission
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, 1st Floor\, Oakland\,
+  CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELLED\nDocuments:\n• Meeting
+ -Cancellation-Notice-for-Oakland-Public-Safety-Planning-and-Oversight-12-2
+ 1-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/oakland-public-safety-planning-and-oversight-commission/2026-attachments
+ /new-folder/december-2026/new-folder/meeting-cancellation-notice-for-oakla
+ nd-public-safety-planning-and-oversight-12-21-2026.pdf\nDetails: https://w
+ ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting-Cancellation-Notic
+ e-for-Oakland-Public-Safety-Planning-and-Oversight-12-21-2026.pdf":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-sa
+ fety-planning-and-oversight-commission/2026-attachments/new-folder/decembe
+ r-2026/new-folder/meeting-cancellation-notice-for-oakland-public-safety-pl
+ anning-and-oversight-12-21-2026.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
@@ -448,25 +472,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T153000
-DTEND;TZID=America/Los_Angeles:20261216T170000
-SUMMARY:Business Tax Board of Review
-LOCATION:Oakland City Hall - Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/head-start-advisory-board/2026/final-head-start-a
- dvisory-board-meeting-agenda-packet-december-17-2026_2.pdf\nJoin online: h
- ttps://us02web.zoom.us/j/82547093209\nDetails: https://www.oaklandca.gov/G
- overnment/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261216T133000
+DTEND;TZID=America/Los_Angeles:20261216T153000
+SUMMARY:Special Business Tax Board of Review
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
- 26/final-head-start-advisory-board-meeting-agenda-packet-december-17-2026_
- 2.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
+ Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
+ 026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Business Tax Board of Review
+DESCRIPTION:Special Business Tax Board of Review
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -609,16 +631,16 @@ SUMMARY:Affordable Housing & Infrastructure (I-BOND) Public Oversight Commi
  ttee
 LOCATION:City Hall Hearing Room 1\, One Frank Ogawa Plaza\, Oakland\, CA 94
  612\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agend: https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/affordable-housing-amp-infrastructure-i-bond-publi
- c-oversight-committee/2026/12-14-26-i-bond-committee-meeting-agenda-packet
- .pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publi
- c-Meetings
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/affordable-housing-amp-infrastructure-i-bond-publ
+ ic-oversight-committee/2026/12-14-26-i-bond-committee-meeting-agenda-packe
+ t.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
+ ic-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agend":https://www.oakland
- ca.gov/files/assets/city/v/1/public-meetings/affordable-housing-amp-infras
- tructure-i-bond-public-oversight-committee/2026/12-14-26-i-bond-committee-
- meeting-agenda-packet.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/affordable-housing-amp-infra
+ structure-i-bond-public-oversight-committee/2026/12-14-26-i-bond-committee
+ -meeting-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2039,24 +2061,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261105T170000
-DTEND;TZID=America/Los_Angeles:20261105T190000
-SUMMARY:Privacy Advisory Commission
-DESCRIPTION:Documents:\n• 11.5.26_PAC-Agenda-packet.pdf: https://www.oakl
- andca.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commissio
- n/2026/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.z
- oom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetin
- gs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261105T153000
+DTEND;TZID=America/Los_Angeles:20261105T173000
+SUMMARY:CANCELLED: Privacy Advisory Commission – BPAC Infrastructure Comm
+ ittee
+LOCATION:Broadway Conference Room\, Suite 4314\, 250 Frank H. Ogawa Plaza\,
+  Oakland\, CA\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. This meeting has been canceled. Save the date for a 
+ possible special meeting of the BPAC Infrastructure Committee on November 
+ 12\, 2026 from 3:30 PM to 5:30 PM. The Committee is scheduled to meet on t
+ he first Thursday of every other month (beginning in January) from 3:30 PM
+  to 5:30 PM.\nDetails: https://www.oaklandca.gov/Government/Meetings-Agend
+ as/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26_PAC-Agenda-packet.
- pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/priva
- cy-advisory-commission/2026/11.5.26_pac-agenda-packet.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Privacy Advisory Commission
-TRIGGER:-PT10M
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-7a591864-5942-4fa1-b23a-828ee7ddde7c@oakland-feed
@@ -2220,30 +2238,53 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-ee1a3f59-4bec-437b-98aa-7ce4c9be79d7@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261102T163000
-DTEND;TZID=America/Los_Angeles:20261102T183000
-SUMMARY:Special Landmarks Preservation Advisory Board
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
- www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
- 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
- ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
- nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261102T180000
+DTEND;TZID=America/Los_Angeles:20261102T200000
+SUMMARY:Landmarks Preservation Advisory Board
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/landmarks-preservation-advisory-board/2026/agenda
+ -for-november-2-2026-lpab-meeting.pdf\n• 2026 Planning Commission\, Comm
+ ittees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-com
+ mission-committee-landmarks-board-meeting-calendar.pdf\n• 11.2.2026_LPAB
+ _Info_Item_Presentation_Facilities-Division-Overview-10-27-2026_rb.pdf: ht
+ tps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/landmarks-pr
+ eservation-advisory-board/2026/11.2.2026_lpab_info_item_presentation_facil
+ ities-division-overview-10-27-2026_rb.pdf\n• 9.14.2026_Landmarks-Preserv
+ ation-Advisory-Board-Meeting-Minutes_DRAFT.pdf: https://www.oaklandca.gov/
+ files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boar
+ d/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dra
+ ft.pdf\n• 2027-Meeting-Calendar-DRAFT.pdf: https://www.oaklandca.gov/fil
+ es/assets/city/v/1/public-meetings/landmarks-preservation-advisory-board/2
+ 026/2027-meeting-calendar-draft.pdf\nDetails: https://www.oaklandca.gov/Go
+ vernment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
- ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
- -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
- l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
- s.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-advis
+ ory-board/2026/agenda-for-november-2-2026-lpab-meeting.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/1/boards-amp-commissions/documents/pc/2026-planning-
+ commission-committee-landmarks-board-meeting-calendar.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.2.2026_LPAB_Info_Item_P
+ resentation_Facilities-Division-Overview-10-27-2026_rb.pdf":https://www.oa
+ klandca.gov/files/assets/city/v/1/public-meetings/landmarks-preservation-a
+ dvisory-board/2026/11.2.2026_lpab_info_item_presentation_facilities-divisi
+ on-overview-10-27-2026_rb.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="9.14.2026_Landmarks-Preser
+ vation-Advisory-Board-Meeting-Minutes_DRAFT.pdf":https://www.oaklandca.gov
+ /files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-boa
+ rd/2026/9.14.2026_landmarks-preservation-advisory-board-meeting-minutes_dr
+ aft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027-Meeting-Calendar-DRAF
+ T.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/lan
+ dmarks-preservation-advisory-board/2026/2027-meeting-calendar-draft.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Landmarks Preservation Advisory Board
+DESCRIPTION:Landmarks Preservation Advisory Board
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -2271,90 +2312,107 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-4aa809f7-0152-4720-b215-21c28c2bd91e@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261102T163000
-DTEND;TZID=America/Los_Angeles:20261102T183000
-SUMMARY:Special Oakland Youth Commission
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
- www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
- 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
- ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
- nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261102T173000
+DTEND;TZID=America/Los_Angeles:20261102T193000
+SUMMARY:Oakland Youth Commission
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/boards-amp-commissions/documents/oyc/oyc-agenda11.2.26[posting].p
+ df\n• Meeting Minutes: https://www.oaklandca.gov/files/assets/city/v/1/p
+ ublic-meetings/oakland-youth-commission/2026/oyc-minutes11.2.26[posting].p
+ df\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
+ Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
- ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
- -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
- l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
- s.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/boards-amp-commissions/documents/oyc/oyc-age
+ nda11.2.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting Minutes":https://w
+ ww.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commi
+ ssion/2026/oyc-minutes11.2.26[posting].pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Oakland Youth Commission
+DESCRIPTION:Oakland Youth Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-2985a002-b459-4149-a1ca-88dc460a5247@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261029T163000
-DTEND;TZID=America/Los_Angeles:20261029T183000
-SUMMARY:Special Police Commission
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
- www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
- 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
- ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
- nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261029T180000
+DTEND;TZID=America/Los_Angeles:20261029T193000
+SUMMARY:Police Commission
+LOCATION:Online\, Oakland\, CA
+DESCRIPTION:10/29/26 Immigration Policy Ad Hoc The resource folder\, which 
+ includes agendas\, minutes\, policies\, and other documents that will be u
+ sed or discussed during the meeting\, can be accessed here or through the 
+ Meeting Resources link https://drive.google.com/drive/folders/1rqvGBc7NLhg
+ 76Qq6hReca9ECZFgg9sJ2?usp=sharing COPY URL AND PASTE INTO YOUR BROWSER\nJo
+ in online: https://us02web.zoom.us/j/85993545051\nDetails: https://www.oak
+ landca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
- ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
- -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
- l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
- s.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Police Commission
+DESCRIPTION:Police Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-b7a7e358-8168-45ac-aef3-409e15396ef5@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261028T163000
-DTEND;TZID=America/Los_Angeles:20261028T183000
-SUMMARY:Special Commission on Homelessness
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
- \, 94612
-DESCRIPTION:Documents:\n• 10-28-2026 PEC Special Meeting Agenda: https://
- www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meetings/
- 2026/10-28-2026-pec-special-meeting-agenda.pdf\n• 2026-10-28-Approved-Sp
- ecial-Meeting-Minutes: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-mi
- nutes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261028T170000
+DTEND;TZID=America/Los_Angeles:20261028T200000
+SUMMARY:Commission on Homelessness
+LOCATION:City Hall - Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, 
+ CA\, 94612
+DESCRIPTION:Documents:\n• COH-Agenda-10.28.26-Final.pdf: https://www.oakl
+ andca.gov/files/assets/city/v/2/boards-amp-commissions/documents/coh/coh-a
+ genda-10.28.26-final.pdf\n• Draft-of-COH-Minutes-09.23.26: https://www.o
+ aklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/coh/dr
+ aft-of-coh-minutes-09.23.26_cr_edits-1.pdf\n• Oakland-Commission-on-Home
+ lessness: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
+ ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
+ lic-1.pdf\n• Encampment Closures Policy Presentation COH-Oakland: https:
+ //www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents
+ /coh/encampment_closures_policy_presentation_coh-oakland.pptx.pdf\n• OHS
+ -October-2026-Operational-Update: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/boards-amp-commissions/documents/coh/ohs-october-2026-operational-
+ update-1.pdf\n• HSAP-Six-Month-Update: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/boards-amp-commissions/documents/coh/hsap-six-month-update-
+ 1.pdf\n• Final-FY-25-26-Annual-Report: https://www.oaklandca.gov/files/a
+ ssets/city/v/1/boards-amp-commissions/documents/coh/final-fy-25-26-annual-
+ report-attachment-packet.pdf\nDetails: https://www.oaklandca.gov/Governmen
+ t/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="10-28-2026 PEC Special Mee
- ting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethics
- -commission/meetings/2026/10-28-2026-pec-special-meeting-agenda.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-10-28-Approved-Specia
- l-Meeting-Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-
- ethics-commission/meetings/2026/2026-10-28-approved-special-meeting-minute
- s.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="COH-Agenda-10.28.26-Final.
+ pdf":https://www.oaklandca.gov/files/assets/city/v/2/boards-amp-commission
+ s/documents/coh/coh-agenda-10.28.26-final.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft-of-COH-Minutes-09.23
+ .26":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/coh/draft-of-coh-minutes-09.23.26_cr_edits-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Oakland-Commission-on-Home
+ lessness":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commi
+ ssions/documents/coh/oakland-commission-on-homelessness_cepit_20261028_pub
+ lic-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Encampment Closures Policy
+  Presentation COH-Oakland":https://www.oaklandca.gov/files/assets/city/v/1
+ /boards-amp-commissions/documents/coh/encampment_closures_policy_presentat
+ ion_coh-oakland.pptx.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OHS-October-2026-Operation
+ al-Update":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-comm
+ issions/documents/coh/ohs-october-2026-operational-update-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="HSAP-Six-Month-Update":htt
+ ps://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/docume
+ nts/coh/hsap-six-month-update-1.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Final-FY-25-26-Annual-Repo
+ rt":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions
+ /documents/coh/final-fy-25-26-annual-report-attachment-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Commission on Homelessness
+DESCRIPTION:Commission on Homelessness
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

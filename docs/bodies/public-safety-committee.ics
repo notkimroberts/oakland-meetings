@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9584@oakland-feed
-DTSTAMP:20260923T033057Z
-LAST-MODIFIED:20260923T033057Z
-DTSTART;TZID=America/Los_Angeles:20260922T180000
-DTEND;TZID=America/Los_Angeles:20260922T200000
-SUMMARY:Public Safety Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 584_A__Public_Safety_Committee_26-09-22__Agenda.pdf\nMinutes: https://oakl
- and.legistar1.com/oakland/meetings/2026/9/9584_M__Public_Safety_Committee_
- 26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/Meetin
- gDetail.aspx?LEGID=9584&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAg
- enda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9584&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Public Safety Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:legistar-oakland-9595@oakland-feed
 DTSTAMP:20261014T215927Z
 LAST-MODIFIED:20261014T215927Z

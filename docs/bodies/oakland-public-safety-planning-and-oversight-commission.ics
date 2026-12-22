@@ -26,6 +26,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-f6d9e873-9da6-49c6-86d9-c79c3cd5b2cf@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+DTEND;TZID=America/Los_Angeles:20261221T210000
+SUMMARY:CANCELLED: Oakland Public Safety Planning and Oversight Commission
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, 1st Floor\, Oakland\,
+  CA\, 94612
+DESCRIPTION:Cancelled. Regular Meeting - CANCELLED\nDocuments:\n• Meeting
+ -Cancellation-Notice-for-Oakland-Public-Safety-Planning-and-Oversight-12-2
+ 1-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
+ s/oakland-public-safety-planning-and-oversight-commission/2026-attachments
+ /new-folder/december-2026/new-folder/meeting-cancellation-notice-for-oakla
+ nd-public-safety-planning-and-oversight-12-21-2026.pdf\nDetails: https://w
+ ww.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting-Cancellation-Notic
+ e-for-Oakland-Public-Safety-Planning-and-Oversight-12-21-2026.pdf":https:/
+ /www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-public-sa
+ fety-planning-and-oversight-commission/2026-attachments/new-folder/decembe
+ r-2026/new-folder/meeting-cancellation-notice-for-oakland-public-safety-pl
+ anning-and-oversight-12-21-2026.pdf
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:web-0be7710f-415b-40fb-a8c1-7123c1c15515@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000

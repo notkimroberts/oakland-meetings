@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9580@oakland-feed
-DTSTAMP:20261013T165948Z
-LAST-MODIFIED:20261013T165948Z
-DTSTART;TZID=America/Los_Angeles:20260922T093000
-DTEND;TZID=America/Los_Angeles:20260922T113000
-SUMMARY:Finance & Management Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 580_A__Finance___Management_Committee_26-09-22__Agenda.pdf\nMinutes: https
- ://oakland.legistar1.com/oakland/meetings/2026/9/9580_M__Finance___Managem
- ent_Committee_26-09-22_Meeting_Minutes.pdf\nDetails: https://oakland.legis
- tar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15529D0E-EFE8-4C09-817E-CE
- 554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9580&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Finance & Management Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:legistar-oakland-9591@oakland-feed
 DTSTAMP:20261013T174434Z
 LAST-MODIFIED:20261013T174434Z
