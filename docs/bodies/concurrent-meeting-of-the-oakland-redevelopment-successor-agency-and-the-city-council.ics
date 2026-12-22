@@ -132,4 +132,28 @@ DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9641@oakland-feed
+DTSTAMP:20261222T203135Z
+LAST-MODIFIED:20261222T203135Z
+DTSTART;TZID=America/Los_Angeles:20270105T153000
+DTEND;TZID=America/Los_Angeles:20270105T173000
+SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
+ d the City Council
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2027/1/9
+ 641_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_a
+ nd_the_City_Council_27-01-05__Agenda.pdf\nDetails: https://oakland.legista
+ r.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE55
+ 4309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurrent Meeting of the Oakland Redevelopment Successor Agenc
+ y and the City Council
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

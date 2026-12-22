@@ -534,23 +534,50 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T133000
-DTEND;TZID=America/Los_Angeles:20261216T153000
-SUMMARY:Special Business Tax Board of Review
-LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
- s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
- ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
+DTSTART;TZID=America/Los_Angeles:20261216T150000
+DTEND;TZID=America/Los_Angeles:20261216T170000
+SUMMARY:Business Tax Board of Review
+LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/5/public-meetings/planning-commission/2026/agenda-for-december-16-2
+ 026-planning-commission-meeting.pdf\n• 2027 Planning Commission\, Commit
+ tees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/fil
+ es/assets/city/v/1/public-meetings/landmarks-preservation-advisory-board/2
+ 026/2027-meeting-calendar-draft.pdf\n• 12.2.2026 Planning Commission Mee
+ ting Minutes__DRAFT: https://www.oaklandca.gov/files/assets/city/v/1/publi
+ c-meetings/planning-commission/2026/12.2.2026-planning-commission-meeting-
+ minutes__draft.pdf\n• 12.16.2026 PC Appeal Item 1_Presentation Red Fox P
+ C: https://www.oaklandca.gov/files/assets/city/v/4/public-meetings/plannin
+ g-commission/2026/12.16.2026-pc_appeal-item-1_presentation_red_fox_pc.pdf\
+ n• 12.16.2026 PC Appeal Item 1_DET250097-A01 Staff Report: https://www.o
+ aklandca.gov/files/assets/city/v/3/public-meetings/planning-commission/202
+ 6/12.16.2026_pc_appeal-item-1_det250097-a01-staff-report.pdf\nDetails: htt
  ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
- Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
- p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
- 026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/5/public-meetings/planning-commission/2026/age
+ nda-for-december-16-2026-planning-commission-meeting.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
+ Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
+ ard/2026/2027-meeting-calendar-draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 Planning Commiss
+ ion Meeting Minutes__DRAFT":https://www.oaklandca.gov/files/assets/city/v/
+ 1/public-meetings/planning-commission/2026/12.2.2026-planning-commission-m
+ eeting-minutes__draft.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.16.2026 PC Appeal Item 
+ 1_Presentation Red Fox PC":https://www.oaklandca.gov/files/assets/city/v/4
+ /public-meetings/planning-commission/2026/12.16.2026-pc_appeal-item-1_pres
+ entation_red_fox_pc.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.16.2026 PC Appeal Item 
+ 1_DET250097-A01 Staff Report":https://www.oaklandca.gov/files/assets/city/
+ v/3/public-meetings/planning-commission/2026/12.16.2026_pc_appeal-item-1_d
+ et250097-a01-staff-report.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Business Tax Board of Review
+DESCRIPTION:Business Tax Board of Review
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -1312,28 +1339,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-2ecbb84b-a6f6-4b0b-8cea-7a84a79cb9b8@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261201T173000
-DTEND;TZID=America/Los_Angeles:20261201T183000
-SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
- ommittee
-LOCATION:150 Frank H. Ogawa Plaza\, Suite 4340 (4th Floor)\, 150 Frank H. O
- gawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
- ip/2026/agenda-for-special-executive-committee-12.01.26-final.pdf\nDetails
- : https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261201T100000
+DTEND;TZID=America/Los_Angeles:20261201T130000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The special meeting of the Oakland Police and Fire R
+ etirement System (PFRS) Board of Administration is cancelled. The next mee
+ ting is scheduled to take place on January 27\, 2027.\nDocuments:\n• 202
+ 6.11.25-12.02-12.30_CANCELLATION-NOTICE_PFRS.pdf: https://www.oaklandca.go
+ v/files/assets/city/v/1/public-meetings/oakland-police-amp-fire-retirement
+ -system-board-of-administration/2026/2026.11.25-12.02-12.30_cancellation-n
+ otice_pfrs.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Age
+ ndas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/agenda-for-special-executive-committee-12.01.
- 26-final.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
- ve Committee
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.11.25-12.02-12.30_CAN
+ CELLATION-NOTICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/oakland-police-amp-fire-retirement-system-board-of-admini
+ stration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0493ec12-89c3-4e59-af26-66c2872305b5@oakland-feed
