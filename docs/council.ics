@@ -1033,8 +1033,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9641@oakland-feed
-DTSTAMP:20261222T203135Z
-LAST-MODIFIED:20261222T203135Z
+DTSTAMP:20261222T213715Z
+LAST-MODIFIED:20261222T213715Z
 DTSTART;TZID=America/Los_Angeles:20270105T153000
 DTEND;TZID=America/Los_Angeles:20270105T173000
 SUMMARY:Concurrent Meeting of the Oakland Redevelopment Successor Agency an
@@ -1057,14 +1057,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9642@oakland-feed
-DTSTAMP:20261218T180459Z
-LAST-MODIFIED:20261218T180459Z
+DTSTAMP:20261222T213031Z
+LAST-MODIFIED:20261222T213031Z
 DTSTART;TZID=America/Los_Angeles:20270107T103000
 DTEND;TZID=America/Los_Angeles:20270107T123000
 SUMMARY:Rules & Legislation Committee
 LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Details: https://oakland.legistar.com/MeetingDetail.aspx?LEGID=
- 9642&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2027/1/9
+ 642_A__Rules___Legislation_Committee_27-01-07__Agenda.pdf\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15529D0E-EF
+ E8-4C09-817E-CE554309072E\nAgenda status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
