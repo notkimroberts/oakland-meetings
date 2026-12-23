@@ -534,50 +534,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T150000
-DTEND;TZID=America/Los_Angeles:20261216T170000
-SUMMARY:Business Tax Board of Review
-LOCATION:Oakland City Hall\, Hearing Room 1\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/5/public-meetings/planning-commission/2026/agenda-for-december-16-2
- 026-planning-commission-meeting.pdf\n• 2027 Planning Commission\, Commit
- tees\, and Landmarks Board Meeting Calendar: https://www.oaklandca.gov/fil
- es/assets/city/v/1/public-meetings/landmarks-preservation-advisory-board/2
- 026/2027-meeting-calendar-draft.pdf\n• 12.2.2026 Planning Commission Mee
- ting Minutes__DRAFT: https://www.oaklandca.gov/files/assets/city/v/1/publi
- c-meetings/planning-commission/2026/12.2.2026-planning-commission-meeting-
- minutes__draft.pdf\n• 12.16.2026 PC Appeal Item 1_Presentation Red Fox P
- C: https://www.oaklandca.gov/files/assets/city/v/4/public-meetings/plannin
- g-commission/2026/12.16.2026-pc_appeal-item-1_presentation_red_fox_pc.pdf\
- n• 12.16.2026 PC Appeal Item 1_DET250097-A01 Staff Report: https://www.o
- aklandca.gov/files/assets/city/v/3/public-meetings/planning-commission/202
- 6/12.16.2026_pc_appeal-item-1_det250097-a01-staff-report.pdf\nDetails: htt
+DTSTART;TZID=America/Los_Angeles:20261216T133000
+DTEND;TZID=America/Los_Angeles:20261216T153000
+SUMMARY:Special Business Tax Board of Review
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
  ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/5/public-meetings/planning-commission/2026/age
- nda-for-december-16-2026-planning-commission-meeting.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission, 
- Committees, and Landmarks Board Meeting Calendar":https://www.oaklandca.go
- v/files/assets/city/v/1/public-meetings/landmarks-preservation-advisory-bo
- ard/2026/2027-meeting-calendar-draft.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.2.2026 Planning Commiss
- ion Meeting Minutes__DRAFT":https://www.oaklandca.gov/files/assets/city/v/
- 1/public-meetings/planning-commission/2026/12.2.2026-planning-commission-m
- eeting-minutes__draft.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.16.2026 PC Appeal Item 
- 1_Presentation Red Fox PC":https://www.oaklandca.gov/files/assets/city/v/4
- /public-meetings/planning-commission/2026/12.16.2026-pc_appeal-item-1_pres
- entation_red_fox_pc.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12.16.2026 PC Appeal Item 
- 1_DET250097-A01 Staff Report":https://www.oaklandca.gov/files/assets/city/
- v/3/public-meetings/planning-commission/2026/12.16.2026_pc_appeal-item-1_d
- et250097-a01-staff-report.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
+ Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
+ 026.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Business Tax Board of Review
+DESCRIPTION:Special Business Tax Board of Review
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -1590,26 +1563,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T190000
-SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
- ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
- ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261119T173000
+DTEND;TZID=America/Los_Angeles:20261119T193000
+SUMMARY:CANCELLED: Wildfire Prevention Commission
+DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• Nov-19-csb-agenda-
+ canceled-meeting.pdf: https://www.oaklandca.gov/files/assets/city/v/1/boar
+ ds-amp-commissions/documents/csb/csb-agendas/nov-19-csb-agenda-canceled-me
+ eting.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
+ Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
- sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
- v_2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Wildfire Prevention Commission
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Nov-19-csb-agenda-canceled
+ -meeting.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-c
+ ommissions/documents/csb/csb-agendas/nov-19-csb-agenda-canceled-meeting.pd
+ f
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
