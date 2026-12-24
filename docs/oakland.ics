@@ -1615,25 +1615,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T180000
-DTEND;TZID=America/Los_Angeles:20261216T210000
-SUMMARY:CANCELLED: Business Tax Board of Review
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 1st 
- Floor\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. CANCELLED\nDocuments:\n• 12-15-2026-OPSPOC-Meeting
- -Agenda-and-Attachments.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-202
- 6-opspoc-meeting-agenda-and-attachments.pdf\nJoin online: https://us06web.
- zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261216T133000
+DTEND;TZID=America/Los_Angeles:20261216T153000
+SUMMARY:Special Business Tax Board of Review
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-15-2026-OPSPOC-Meeting-
- Agenda-and-Attachments.pdf":https://www.oaklandca.gov/files/assets/city/v/
- 1/public-meetings/oakland-public-safety-planning-and-oversight-commission/
- 2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-2026
- -opspoc-meeting-agenda-and-attachments.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
+ Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
+ 026.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Business Tax Board of Review
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-0be7710f-415b-40fb-a8c1-7123c1c15515@oakland-feed
@@ -1705,38 +1705,21 @@ UID:web-9d21a80f-7960-48b7-8794-b7f12c80f3ae@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261214T173000
 DTEND;TZID=America/Los_Angeles:20261214T193000
-SUMMARY:Special Mayor's Commission on Persons with Disabilities
-LOCATION:City Hall\, Hearing Room 1\, First Floor\, One Frank H. Ogawa Plaz
- a\, Oakland\, CA\, 94612
+SUMMARY:Mayor's Commission on Persons with Disabilities
+LOCATION:Oakland City Hall - Hearing Room 3\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
 DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
- 26/mcpd-agenda-package-december-14-2026.pdf\n• Minutes: https://www.oakl
- andca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-perso
- ns-with-disabilities/2026/a-november-minutes-final_1.pdf\n• Meeting agen
- da: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/mayors
- -commission-on-persons-with-disabilities/2026/mcpd-agenda-package-november
- -16-2026.pdf\n• Meeting minutes: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/mayors-commission-on-persons-with-disabilities/20
- 26/a-november-minutes-final.pdf\nJoin online: https://us06web.zoom.us/j/88
- 172140758\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/
- Public-Meetings
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/abm-agenda-12.14.26-final-2.pdf\nDetails: https://www.oaklandca.go
+ v/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-persons
- -with-disabilities/2026/mcpd-agenda-package-december-14-2026.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Minutes":https://www.oakla
- ndca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on-person
- s-with-disabilities/2026/a-november-minutes-final_1.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting agenda":https://ww
- w.oaklandca.gov/files/assets/city/v/1/public-meetings/mayors-commission-on
- -persons-with-disabilities/2026/mcpd-agenda-package-november-16-2026.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Meeting minutes":https://w
- ww.oaklandca.gov/files/assets/city/v/1/public-meetings/mayors-commission-o
- n-persons-with-disabilities/2026/a-november-minutes-final.pdf
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/abm-agenda-12.14.26-final-2.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Mayor's Commission on Persons with Disabilities
+DESCRIPTION:Mayor's Commission on Persons with Disabilities
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -1939,32 +1922,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-a69b38b7-1e07-4a35-b363-79d0c229386e@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261208T173000
-DTEND;TZID=America/Los_Angeles:20261208T193000
-SUMMARY:Alameda County-Oakland Community Action Partnership
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 4\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• 12/7/2026 - OYC Meeting Agenda: https://www.oak
- landca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commission/
- 2026/2026-12-07-oakland-youth-commission-meeting-agenda.pdf\n• Draft Mee
- ting Minutes: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/oakland-youth-commission/2026/2026-12-07-oakland-youth-commission-draf
- t-meeting-minutes.pdf\nJoin online: https://oaklandca.zoom.us/j/8756248484
- 7\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-M
- eetings
+DTSTART;TZID=America/Los_Angeles:20261208T103000
+DTEND;TZID=America/Los_Angeles:20261208T113000
+SUMMARY:Alameda County-Oakland Community Action Partnership – Executive C
+ ommittee
+LOCATION:Alameda County Office\, 1221 Oak Street\, Suite 536\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/agenda-for-special-executive-committee-12.08.26-final.pdf\nDetails
+ : https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12/7/2026 - OYC Meeting Ag
- enda":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakl
- and-youth-commission/2026/2026-12-07-oakland-youth-commission-meeting-agen
- da.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Draft Meeting Minutes":htt
- ps://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth
- -commission/2026/2026-12-07-oakland-youth-commission-draft-meeting-minutes
- .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-special-executive-committee-12.08.
+ 26-final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership
+DESCRIPTION:Alameda County-Oakland Community Action Partnership – Executi
+ ve Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -2962,34 +2939,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-b76b08af-dfa8-418c-84c3-89ad9925af48@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T180000
-DTEND;TZID=America/Los_Angeles:20261116T210000
-SUMMARY:Special Parks and Recreation Advisory Commission
-LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
- kland\, CA\, 94612
-DESCRIPTION:Documents:\n• OPSPOC-SPECIAL-Meeting-Agenda-Materials-for-11-
- 16-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetin
- gs/oakland-public-safety-planning-and-oversight-commission/2026-attachment
- s/opspoc-special-meeting-agenda-materials-for-11-16-2026.pdf\n• OFD-Upda
- ted-Measure-NN-Spending-Plan.pdf: https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
- ssion/2026-attachments/november-2026/ofd-updated-measure-nn-spending-plan.
- pdf\nJoin online: https://us06web.zoom.us/j/82139474544\nDetails: https://
- www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261116T163000
+DTEND;TZID=America/Los_Angeles:20261116T183000
+SUMMARY:Parks and Recreation Advisory Commission
+DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
+ RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
+ e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
+ iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
+ ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
+ /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPSPOC-SPECIAL-Meeting-Age
- nda-Materials-for-11-16-2026.pdf":https://www.oaklandca.gov/files/assets/c
- ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
- ssion/2026-attachments/opspoc-special-meeting-agenda-materials-for-11-16-2
- 026.pdf
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
- nding-Plan.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-mee
- tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
- ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
+ y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Parks and Recreation Advisory Commission
+DESCRIPTION:Parks and Recreation Advisory Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
