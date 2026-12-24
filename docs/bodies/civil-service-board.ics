@@ -43,21 +43,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-b192a28e-3cca-42f1-aa67-1913dbe58c62@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261208T173000
-DTEND;TZID=America/Los_Angeles:20261208T193000
-SUMMARY:Special Civil Service Board
-DESCRIPTION:Documents:\n• Dec-8-special-csb-meeting-agenda.pdf: https://w
- ww.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cs
- b/csb-agendas/dec-8-special-csb-meeting-agenda.pdf\nDetails: https://www.o
- aklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261208T103000
+DTEND;TZID=America/Los_Angeles:20261208T113000
+SUMMARY:Civil Service Board – Executive Committee
+LOCATION:Alameda County Office\, 1221 Oak Street\, Suite 536\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/alameda-county-oakland-community-action-partnersh
+ ip/2026/agenda-for-special-executive-committee-12.08.26-final.pdf\nDetails
+ : https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Dec-8-special-csb-meeting-
- agenda.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
- missions/documents/csb/csb-agendas/dec-8-special-csb-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-special-executive-committee-12.08.
+ 26-final.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Special Civil Service Board
+DESCRIPTION:Civil Service Board – Executive Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
