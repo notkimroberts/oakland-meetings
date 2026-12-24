@@ -52,22 +52,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T180000
-DTEND;TZID=America/Los_Angeles:20261119T210000
+DTSTART;TZID=America/Los_Angeles:20261119T153000
+DTEND;TZID=America/Los_Angeles:20261119T164500
 SUMMARY:Head Start Advisory Board
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 1\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Documents:\n• November 19th 2026 Selection Panel Agenda Packe
- t.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/pol
- ice-commission-selection-panel/2026/november-19th-2026-selection-panel-age
- nda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/87873006671\n
- Details: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meet
- ings
+LOCATION:Oakland City Hall - Council Chambers - 3rd Floor\, 1 Frank H. Ogaw
+ a Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/head-start-advisory-board/2026/head-start-advisor
+ y-board-meeting-agenda-packet-11.19.26.pdf\nJoin online: https://us02web.z
+ oom.us/j/82547093209\nDetails: https://www.oaklandca.gov/Government/Meetin
+ gs-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="November 19th 2026 Selecti
- on Panel Agenda Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/
- 1/public-meetings/police-commission-selection-panel/2026/november-19th-202
- 6-selection-panel-agenda-packet.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/head-start-advisory-board/20
+ 26/head-start-advisory-board-meeting-agenda-packet-11.19.26.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

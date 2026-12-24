@@ -45,23 +45,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-b76b08af-dfa8-418c-84c3-89ad9925af48@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261116T163000
-DTEND;TZID=America/Los_Angeles:20261116T183000
-SUMMARY:Parks and Recreation Advisory Commission
-DESCRIPTION:This meeting of the Parks and Recreation Advisory Commission (P
- RAC) will be held on Monday\, November 16\, 2026 at 4:30 pm at the Lakesid
- e Park Garden Center.\nDocuments:\n• Agenda: https://www.oaklandca.gov/f
- iles/assets/city/v/1/public-meetings/parks-and-recreation-advisory-commiss
- ion/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf\nDetails: https:/
- /www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261116T180000
+DTEND;TZID=America/Los_Angeles:20261116T210000
+SUMMARY:Special Parks and Recreation Advisory Commission
+LOCATION:Oakland City Hall\, Council Chambers\, 1 Frank H. Ogawa Plaza\, Oa
+ kland\, CA\, 94612
+DESCRIPTION:Documents:\n• OPSPOC-SPECIAL-Meeting-Agenda-Materials-for-11-
+ 16-2026.pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetin
+ gs/oakland-public-safety-planning-and-oversight-commission/2026-attachment
+ s/opspoc-special-meeting-agenda-materials-for-11-16-2026.pdf\n• OFD-Upda
+ ted-Measure-NN-Spending-Plan.pdf: https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
+ ssion/2026-attachments/november-2026/ofd-updated-measure-nn-spending-plan.
+ pdf\nJoin online: https://us06web.zoom.us/j/82139474544\nDetails: https://
+ www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
- y-commission/2026/final2-nov16-prac-packet-agenda-meeting-pdf.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OPSPOC-SPECIAL-Meeting-Age
+ nda-Materials-for-11-16-2026.pdf":https://www.oaklandca.gov/files/assets/c
+ ity/v/1/public-meetings/oakland-public-safety-planning-and-oversight-commi
+ ssion/2026-attachments/opspoc-special-meeting-agenda-materials-for-11-16-2
+ 026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="OFD-Updated-Measure-NN-Spe
+ nding-Plan.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-mee
+ tings/oakland-public-safety-planning-and-oversight-commission/2026-attachm
+ ents/november-2026/ofd-updated-measure-nn-spending-plan.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parks and Recreation Advisory Commission
+DESCRIPTION:Special Parks and Recreation Advisory Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
