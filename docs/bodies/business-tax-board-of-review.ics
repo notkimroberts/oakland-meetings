@@ -27,24 +27,24 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-a40151f1-13e1-4882-88ac-ec7b0669ddc0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261216T180000
-DTEND;TZID=America/Los_Angeles:20261216T210000
-SUMMARY:CANCELLED: Business Tax Board of Review
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 1st 
- Floor\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. CANCELLED\nDocuments:\n• 12-15-2026-OPSPOC-Meeting
- -Agenda-and-Attachments.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-202
- 6-opspoc-meeting-agenda-and-attachments.pdf\nJoin online: https://us06web.
- zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261216T133000
+DTEND;TZID=America/Los_Angeles:20261216T153000
+SUMMARY:Special Business Tax Board of Review
+LOCATION:150 Frank H. Ogawa Plaza\, Suite 5342\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda-BT-Board-of-Review-Dec-16-2026.pdf: http
+ s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
+ ts/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2026.pdf\nDetails: htt
+ ps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-15-2026-OPSPOC-Meeting-
- Agenda-and-Attachments.pdf":https://www.oaklandca.gov/files/assets/city/v/
- 1/public-meetings/oakland-public-safety-planning-and-oversight-commission/
- 2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-2026
- -opspoc-meeting-agenda-and-attachments.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda-BT-Board-of-Review-
+ Dec-16-2026.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
+ p-commissions/documents/btb/btb-agendas/agenda-bt-board-of-review-dec-16-2
+ 026.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Business Tax Board of Review
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
