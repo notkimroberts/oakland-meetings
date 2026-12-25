@@ -2064,20 +2064,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-daab605e-d22d-4d3e-b639-326ac74a5eb9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTSTART;TZID=America/Los_Angeles:20261207T170000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Police Commission
-LOCATION:City Hall - Council Chambers\, 1 Frank H. Ogawa Plaza\, Oakland\, 
- CA\, 94612
-DESCRIPTION:Documents:\n• CRC-Agenda-Dec-Regular-Meeting-PACKET.pdf: http
- s://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documen
- ts/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf\nJoin online: https:
- //us06web.zoom.us/j/83746265075\nDetails: https://www.oaklandca.gov/Govern
- ment/Meetings-Agendas/Public-Meetings
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:* Special Concurrent Meeting of the Oakland City Council\, SSOC
+ \, CPAB\, and OPC Please note that the agenda for this meeting is prepared
+  and published by the Office of the City Clerk\, as the Police Commission 
+ is not the primary host. The agenda and accompanying meeting materials can
+  be accessed here: https://oakland.legistar.com/View.ashx?M=A&ID=1472288&G
+ UID=850535CE-FFFA-4727-9A44-6\nDocuments:\n• Agenda12.7-special-mtg.pdf:
+  https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas
+ /special-meetings/agenda12.7-special-mtg.pdf\nDetails: https://www.oakland
+ ca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="CRC-Agenda-Dec-Regular-Mee
- ting-PACKET.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-am
- p-commissions/documents/crc/2026/crc-agenda-dec-regular-meeting-packet.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda12.7-special-mtg.pdf
+ ":https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agenda
+ s/special-meetings/agenda12.7-special-mtg.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2124,14 +2127,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-3d1b5d2b-665f-4284-a158-f2efdf7e0869@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261203T170000
-DTEND;TZID=America/Los_Angeles:20261203T190000
-SUMMARY:CANCELLED: Children's Initiative Oversight Commission
-DESCRIPTION:Cancelled. Regular Meeting: Cancelled\nJoin online: https://oak
- landca-gov.zoom.us/j/82683698612\nDetails: https://www.oaklandca.gov/Gover
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T180000
+SUMMARY:Children's Initiative Oversight Commission
+LOCATION:Hearing Room #2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:The Children’s Initiative Oversight Commission encourages pub
+ lic participation. The public may observe the meeting in-person or via Zoo
+ m. For details on public comment\, see below. Please click the link below 
+ to join the meeting.\nDocuments:\n• Children's Initiative Agenda 120326.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-commission
+ s/documents/cioc/childrens-initiative-agenda120326.pdf\nJoin online: https
+ ://us06web.zoom.us/j/84549958561\nDetails: https://www.oaklandca.gov/Gover
  nment/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Children's Initiative Agen
+ da 120326.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-
+ commissions/documents/cioc/childrens-initiative-agenda120326.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Initiative Oversight Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-3ee50c1f-70b9-48a6-934e-96982803c837@oakland-feed
@@ -2637,26 +2654,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T190000
-SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
- ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
- ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
- gov/Government/Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261119T100000
+DTEND;TZID=America/Los_Angeles:20261119T130000
+SUMMARY:CANCELLED: Wildfire Prevention Commission – PFRS Investment & Fin
+ ancial Matters Committee
+LOCATION:Hearing Room 2\, One Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
+DESCRIPTION:Cancelled. The meeting of the PFRS Investment & Financial Matte
+ rs Committee is cancelled. The next meeting is scheduled to take place Wed
+ nesday\, January 27\, 2027.\nDocuments:\n• 2026.11.25-12.02-12.30_CANCEL
+ LATION-NOTICE_PFRS.pdf: https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-meetings/oakland-police-amp-fire-retirement-system-board-of-administr
+ ation/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf\nDetails: h
+ ttps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
- sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
- v_2026.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Wildfire Prevention Commission
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026.11.25-12.02-12.30_CAN
+ CELLATION-NOTICE_PFRS.pdf":https://www.oaklandca.gov/files/assets/city/v/1
+ /public-meetings/oakland-police-amp-fire-retirement-system-board-of-admini
+ stration/2026/2026.11.25-12.02-12.30_cancellation-notice_pfrs.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-606c4597-53d2-42a8-96c7-d2c8b0b4f70e@oakland-feed
