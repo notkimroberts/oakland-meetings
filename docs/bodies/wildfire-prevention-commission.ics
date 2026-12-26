@@ -27,20 +27,31 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:web-bd715153-021f-48c6-89e6-d895778efb44@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T190000
+DTSTART;TZID=America/Los_Angeles:20261119T183000
+DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Wildfire Prevention Commission
-LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Oakland\, CA\, 94612
-DESCRIPTION:Documents:\n• Wildfire Prevention Commission Meeting Agenda N
- ovember 2026: https://www.oaklandca.gov/files/assets/city/v/1/public-meeti
- ngs/wildfire-prevention-commission/2026/wpc_agenda_nov_2026.pdf\nJoin onli
- ne: https://us06web.zoom.us/j/86388198328\nDetails: https://www.oaklandca.
+LOCATION:City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakland\, CA
+ \, 94612
+DESCRIPTION:Documents:\n• 11-18-2026 - PEC Regular Meeting Agenda: https:
+ //www.oaklandca.gov/files/assets/city/v/1/public-ethics-commission/meeting
+ s/2026/11-18-2026-pec-regular-meeting-agenda.pdf\n• Public Comment on It
+ em 8 received 10-27-26: https://www.oaklandca.gov/files/assets/city/v/1/pu
+ blic-ethics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-
+ item-8.pdf\n• 2026-11-18 Draft Regular Meeting Minutes: https://www.oakl
+ andca.gov/files/assets/city/v/1/public-ethics-commission/meetings/2026/202
+ 6-11-18-draft-regular-meeting-minutes.pdf\nDetails: https://www.oaklandca.
  gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Wildfire Prevention Commis
- sion Meeting Agenda November 2026":https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/wildfire-prevention-commission/2026/wpc_agenda_no
- v_2026.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-18-2026 - PEC Regular M
+ eeting Agenda":https://www.oaklandca.gov/files/assets/city/v/1/public-ethi
+ cs-commission/meetings/2026/11-18-2026-pec-regular-meeting-agenda.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Public Comment on Item 8 r
+ eceived 10-27-26":https://www.oaklandca.gov/files/assets/city/v/1/public-e
+ thics-commission/meetings/2026/2026-11-18-meeting-public-comment-on-item-8
+ .pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-11-18 Draft Regular M
+ eeting Minutes":https://www.oaklandca.gov/files/assets/city/v/1/public-eth
+ ics-commission/meetings/2026/2026-11-18-draft-regular-meeting-minutes.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
