@@ -2019,19 +2019,25 @@ BEGIN:VEVENT
 UID:web-2a3cf1b9-993e-40b8-8b02-5262238731cf@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261112T173000
-DTEND;TZID=America/Los_Angeles:20261112T183000
-SUMMARY:CANCELLED: Police Commission – Advocacy Committee
-DESCRIPTION:Cancelled. Advocacy Committee Meeting (Canceled)\nDocuments:\n
- • Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-meeting
- s/alameda-county-oakland-community-action-partnership/2026/advocacy-commit
- tee-meeting-agenda-11.12.26-cancellation.pdf\nDetails: https://www.oakland
- ca.gov/Government/Meetings-Agendas/Public-Meetings
+DTEND;TZID=America/Los_Angeles:20261112T220000
+SUMMARY:Police Commission
+LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
+DESCRIPTION:Documents:\n• 11.12.26-OPC-Regular-Meeting-Agenda-11.12.26.fi
+ n.pdf: https://www.oaklandca.gov/files/assets/city/v/1/police-commission/a
+ gendas/11.12.26-opc-regular-meeting-agenda-11.12.26.fin.pdf\nJoin online: 
+ https://us02web.zoom.us/j/88294451366\nDetails: https://www.oaklandca.gov/
+ Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
- nity-action-partnership/2026/advocacy-committee-meeting-agenda-11.12.26-ca
- ncellation.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.12.26-OPC-Regular-Meeti
+ ng-Agenda-11.12.26.fin.pdf":https://www.oaklandca.gov/files/assets/city/v/
+ 1/police-commission/agendas/11.12.26-opc-regular-meeting-agenda-11.12.26.f
+ in.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Police Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-fb3ad403-134c-41e8-a79a-e0e4ccba1d0c@oakland-feed
@@ -2180,21 +2186,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261105T163000
-DTEND;TZID=America/Los_Angeles:20261105T183000
-SUMMARY:CANCELLED: Privacy Advisory Commission
-DESCRIPTION:Cancelled. DUE TO A LACK OF QUORUM\, THIS MEETING WAS CANCELLED
- . THE NEXT SCHEDULED SPECIAL PARKS AND RECREATION ADVISORY COMMISSION MEET
- ING IS SCHEDULED TO BE HELD ON MONDAY\, NOVEMBER 16\, 2026 AT 4:30 P.M.\nD
- ocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/parks-and-recreation-advisory-commission/2026/final-nov-2026-
- prac-packet-1.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-
- Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:Privacy Advisory Commission
+DESCRIPTION:Documents:\n• 11.5.26 PAC Agenda packet: https://www.oaklandc
+ a.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commission/20
+ 26/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.
+ us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetings-A
+ gendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
- y-commission/2026/final-nov-2026-prac-packet-1.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26 PAC Agenda packet"
+ :https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/privacy-a
+ dvisory-commission/2026/11.5.26_pac-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-7a591864-5942-4fa1-b23a-828ee7ddde7c@oakland-feed
@@ -2677,29 +2686,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oakland Police & Fire Retirement System Board of Administration
   – Audit & Operations Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:web-b34703f3-3d1e-4c31-ade5-2c8a6431305b@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261026T180000
-DTEND;TZID=America/Los_Angeles:20261026T193000
-SUMMARY:Bicyclist and Pedestrian Advisory Commission (BPAC) Policy and Legi
- slative Committee
-LOCATION:City Hall\, Hearing Room 3\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:This is an in-person meeting of the Bicyclist and Pedestrian Ad
- visory Commission's (BPAC) Policy and Legislative Committee on July 27\, 2
- 026. The Committee meets quarterly on the fourth Monday of January\, April
- \, July\, and October from 6:00 PM to 7:30 PM in City Hall.\nDetails: http
- s://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bicyclist and Pedestrian Advisory Commission (BPAC) Policy and 
- Legislative Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

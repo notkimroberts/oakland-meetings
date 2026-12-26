@@ -39,20 +39,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-91dd193a-d455-4dae-a7b7-89db55bd5217@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261105T163000
-DTEND;TZID=America/Los_Angeles:20261105T183000
-SUMMARY:CANCELLED: Privacy Advisory Commission
-DESCRIPTION:Cancelled. DUE TO A LACK OF QUORUM\, THIS MEETING WAS CANCELLED
- . THE NEXT SCHEDULED SPECIAL PARKS AND RECREATION ADVISORY COMMISSION MEET
- ING IS SCHEDULED TO BE HELD ON MONDAY\, NOVEMBER 16\, 2026 AT 4:30 P.M.\nD
- ocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/parks-and-recreation-advisory-commission/2026/final-nov-2026-
- prac-packet-1.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-
- Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:Privacy Advisory Commission
+DESCRIPTION:Documents:\n• 11.5.26 PAC Agenda packet: https://www.oaklandc
+ a.gov/files/assets/city/v/1/public-meetings/privacy-advisory-commission/20
+ 26/11.5.26_pac-agenda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.
+ us/j/82683698612\nDetails: https://www.oaklandca.gov/Government/Meetings-A
+ gendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/parks-and-recreation-advisor
- y-commission/2026/final-nov-2026-prac-packet-1.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11.5.26 PAC Agenda packet"
+ :https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/privacy-a
+ dvisory-commission/2026/11.5.26_pac-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
