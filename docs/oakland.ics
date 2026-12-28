@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:legistar-oakland-9586@oakland-feed
-DTSTAMP:20260929T002548Z
-LAST-MODIFIED:20260929T002548Z
-DTSTART;TZID=America/Los_Angeles:20260928T153000
-DTEND;TZID=America/Los_Angeles:20260928T173000
-SUMMARY:Special Education Partnership Committee
-LOCATION:City Council Chamber\, 3rd Floor
-DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/9/9
- 586_A__Special_Education_Partnership_Committee_26-09-28__Agenda.pdf\nMinut
- es: https://oakland.legistar1.com/oakland/meetings/2026/9/9586_M__Special_
- Education_Partnership_Committee_26-09-28_Meeting_Minutes.pdf\nDetails: htt
- ps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15529D0E
- -EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
-URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9586&GID=134&G=15
- 529D0E-EFE8-4C09-817E-CE554309072E
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Special Education Partnership Committee
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:legistar-oakland-9587@oakland-feed
 DTSTAMP:20261008T220533Z
 LAST-MODIFIED:20261008T220533Z
