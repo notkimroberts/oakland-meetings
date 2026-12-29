@@ -197,23 +197,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-440d6dfe-a2d6-4116-adea-8de189eb95c9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261119T180000
-DTEND;TZID=America/Los_Angeles:20261119T200000
-SUMMARY:Alameda County-Oakland Community Action Partnership
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time.\nJoin online: https://us06web.zoom.us/j/895154259
- 05\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-
- Meetings
+DTSTART;TZID=America/Los_Angeles:20261119T173000
+DTEND;TZID=America/Los_Angeles:20261119T183000
+SUMMARY:CANCELLED: Alameda County-Oakland Community Action Partnership – 
+ Fund Development Committee
+DESCRIPTION:Cancelled. Fund Development Committee Meeting (Canceled)\nDocum
+ ents:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1/public-
+ meetings/alameda-county-oakland-community-action-partnership/2026/agenda-f
+ or-fund-development-committee-11.19.26-cancellation.pdf\nDetails: https://
+ www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Alameda County-Oakland Community Action Partnership
-TRIGGER:-PT10M
-END:VALARM
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-commu
+ nity-action-partnership/2026/agenda-for-fund-development-committee-11.19.2
+ 6-cancellation.pdf
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:web-bc6566f6-2d86-4b25-bb39-4d4e98ef39b5@oakland-feed

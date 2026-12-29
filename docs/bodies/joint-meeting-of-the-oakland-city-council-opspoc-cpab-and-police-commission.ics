@@ -44,8 +44,8 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:legistar-oakland-9634@oakland-feed
-DTSTAMP:20261204T185612Z
-LAST-MODIFIED:20261204T185612Z
+DTSTAMP:20261229T183616Z
+LAST-MODIFIED:20261229T183616Z
 DTSTART;TZID=America/Los_Angeles:20261207T170000
 DTEND;TZID=America/Los_Angeles:20261207T190000
 SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
@@ -53,9 +53,12 @@ SUMMARY:Special Joint Meeting of the Oakland City Council\, OPSPOC\, CPAB\,
 LOCATION:City Council Chamber\, 3rd Floor
 DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2026/12/
  9634_A___Special_Joint_Meeting_of_the_Oakland_City_Council%2C_OPSPOC%2C_CP
- AB%2C_and_Police_Commission__26-12-07__Agenda.pdf\nDetails: https://oaklan
- d.legistar.com/MeetingDetail.aspx?LEGID=9634&GID=134&G=15529D0E-EFE8-4C09-
- 817E-CE554309072E\nAgenda status: FINAL
+ AB%2C_and_Police_Commission__26-12-07__Agenda.pdf\nMinutes: https://oaklan
+ d.legistar1.com/oakland/meetings/2026/12/9634_M___Special_Joint_Meeting_of
+ _the_Oakland_City_Council%2C_OPSPOC%2C_CPAB%2C_and_Police_Commission__26-1
+ 2-07_Meeting_Minutes.pdf\nDetails: https://oakland.legistar.com/MeetingDet
+ ail.aspx?LEGID=9634&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E\nAgenda
+  status: FINAL
 URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9634&GID=134&G=15
  529D0E-EFE8-4C09-817E-CE554309072E
 STATUS:CONFIRMED
