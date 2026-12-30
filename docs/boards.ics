@@ -357,17 +357,20 @@ BEGIN:VEVENT
 UID:web-538168aa-e594-4ff6-a2c0-657c90d4754c@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Bicyclist and Pedestrian Advisory Commission
-LOCATION:City Hall\, Hearing Room 4\, 1 Frank Ogawa Plaza\, Oakland\, CA\, 
- 94612
-DESCRIPTION:People may be able to observe this meeting remotely\, however\,
-  remote participation including public comment via teleconferencing is not
-  available at this time. Please join us after the meeting for the annual B
- PAC Year-End Celebration at a bar downtown.\nJoin online: https://us06web.
- zoom.us/j/89515425905\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• December-17-2026-Selection-Panel-Agenda-Packet.
+ pdf: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/polic
+ e-commission-selection-panel/2026/december-17-2026-selection-panel-agenda-
+ packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/85757621560\nDeta
+ ils: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="December-17-2026-Selection
+ -Panel-Agenda-Packet.pdf":https://www.oaklandca.gov/files/assets/city/v/1/
+ public-meetings/police-commission-selection-panel/2026/december-17-2026-se
+ lection-panel-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -710,26 +713,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-9c41e6a9-0b22-4c70-98f2-d1f3aedbfbe0@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261214T180000
-DTEND;TZID=America/Los_Angeles:20261214T210000
-SUMMARY:CANCELLED: Affordable Housing & Infrastructure (I-BOND) Public Over
- sight Committee
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 1st 
- Floor\, Oakland\, CA\, 94612
-DESCRIPTION:Cancelled. CANCELLED\nDocuments:\n• 12-15-2026-OPSPOC-Meeting
- -Agenda-and-Attachments.pdf: https://www.oaklandca.gov/files/assets/city/v
- /1/public-meetings/oakland-public-safety-planning-and-oversight-commission
- /2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-202
- 6-opspoc-meeting-agenda-and-attachments.pdf\nJoin online: https://us06web.
- zoom.us/j/82139474544\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261214T170000
+DTEND;TZID=America/Los_Angeles:20261214T190000
+SUMMARY:Affordable Housing & Infrastructure (I-BOND) Public Oversight Commi
+ ttee
+LOCATION:City Hall Hearing Room 1\, One Frank Ogawa Plaza\, Oakland\, CA 94
+ 612\, Oakland\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/affordable-housing-amp-infrastructure-i-bond-publ
+ ic-oversight-committee/2026/12-14-26-i-bond-committee-meeting-agenda-packe
+ t.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Publ
+ ic-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="12-15-2026-OPSPOC-Meeting-
- Agenda-and-Attachments.pdf":https://www.oaklandca.gov/files/assets/city/v/
- 1/public-meetings/oakland-public-safety-planning-and-oversight-commission/
- 2026-attachments/new-folder/december-2026/new-folder/new-folder/12-15-2026
- -opspoc-meeting-agenda-and-attachments.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/affordable-housing-amp-infra
+ structure-i-bond-public-oversight-committee/2026/12-14-26-i-bond-committee
+ -meeting-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Affordable Housing & Infrastructure (I-BOND) Public Oversight C
+ ommittee
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
@@ -1023,23 +1029,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-daab605e-d22d-4d3e-b639-326ac74a5eb9@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T203000
+DTSTART;TZID=America/Los_Angeles:20261207T173000
+DTEND;TZID=America/Los_Angeles:20261207T193000
 SUMMARY:Police Commission
-LOCATION:City Hall Chamber\, 1 Frank H. Ogawa Plaza\, 94612
-DESCRIPTION:* Special Concurrent Meeting of the Oakland City Council\, SSOC
- \, CPAB\, and OPC Please note that the agenda for this meeting is prepared
-  and published by the Office of the City Clerk\, as the Police Commission 
- is not the primary host. The agenda and accompanying meeting materials can
-  be accessed here: https://oakland.legistar.com/View.ashx?M=A&ID=1472288&G
- UID=850535CE-FFFA-4727-9A44-6\nDocuments:\n• Agenda12.7-special-mtg.pdf:
-  https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas
- /special-meetings/agenda12.7-special-mtg.pdf\nDetails: https://www.oakland
- ca.gov/Government/Meetings-Agendas/Public-Meetings
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Documents:\n• PAAC-12-7-26-Agenda-Packet.pdf: https://www.oak
+ landca.gov/files/assets/city/v/1/public-meetings/public-art-advisory-commi
+ ttee/2026/paac-12-7-26-agenda-packet.pdf\nJoin online: https://us06web.zoo
+ m.us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings
+ -Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda12.7-special-mtg.pdf
- ":https://www.oaklandca.gov/files/assets/city/v/1/police-commission/agenda
- s/special-meetings/agenda12.7-special-mtg.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="PAAC-12-7-26-Agenda-Packet
+ .pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/publ
+ ic-art-advisory-committee/2026/paac-12-7-26-agenda-packet.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
