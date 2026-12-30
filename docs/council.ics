@@ -1038,6 +1038,27 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:legistar-oakland-9644@oakland-feed
+DTSTAMP:20261230T174622Z
+LAST-MODIFIED:20261230T174622Z
+DTSTART;TZID=America/Los_Angeles:20270112T113000
+DTEND;TZID=America/Los_Angeles:20270112T133000
+SUMMARY:Special Life Enrichment Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2027/1/9
+ 644_A__Special_Life_Enrichment_Committee_27-01-12__Agenda.pdf\nDetails: ht
+ tps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=134&G=15529D0
+ E-EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Life Enrichment Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:legistar-oakland-9645@oakland-feed
 DTSTAMP:20261230T002624Z
 LAST-MODIFIED:20261230T002624Z
@@ -1055,6 +1076,27 @@ STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Finance & Management Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9649@oakland-feed
+DTSTAMP:20261230T205235Z
+LAST-MODIFIED:20261230T205235Z
+DTSTART;TZID=America/Los_Angeles:20270114T103000
+DTEND;TZID=America/Los_Angeles:20270114T123000
+SUMMARY:Rules & Legislation Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2027/1/9
+ 649_A__Rules___Legislation_Committee_27-01-14__Agenda.pdf\nDetails: https:
+ //oakland.legistar.com/MeetingDetail.aspx?LEGID=9649&GID=134&G=15529D0E-EF
+ E8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9649&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rules & Legislation Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
