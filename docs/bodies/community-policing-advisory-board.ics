@@ -25,6 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-62f3c8ee-cee5-4695-919b-4ed6eb2f5236@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270106T180000
+DTEND;TZID=America/Los_Angeles:20270106T203000
+SUMMARY:Community Policing Advisory Board
+LOCATION:Oakland City Hall\, 1 Frank H. Ogawa Plaza\, Hearing Room 2\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• 1-6-2027-CPAB-Meeting-Agenda-and-materials.pdf:
+  https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/community
+ -policing-advisory-board/2027/1-6-2027/1-6-2027-cpab-meeting-agenda-and-ma
+ terials.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/82120321086\nDet
+ ails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meeting
+ s
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="1-6-2027-CPAB-Meeting-Agen
+ da-and-materials.pdf":https://www.oaklandca.gov/files/assets/city/v/1/publ
+ ic-meetings/community-policing-advisory-board/2027/1-6-2027/1-6-2027-cpab-
+ meeting-agenda-and-materials.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Community Policing Advisory Board
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-00d5ba78-2f98-44d8-a6ef-e04a504ca6bd@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000

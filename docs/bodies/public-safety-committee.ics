@@ -136,4 +136,25 @@ DESCRIPTION:Public Safety Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:legistar-oakland-9648@oakland-feed
+DTSTAMP:20261230T235548Z
+LAST-MODIFIED:20261230T235548Z
+DTSTART;TZID=America/Los_Angeles:20270112T160000
+DTEND;TZID=America/Los_Angeles:20270112T180000
+SUMMARY:Special Public Safety Committee
+LOCATION:City Council Chamber\, 3rd Floor
+DESCRIPTION:Agenda: https://oakland.legistar1.com/oakland/meetings/2027/1/9
+ 648_A__Special_Public_Safety_Committee_27-01-12__Agenda.pdf\nDetails: http
+ s://oakland.legistar.com/MeetingDetail.aspx?LEGID=9648&GID=134&G=15529D0E-
+ EFE8-4C09-817E-CE554309072E\nAgenda status: FINAL
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9648&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Safety Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

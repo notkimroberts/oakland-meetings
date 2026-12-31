@@ -25,6 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-3aee5689-d439-47cf-8b40-25c1c9777104@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270106T100000
+DTEND;TZID=America/Los_Angeles:20270106T120000
+SUMMARY:Mayor's Commission on Aging
+LOCATION:Oakland City Hall- Hearing Room 1\, 1 Frank Ogawa Plaza\, Oakland\
+ , CA\, 94612
+DESCRIPTION:The Mayor's Commission on Aging will convene to review ongoing 
+ initiatives\, discuss new and continuing business\, receive updates from C
+ ity departments\, and hear public comments related to issues impacting old
+ er adults in Oakland.\nDocuments:\n• 01-06 MCOA Meeting Agenda: https://
+ www.oaklandca.gov/files/assets/city/v/1/public-meetings/mayors-commission-
+ on-aging/2027/mcoa_january_6_2027_agenda_packet.pdf\nDetails: https://www.
+ oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="01-06 MCOA Meeting Agenda"
+ :https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/mayors-co
+ mmission-on-aging/2027/mcoa_january_6_2027_agenda_packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayor's Commission on Aging
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-08072560-ebb6-4189-a9d0-7d9010256a29@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261202T100000

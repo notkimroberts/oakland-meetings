@@ -25,6 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-91f18fbd-3723-433f-842c-626a2d7c0f83@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270107T170000
+DTEND;TZID=America/Los_Angeles:20270107T190000
+SUMMARY:Privacy Advisory Commission
+LOCATION:City Hall Hearing Room 1\, 1 Frank H Ogawa Plaza\, Oakland\, CA\, 
+ 94612
+DESCRIPTION:Documents:\n• 01-07-27 Agenda: https://www.oaklandca.gov/file
+ s/assets/city/v/1/privacy-advisory-commission/documents/2027/01.07.27_pac-
+ agenda-packet.pdf\nJoin online: https://oaklandca-gov.zoom.us/j/8268369861
+ 2\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Public-M
+ eetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="01-07-27 Agenda":https://w
+ ww.oaklandca.gov/files/assets/city/v/1/privacy-advisory-commission/documen
+ ts/2027/01.07.27_pac-agenda-packet.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Privacy Advisory Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-eae7de00-535e-45a9-84c9-b17e56919e77@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261203T170000
