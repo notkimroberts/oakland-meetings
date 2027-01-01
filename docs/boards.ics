@@ -883,21 +883,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T200000
-SUMMARY:Police Commission
-DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
- city/v/1/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
- 2-09-agenda-package.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
- tings-Agendas/Public-Meetings
+SUMMARY:Police Commission – Discipline Committee
+LOCATION:CPRA Conference Room\, 250 Frank Ogawa Plaza\, Ste 6302\, Oakland\
+ , CA\, 94612
+DESCRIPTION:12/14/26 Discipline Committee Post-Skelly Decision Review Once 
+ the meeting begins\, the Chair will call it to order. Upon establishing a 
+ quorum\, the committee will move directly into a Closed Session. The durat
+ ion of the Closed Session is uncertain. After the session concludes\, quor
+ um will be reestablished\, and the meeting will be adjourned.\nDocuments:\
+ n• Discipline-Committee-Post-Skelly-Descision-Review.12.14.26.pdf: https
+ ://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas/discp
+ line-committee-agendas/discipline-committee-post-skelly-descision-review.1
+ 2.14.26.pdf\nJoin online: https://us02web.zoom.us/j/88471044888\nDetails: 
+ https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
- 026/agenda/bac-2026-12-09-agenda-package.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
+ Skelly-Descision-Review.12.14.26.pdf":https://www.oaklandca.gov/files/asse
+ ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
+ ne-committee-post-skelly-descision-review.12.14.26.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Police Commission
+DESCRIPTION:Police Commission – Discipline Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
