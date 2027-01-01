@@ -25,30 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:web-21fb1324-e106-438c-8b6f-de526637462d@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20270107T183000
-DTEND;TZID=America/Los_Angeles:20270107T203000
-SUMMARY:Cannabis Regulatory Commission
-LOCATION:City Hall - Council Chambers\, 1 Frank H Ogawa Plaza\, Oakland\, C
- A\, 94612
-DESCRIPTION:Documents:\n• Jan-7-CRC-Agenda-Packet-01.07.27.pdf: https://w
- ww.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cr
- c/2027/jan-7-crc-agenda-packet-01.07.27.pdf\nJoin online: https://us06web.
- zoom.us/j/83604402617\nDetails: https://www.oaklandca.gov/Government/Meeti
- ngs-Agendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Jan-7-CRC-Agenda-Packet-01
- .07.27.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
- missions/documents/crc/2027/jan-7-crc-agenda-packet-01.07.27.pdf
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cannabis Regulatory Commission
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:web-2bd304f3-9acd-42c6-a18a-f24ae9b56233@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
