@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:web-722e3a61-1363-4062-85d4-289f21b3e380@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270111T173000
+DTEND;TZID=America/Los_Angeles:20270111T193000
+SUMMARY:Special Public Art Advisory Committee
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Art Advisory Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-513af628-8a71-44f4-bbfc-ae416526b23f@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261207T173000

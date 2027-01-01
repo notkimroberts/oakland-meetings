@@ -144,6 +144,48 @@ ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2027 Planning Commission,
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:web-722e3a61-1363-4062-85d4-289f21b3e380@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270111T173000
+DTEND;TZID=America/Los_Angeles:20270111T193000
+SUMMARY:Special Public Art Advisory Committee
+LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, 9461
+ 2
+DESCRIPTION:Join online: https://us06web.zoom.us/j/81204660275\nDetails: ht
+ tps://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special Public Art Advisory Committee
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:web-21fb1324-e106-438c-8b6f-de526637462d@oakland-feed
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270107T183000
+DTEND;TZID=America/Los_Angeles:20270107T203000
+SUMMARY:Cannabis Regulatory Commission
+LOCATION:City Hall - Council Chambers\, 1 Frank H Ogawa Plaza\, Oakland\, C
+ A\, 94612
+DESCRIPTION:Documents:\n• Jan-7-CRC-Agenda-Packet-01.07.27.pdf: https://w
+ ww.oaklandca.gov/files/assets/city/v/1/boards-amp-commissions/documents/cr
+ c/2027/jan-7-crc-agenda-packet-01.07.27.pdf\nJoin online: https://us06web.
+ zoom.us/j/83604402617\nDetails: https://www.oaklandca.gov/Government/Meeti
+ ngs-Agendas/Public-Meetings
+URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Jan-7-CRC-Agenda-Packet-01
+ .07.27.pdf":https://www.oaklandca.gov/files/assets/city/v/1/boards-amp-com
+ missions/documents/crc/2027/jan-7-crc-agenda-packet-01.07.27.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cannabis Regulatory Commission
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:web-91f18fbd-3723-433f-842c-626a2d7c0f83@oakland-feed
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270107T170000
@@ -841,30 +883,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-8dfa1e9c-8a13-411d-8b47-0361ae4cbd9b@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261214T170000
+DTSTART;TZID=America/Los_Angeles:20261214T180000
 DTEND;TZID=America/Los_Angeles:20261214T200000
-SUMMARY:Police Commission – Discipline Committee
-LOCATION:CPRA Conference Room\, 250 Frank Ogawa Plaza\, Ste 6302\, Oakland\
- , CA\, 94612
-DESCRIPTION:12/14/26 Discipline Committee Post-Skelly Decision Review Once 
- the meeting begins\, the Chair will call it to order. Upon establishing a 
- quorum\, the committee will move directly into a Closed Session. The durat
- ion of the Closed Session is uncertain. After the session concludes\, quor
- um will be reestablished\, and the meeting will be adjourned.\nDocuments:\
- n• Discipline-Committee-Post-Skelly-Descision-Review.12.14.26.pdf: https
- ://www.oaklandca.gov/files/assets/city/v/1/police-commission/agendas/discp
- line-committee-agendas/discipline-committee-post-skelly-descision-review.1
- 2.14.26.pdf\nJoin online: https://us02web.zoom.us/j/88471044888\nDetails: 
- https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
+SUMMARY:Police Commission
+DESCRIPTION:Documents:\n• Agenda: https://www.oaklandca.gov/files/assets/
+ city/v/1/public-meetings/budget-advisory-commission/2026/agenda/bac-2026-1
+ 2-09-agenda-package.pdf\nDetails: https://www.oaklandca.gov/Government/Mee
+ tings-Agendas/Public-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Discipline-Committee-Post-
- Skelly-Descision-Review.12.14.26.pdf":https://www.oaklandca.gov/files/asse
- ts/city/v/1/police-commission/agendas/discpline-committee-agendas/discipli
- ne-committee-post-skelly-descision-review.12.14.26.pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
+ dca.gov/files/assets/city/v/1/public-meetings/budget-advisory-commission/2
+ 026/agenda/bac-2026-12-09-agenda-package.pdf
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Police Commission – Discipline Committee
+DESCRIPTION:Police Commission
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
