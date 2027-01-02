@@ -48,25 +48,4 @@ DESCRIPTION:Public Art Advisory Committee
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:web-103c0615-bf6f-428d-9d21-fe1a6e755e2f@oakland-feed
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261102T173000
-DTEND;TZID=America/Los_Angeles:20261102T193000
-SUMMARY:CANCELLED: Public Art Advisory Committee
-LOCATION:Oakland City Hall\, Hearing Room 2\, 1 Frank H. Ogawa Plaza\, Oakl
- and\, CA\, 94612
-DESCRIPTION:Cancelled. Canceled Meeting\nDocuments:\n• 11-2-2026-PAAC-Mee
- ting-Cancellation.pdf: https://www.oaklandca.gov/files/assets/city/v/1/pub
- lic-meetings/public-art-advisory-committee/2026/11-2-2026-public-art-advis
- ory-committee-meeting-cancellation.pdf\nJoin online: https://us06web.zoom.
- us/j/81204660275\nDetails: https://www.oaklandca.gov/Government/Meetings-A
- gendas/Public-Meetings
-URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="11-2-2026-PAAC-Meeting-Can
- cellation.pdf":https://www.oaklandca.gov/files/assets/city/v/1/public-meet
- ings/public-art-advisory-committee/2026/11-2-2026-public-art-advisory-comm
- ittee-meeting-cancellation.pdf
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

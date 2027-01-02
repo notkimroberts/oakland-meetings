@@ -46,20 +46,31 @@ END:VEVENT
 BEGIN:VEVENT
 UID:web-8b9060c2-f42d-4e66-95e1-663996d2c9b2@oakland-feed
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=America/Los_Angeles:20261109T183000
-DTEND;TZID=America/Los_Angeles:20261109T203000
-SUMMARY:CANCELLED: Sugar-Sweetened Beverage Community Advisory Board
-LOCATION:Hearing Room 1\, Oakland City Hall\, 1 Frank Ogawa Plaza\, Oakland
- \, CA\, 94612
-DESCRIPTION:Cancelled. This meeting has been cancelled due to lack of quoru
- m\nDocuments:\n• Agenda: https://www.oaklandca.gov/files/assets/city/v/1
- /public-meetings/sugar-sweetened-beverage-community-advisory-board/2026/7.
- 13.26-ssb-agenda-packet.pdf\nDetails: https://www.oaklandca.gov/Government
- /Meetings-Agendas/Public-Meetings
+DTSTART;TZID=America/Los_Angeles:20261109T173000
+DTEND;TZID=America/Los_Angeles:20261109T193000
+SUMMARY:Sugar-Sweetened Beverage Community Advisory Board
+LOCATION:Oakland City Hall\, Hearing Room 4\, 1 Frank H. Ogawa Plaza\, Oakl
+ and\, CA\, 94612
+DESCRIPTION:Documents:\n• Agenda Packet: https://www.oaklandca.gov/files/
+ assets/city/v/1/public-meetings/oakland-youth-commission/2026/oyc-agenda11
+ .16.26[posting].pdf\n• 2026-11-16 - Oakland Youth Commission Meeting Min
+ utes: https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/oakl
+ and-youth-commission/2026/2026-11-16-oakland-youth-commission-meeting-minu
+ tes.pdf\nDetails: https://www.oaklandca.gov/Government/Meetings-Agendas/Pu
+ blic-Meetings
 URL:https://www.oaklandca.gov/Government/Meetings-Agendas/Public-Meetings
-ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda":https://www.oaklan
- dca.gov/files/assets/city/v/1/public-meetings/sugar-sweetened-beverage-com
- munity-advisory-board/2026/7.13.26-ssb-agenda-packet.pdf
-STATUS:CANCELLED
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="Agenda Packet":https://www
+ .oaklandca.gov/files/assets/city/v/1/public-meetings/oakland-youth-commiss
+ ion/2026/oyc-agenda11.16.26[posting].pdf
+ATTACH;FMTTYPE=application/pdf;X-APPLE-FILENAME="2026-11-16 - Oakland Youth
+  Commission Meeting Minutes":https://www.oaklandca.gov/files/assets/city/v
+ /1/public-meetings/oakland-youth-commission/2026/2026-11-16-oakland-youth-
+ commission-meeting-minutes.pdf
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sugar-Sweetened Beverage Community Advisory Board
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
